@@ -1,15 +1,15 @@
 {
   "season": 2026,
   "week": 13,
-  "generated_at": "2026-11-25T01:14:49+00:00",
-  "games_checked": 101,
+  "generated_at": "2026-11-28T17:42:31+00:00",
+  "games_checked": 65,
   "qb_effect_pts": -0.68,
   "changed": [
     {
-      "game": "West Virginia @ Utah",
-      "kickoff": "2026-11-28T02:00:00.000Z",
-      "line_recorded": -25.0,
-      "line_now": -22.5,
+      "game": "SMU @ Stanford",
+      "kickoff": "2026-11-28T20:30:00.000Z",
+      "line_recorded": 7.0,
+      "line_now": 7.0,
       "reasons": [
         "opener_gap edge below 5 at the current line"
       ]
@@ -17,35 +17,28 @@
     {
       "game": "Purdue @ Indiana",
       "kickoff": "2026-11-29T00:00:00.000Z",
-      "line_recorded": -22.5,
-      "line_now": -22.5,
+      "line_recorded": -23.5,
+      "line_now": -23.5,
       "reasons": [
         "Indiana new QB: Grant Wilson (2 starts; most-started Josh Hoover; started last game, likely)"
       ]
     },
     {
-      "game": "Michigan @ Ohio State",
-      "kickoff": "2026-11-28T17:00:00.000Z",
-      "line_recorded": -10.0,
-      "line_now": -10.0,
+      "game": "USC @ UCLA",
+      "kickoff": "2026-11-28T20:30:00.000Z",
+      "line_recorded": 4.5,
+      "line_now": 4.5,
       "reasons": [
-        "opener_gap edge below 5 at the current line"
-      ]
-    },
-    {
-      "game": "San Diego State @ Washington State",
-      "kickoff": "2026-11-28T23:30:00.000Z",
-      "line_recorded": -2.5,
-      "line_now": -2.5,
-      "reasons": [
+        "opener_gap edge +12.0 at the bet line -> +9.5 now",
+        "pt edge +7.3 at the bet line -> +4.8 now",
         "pt edge below 7 at the current line"
       ]
     },
     {
       "game": "UAB @ North Texas",
       "kickoff": "2026-11-28T21:00:00.000Z",
-      "line_recorded": -3.5,
-      "line_now": -3.5,
+      "line_recorded": -2.5,
+      "line_now": -2.5,
       "reasons": [
         "North Texas new QB: Chris Jimerson Jr. (1 starts; most-started Tayven Jackson; started last game, likely)"
       ]
@@ -68,25 +61,18 @@
         "opener_gap edge below 5 at the current line",
         "Idaho State new QB: Davis Harsin (2 starts; most-started Jordan Cooke; started last game, likely)"
       ]
+    },
+    {
+      "game": "Dayton @ Tennessee Tech",
+      "kickoff": "2026-11-28T19:00:00.000Z",
+      "line_recorded": -23.5,
+      "line_now": -23.5,
+      "reasons": [
+        "opener_gap edge -14.7 at the bet line -> -16.7 now"
+      ]
     }
   ],
   "qb_changes": [
-    {
-      "team": "Air Force",
-      "primary_qb": "Liam Szarka",
-      "likely_starter": "Evan Medders",
-      "likely_starts": 4,
-      "source": "started last game",
-      "status": "likely"
-    },
-    {
-      "team": "Akron",
-      "primary_qb": "Brayden Roggow",
-      "likely_starter": "Cibastian Broughton",
-      "likely_starts": 5,
-      "source": "started last game",
-      "status": "likely"
-    },
     {
       "team": "Alabama",
       "primary_qb": "Keelon Russell",
@@ -171,7 +157,7 @@
       "team": "James Madison",
       "primary_qb": "Camden Coleman",
       "likely_starter": "JC Evans",
-      "likely_starts": 3,
+      "likely_starts": 2,
       "source": "started last game",
       "status": "likely"
     },
@@ -187,14 +173,6 @@
       "team": "Kennesaw State",
       "primary_qb": "Rickie Collins",
       "likely_starter": "Landon Varnes",
-      "likely_starts": 3,
-      "source": "started last game",
-      "status": "likely"
-    },
-    {
-      "team": "Lehigh",
-      "primary_qb": "Derek Morgan",
-      "likely_starter": "Patrick Coan",
       "likely_starts": 3,
       "source": "started last game",
       "status": "likely"
@@ -216,50 +194,10 @@
       "status": "likely"
     },
     {
-      "team": "Mississippi State",
-      "primary_qb": "Kamario Taylor",
-      "likely_starter": "Parker Puckett",
-      "likely_starts": 4,
-      "source": "started last game",
-      "status": "likely"
-    },
-    {
-      "team": "New Mexico",
-      "primary_qb": "Toa Faavae",
-      "likely_starter": "Luke Moga",
-      "likely_starts": 3,
-      "source": "started last game",
-      "status": "likely"
-    },
-    {
-      "team": "North Carolina",
-      "primary_qb": "Billy Edwards",
-      "likely_starter": "Travis Burgess",
-      "likely_starts": 1,
-      "source": "started last game",
-      "status": "likely"
-    },
-    {
       "team": "North Texas",
       "primary_qb": "Tayven Jackson",
       "likely_starter": "Chris Jimerson Jr.",
       "likely_starts": 1,
-      "source": "started last game",
-      "status": "likely"
-    },
-    {
-      "team": "Northwestern",
-      "primary_qb": "Aidan Chiles",
-      "likely_starter": "Nicco Marchiol",
-      "likely_starts": 3,
-      "source": "started last game",
-      "status": "likely"
-    },
-    {
-      "team": "Ohio State",
-      "primary_qb": "Julian Sayin",
-      "likely_starter": "Luke Fahey",
-      "likely_starts": 4,
       "source": "started last game",
       "status": "likely"
     },
@@ -320,14 +258,6 @@
       "status": "likely"
     },
     {
-      "team": "South Alabama",
-      "primary_qb": "Jared Hollins",
-      "likely_starter": "Bishop Davenport",
-      "likely_starts": 5,
-      "source": "started last game",
-      "status": "likely"
-    },
-    {
       "team": "South Florida",
       "primary_qb": "Michael Van Buren Jr.",
       "likely_starter": "Luke Kromenhoek",
@@ -340,46 +270,6 @@
       "primary_qb": "Landy Lyddy",
       "likely_starter": "John White",
       "likely_starts": 3,
-      "source": "started last game",
-      "status": "likely"
-    },
-    {
-      "team": "Syracuse",
-      "primary_qb": "Steven Angeli",
-      "likely_starter": "Malachi Nelson",
-      "likely_starts": 3,
-      "source": "started last game",
-      "status": "likely"
-    },
-    {
-      "team": "TCU",
-      "primary_qb": "Jaden Craig",
-      "likely_starter": "Adam Schobel",
-      "likely_starts": 1,
-      "source": "started last game",
-      "status": "likely"
-    },
-    {
-      "team": "Temple",
-      "primary_qb": "Ajani Sheppard",
-      "likely_starter": "Jaxon Smolik",
-      "likely_starts": 3,
-      "source": "started last game",
-      "status": "likely"
-    },
-    {
-      "team": "Texas A&M",
-      "primary_qb": "Marcel Reed",
-      "likely_starter": "Brady Hart",
-      "likely_starts": 1,
-      "source": "started last game",
-      "status": "likely"
-    },
-    {
-      "team": "Texas Tech",
-      "primary_qb": "Will Hammond",
-      "likely_starter": "Thomas Castellanos",
-      "likely_starts": 4,
       "source": "started last game",
       "status": "likely"
     },
@@ -422,16 +312,8 @@
       "likely_starts": 5,
       "source": "started last game",
       "status": "likely"
-    },
-    {
-      "team": "Wyoming",
-      "primary_qb": "Tyler Hughes",
-      "likely_starter": "Landon Sims",
-      "likely_starts": 2,
-      "source": "started last game",
-      "status": "likely"
     }
   ],
   "note": "Likely starters come from last game's box score unless data/context/qb_overrides.csv has confirmed news.",
-  "cfbd_calls": 12
+  "cfbd_calls": 1
 }
