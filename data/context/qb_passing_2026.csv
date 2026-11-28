@@ -4587,19 +4587,19 @@ game_id,season,week,season_type,team,player_id,player,completions,attempts,yards
 401856746,2026,12,regular,Alabama,5079508,Austin Mack,20,25,254
 401856746,2026,12,regular,Alabama,5271184,Jett Thomalla,3,5,36
 401856746,2026,12,regular,Chattanooga,5220783,Parker Awad,6,12,59
-401856747,2026,12,regular,Auburn,5269110,Rhys Brush,10,12,76
 401856747,2026,12,regular,Auburn,5210501,Tristan Ti'a,17,18,341
+401856747,2026,12,regular,Auburn,5269110,Rhys Brush,10,12,76
 401856747,2026,12,regular,Auburn,4880272,Byrum Brown,1,1,63
-401856747,2026,12,regular,Samford,5085644,Coulter Cleland,5,5,28
-401856747,2026,12,regular,Samford,5077059,Charlie Gilliam,3,6,78
 401856747,2026,12,regular,Samford,5441449,Will Shields,15,32,138
-401856748,2026,12,regular,Florida,-5989, Team,0,2,0
+401856747,2026,12,regular,Samford,5077059,Charlie Gilliam,3,6,78
+401856747,2026,12,regular,Samford,5085644,Coulter Cleland,5,5,28
 401856748,2026,12,regular,Florida,5132812,Aaron Philo,20,26,241
+401856748,2026,12,regular,Florida,-5989, Team,0,2,0
 401856748,2026,12,regular,Vanderbilt,5158948,Jared Curtis,12,25,200
+401856749,2026,12,regular,Ole Miss,4911529,Trinidad Chambliss,19,20,367
 401856749,2026,12,regular,Ole Miss,5141506,Deuce Knight,5,6,107
 401856749,2026,12,regular,Ole Miss,4685391,Walker Howard,6,9,88
 401856749,2026,12,regular,Ole Miss,4870797,Luke Hasz,0,1,0
-401856749,2026,12,regular,Ole Miss,4911529,Trinidad Chambliss,19,20,367
 401856749,2026,12,regular,Wofford,5439484,Kaeden Gilstrap,5,11,128
 401856749,2026,12,regular,Wofford,5203716,Ethan Drumm,6,13,78
 401856749,2026,12,regular,Wofford,5412886,Cillian Bonner,0,1,0
@@ -4614,13 +4614,13 @@ game_id,season,week,season_type,team,player_id,player,completions,attempts,yards
 401856753,2026,12,regular,Georgia,4685578,Gunner Stockton,19,23,281
 401856753,2026,12,regular,South Carolina,4875127,Lanorris Sellers,10,18,87
 401856754,2026,12,regular,LSU,5078810,Sam Leavitt,27,39,222
-401856754,2026,12,regular,Tennessee,5158973,Faizon Brandon,1,6,6
-401856754,2026,12,regular,Tennessee,5132629,Braylon Staley,1,1,20
 401856754,2026,12,regular,Tennessee,5141571,George MacIntyre,12,21,79
+401856754,2026,12,regular,Tennessee,5132629,Braylon Staley,1,1,20
+401856754,2026,12,regular,Tennessee,5158973,Faizon Brandon,1,6,6
 401856755,2026,12,regular,Arkansas,5079516,KJ Jackson,15,28,190
 401856755,2026,12,regular,Arkansas,5280168,Hank Hendrix,6,10,63
-401856755,2026,12,regular,Texas,5141509,Karle Lacey Jr.,3,3,45
 401856755,2026,12,regular,Texas,4870906,Arch Manning,21,25,287
+401856755,2026,12,regular,Texas,5141509,Karle Lacey Jr.,3,3,45
 401856865,2026,12,regular,Arizona,4801717,Noah Fifita,29,42,323
 401856865,2026,12,regular,Kansas State,5164321,Dillon Duff,7,15,110
 401856866,2026,12,regular,BYU,5141367,Bear Bachmeier,15,26,173
@@ -4633,49 +4633,49 @@ game_id,season,week,season_type,team,player_id,player,completions,attempts,yards
 401856868,2026,12,regular,West Virginia,5164314,Scotty Fox Jr.,0,2,0
 401856869,2026,12,regular,Iowa State,5080403,Jaylen Raynor,14,23,109
 401856869,2026,12,regular,UCF,4911929,Alonza Barnett,17,27,255
+401856870,2026,12,regular,Arizona State,5209295,Jake Fette,17,27,232
 401856870,2026,12,regular,Arizona State,-5234, Team,0,1,0
 401856870,2026,12,regular,Arizona State,5209382,Cardae Mack,0,1,0
-401856870,2026,12,regular,Arizona State,5209295,Jake Fette,17,27,232
 401856870,2026,12,regular,Oklahoma State,5219834,Drew Mestemaker,30,40,294
 401856871,2026,12,regular,Baylor,5079555,D.J. Lagway,30,48,236
 401856871,2026,12,regular,Texas Tech,4773919,Thomas Castellanos,10,16,171
-401856872,2026,12,regular,TCU,5200482,Ed Small,0,1,0
 401856872,2026,12,regular,TCU,5141643,Adam Schobel,15,31,106
-401856872,2026,12,regular,Utah,5294263,Byrd Ficklin,0,1,0
+401856872,2026,12,regular,TCU,5200482,Ed Small,0,1,0
 401856872,2026,12,regular,Utah,5105849,Devon Dampier,18,28,278
+401856872,2026,12,regular,Utah,5294263,Byrd Ficklin,0,1,0
 401858302,2026,12,regular,Miami,5121169,Darian Mensah,25,37,241
-401858302,2026,12,regular,Virginia Tech,-7798, Team,0,1,0
 401858302,2026,12,regular,Virginia Tech,5144078,Ethan Grunkemeyer,22,35,168
+401858302,2026,12,regular,Virginia Tech,-7798, Team,0,1,0
 401858303,2026,12,regular,Clemson,5081434,Trent Pearman,17,27,164
-401858303,2026,12,regular,Clemson,5210003,Chris Denson,0,2,0
 401858303,2026,12,regular,Clemson,5112674,Bryant Wesco Jr.,0,1,0
+401858303,2026,12,regular,Clemson,5210003,Chris Denson,0,2,0
 401858303,2026,12,regular,Duke,4694149,Walker Eget,16,38,149
-401858304,2026,12,regular,Florida State,-5995, Team,0,1,0
 401858304,2026,12,regular,Florida State,4838679,Ashton Daniels,19,36,206
+401858304,2026,12,regular,Florida State,-5995, Team,0,1,0
 401858304,2026,12,regular,NC State,5079301,CJ Bailey,23,36,292
-401858305,2026,12,regular,North Carolina,-7741, Team,0,1,0
 401858305,2026,12,regular,North Carolina,5199937,Travis Burgess,25,45,354
+401858305,2026,12,regular,North Carolina,-7741, Team,0,1,0
 401858305,2026,12,regular,Virginia,4685696,Beau Pribula,19,24,297
 401858306,2026,12,regular,Louisville,5078278,Lincoln Kienholz,25,41,309
-401858306,2026,12,regular,Pittsburgh,5207640,Corey Dailey,3,8,22
 401858306,2026,12,regular,Pittsburgh,4714300,Holden Geriner,12,20,80
+401858306,2026,12,regular,Pittsburgh,5207640,Corey Dailey,3,8,22
 401858307,2026,12,regular,Notre Dame,5079369,C.J. Carr,19,29,312
 401858307,2026,12,regular,SMU,5084084,Kevin Jennings,24,45,216
 401858308,2026,12,regular,California,5164313,Jaron-Keawe Sagapolutele,14,21,127
 401858308,2026,12,regular,California,5054036,Jackson Brousseau,6,7,62
 401858308,2026,12,regular,California,5296106,Dominic Ingrassia,2,2,15
-401858308,2026,12,regular,Stanford,5143191,Micah Ford,1,1,1
 401858308,2026,12,regular,Stanford,4878681,Davis Warren,14,25,214
+401858308,2026,12,regular,Stanford,5143191,Micah Ford,1,1,1
 401858308,2026,12,regular,Stanford,4914482,Charlie Mirer,0,1,0
 401858309,2026,12,regular,Boston College,5307005,Mason McKenzie,14,24,131
+401858309,2026,12,regular,Syracuse,4870928,Malachi Nelson,12,26,202
 401858309,2026,12,regular,Syracuse,4685694,Steven Angeli,13,21,164
 401858309,2026,12,regular,Syracuse,5216837,Rich Belin,3,5,40
 401858309,2026,12,regular,Syracuse,-7579, Team,0,1,0
-401858309,2026,12,regular,Syracuse,4870928,Malachi Nelson,12,26,202
 401858310,2026,12,regular,Georgia Tech,5207610,Grady Adamson,6,8,58
 401858310,2026,12,regular,Georgia Tech,5191162,Alberto Mendoza,4,8,42
-401858310,2026,12,regular,Wake Forest,5186586,Ty Clark III,1,1,25
 401858310,2026,12,regular,Wake Forest,4920227,Giovanni Lopez,17,22,324
+401858310,2026,12,regular,Wake Forest,5186586,Ty Clark III,1,1,25
 401858527,2026,12,regular,Illinois,4795295,Katin Houser,21,39,318
 401858527,2026,12,regular,Iowa,5089314,Hank Brown,13,26,138
 401858528,2026,12,regular,Michigan,5141741,Bryce Underwood,11,24,127
@@ -4696,21 +4696,21 @@ game_id,season,week,season_type,team,player_id,player,completions,attempts,yards
 401858533,2026,12,regular,Purdue,5149006,Evans Chuba,0,2,0
 401858533,2026,12,regular,Wisconsin,5125715,Colton Joseph,12,18,114
 401858533,2026,12,regular,Wisconsin,5141505,Eugene Hilton Jr.,1,1,13
-401858534,2026,12,regular,Maryland,4872721,Cardell Williams,0,1,0
 401858534,2026,12,regular,Maryland,5141695,Malik Washington,24,38,251
+401858534,2026,12,regular,Maryland,4872721,Cardell Williams,0,1,0
 401858534,2026,12,regular,USC,4685454,Jayden Maiava,21,35,237
-401858535,2026,12,regular,Indiana,4695867,Grant Wilson,8,16,119
 401858535,2026,12,regular,Indiana,4685401,Josh Hoover,7,13,121
-401858535,2026,12,regular,Washington,5166797,Dezmen Roebuck,1,1,27
+401858535,2026,12,regular,Indiana,4695867,Grant Wilson,8,16,119
 401858535,2026,12,regular,Washington,5079653,Demond Williams Jr.,24,41,227
-401860918,2026,12,regular,Colorado State,-5691, Team,0,1,0
+401858535,2026,12,regular,Washington,5166797,Dezmen Roebuck,1,1,27
 401860918,2026,12,regular,Colorado State,5079443,Hauss Hejny,27,37,413
+401860918,2026,12,regular,Colorado State,-5691, Team,0,1,0
 401860918,2026,12,regular,Fresno State,5010409,Jayden Mandal,15,17,191
 401860918,2026,12,regular,Fresno State,5146667,Khristian Martin,2,4,19
 401860919,2026,12,regular,Oregon State,4685497,Maalik Murphy,20,29,276
-401860919,2026,12,regular,Utah State,-7774, Team,0,1,0
-401860919,2026,12,regular,Utah State,5151339,Anthony Garcia,1,1,25
 401860919,2026,12,regular,Utah State,4923285,McCae Hillstead,20,33,277
+401860919,2026,12,regular,Utah State,5151339,Anthony Garcia,1,1,25
+401860919,2026,12,regular,Utah State,-7774, Team,0,1,0
 401860920,2026,12,regular,Texas State,5148803,Brad Jackson,11,19,122
 401860920,2026,12,regular,Washington State,5263246,Owen Eshelman,21,33,150
 401860925,2026,12,regular,Boise State,4870513,Maddux Madsen,23,35,311
@@ -4726,8 +4726,8 @@ game_id,season,week,season_type,team,player_id,player,completions,attempts,yards
 401862831,2026,12,regular,Army,5150297,Cale Hellums,7,16,65
 401862831,2026,12,regular,Army,5293684,Bryson Luter,1,1,19
 401862831,2026,12,regular,Army,5150316,Samari Howard,0,1,0
-401862831,2026,12,regular,East Carolina,5226083,Jason Dickerson,1,1,7
 401862831,2026,12,regular,East Carolina,5075800,Emory Williams,15,23,130
+401862831,2026,12,regular,East Carolina,5226083,Jason Dickerson,1,1,7
 401862832,2026,12,regular,Charlotte,4801306,Conner Harrell,16,26,69
 401862832,2026,12,regular,Charlotte,5272738,Jaylen White,2,3,17
 401862832,2026,12,regular,Tulsa,5224011,Baylor Hayes,21,29,285
@@ -4735,19 +4735,19 @@ game_id,season,week,season_type,team,player_id,player,completions,attempts,yards
 401862833,2026,12,regular,South Florida,5079542,Luke Kromenhoek,32,49,385
 401862834,2026,12,regular,Memphis,5165807,Marcus Stokes,18,33,202
 401862834,2026,12,regular,Navy,5220473,Jackson Gutierrez,4,11,110
-401862835,2026,12,regular,North Texas,5159360,James Tyre,4,7,63
 401862835,2026,12,regular,North Texas,5175092,Chris Jimerson Jr.,8,16,124
-401862835,2026,12,regular,Tulane,5296695,Brooks Moore,0,1,0
+401862835,2026,12,regular,North Texas,5159360,James Tyre,4,7,63
 401862835,2026,12,regular,Tulane,5291713,Trace Johnson,17,21,283
 401862835,2026,12,regular,Tulane,5219709,Dagan Bruno,0,1,0
+401862835,2026,12,regular,Tulane,5296695,Brooks Moore,0,1,0
 401862836,2026,12,regular,UAB,5057381,Ryder Burton,10,25,118
 401862836,2026,12,regular,UTSA,4775136,Owen McCown,12,20,112
 401862836,2026,12,regular,UTSA,5296013,Mark Wiepert,1,1,27
 401862836,2026,12,regular,UTSA,-103071, Team,0,1,0
 401864541,2026,12,regular,Hawai'i,5101124,Micah Alejado,12,21,95
 401864541,2026,12,regular,Hawai'i,5211117,Bjorn Jurgensen,8,15,46
-401864541,2026,12,regular,Nevada,5265060,Reeve Slone,0,1,0
 401864541,2026,12,regular,Nevada,4819250,AJ Bianco,8,18,106
+401864541,2026,12,regular,Nevada,5265060,Reeve Slone,0,1,0
 401864542,2026,12,regular,New Mexico,5122887,Luke Moga,22,40,234
 401864542,2026,12,regular,Wyoming,5296625,Landon Sims,13,23,142
 401864543,2026,12,regular,North Dakota State,5087156,Nathan Hayes,15,23,247
@@ -4755,52 +4755,52 @@ game_id,season,week,season_type,team,player_id,player,completions,attempts,yards
 401864543,2026,12,regular,Northern Illinois,4881032,Taron Dickens,20,29,260
 401864544,2026,12,regular,San José State,5295238,Luke Weaver,21,40,250
 401864544,2026,12,regular,UNLV,4870607,Jackson Arnold,17,27,197
-401864545,2026,12,regular,Air Force,5449066,Howard Fisher IV,0,1,0
-401864545,2026,12,regular,Air Force,5223110,Maguire Martin,1,1,35
 401864545,2026,12,regular,Air Force,5306440,Evan Medders,3,4,122
+401864545,2026,12,regular,Air Force,5223110,Maguire Martin,1,1,35
+401864545,2026,12,regular,Air Force,5449066,Howard Fisher IV,0,1,0
 401864545,2026,12,regular,UTEP,5232049,Raymond Moore III,13,19,89
 401864545,2026,12,regular,UTEP,5327568,Bodey Weaver,1,1,3
-401866464,2026,12,regular,Ball State,5222761,Jamarion McDougle,0,1,0
 401866464,2026,12,regular,Ball State,5075392,Keldric Luster,20,33,257
 401866464,2026,12,regular,Ball State,-5317, Team,0,1,0
-401866464,2026,12,regular,Ohio,5244755,Levi Davis,3,4,24
+401866464,2026,12,regular,Ball State,5222761,Jamarion McDougle,0,1,0
 401866464,2026,12,regular,Ohio,5228762,Nick Poulos,9,13,155
+401866464,2026,12,regular,Ohio,5244755,Levi Davis,3,4,24
 401866465,2026,12,regular,Eastern Michigan,5094040,Brogan McCaughey,12,16,135
 401866465,2026,12,regular,Eastern Michigan,5144207,Jace Stuckey,6,9,7
 401866465,2026,12,regular,Western Michigan,5074245,Broc Lowry,12,18,106
-401866466,2026,12,regular,Kent State,5222633,Nolan Good,3,5,47
 401866466,2026,12,regular,Kent State,5119841,Dru Deshields,8,15,92
+401866466,2026,12,regular,Kent State,5222633,Nolan Good,3,5,47
 401866466,2026,12,regular,Miami (OH),5280838,Drew Bellisari,7,12,124
 401866467,2026,12,regular,Akron,5198324,Cibastian Broughton,10,17,165
 401866467,2026,12,regular,Massachusetts,5298739,Logan Inagawa,12,21,104
 401866468,2026,12,regular,Bowling Green,4912647,Austin Novosad,12,22,144
 401866468,2026,12,regular,Toledo,5082330,John Alan Richter,14,24,191
 401866469,2026,12,regular,Buffalo,5222591,Jason Wright,6,13,152
-401866469,2026,12,regular,Central Michigan,5295480,Marcus Beamon,4,4,27
 401866469,2026,12,regular,Central Michigan,5149056,Jadyn Glasser,10,19,101
-401866694,2026,12,regular,North Carolina A&T,5150663,Champ Long,1,2,4
+401866469,2026,12,regular,Central Michigan,5295480,Marcus Beamon,4,4,27
 401866694,2026,12,regular,North Carolina A&T,5164567,Kevin White,10,20,109
+401866694,2026,12,regular,North Carolina A&T,5150663,Champ Long,1,2,4
 401866694,2026,12,regular,UAlbany,5095216,Kai Coln,20,30,211
 401866694,2026,12,regular,UAlbany,5082909,Aidan Semo,1,1,-1
-401866695,2026,12,regular,Hampton,-6113, Team,0,1,0
 401866695,2026,12,regular,Hampton,5088851,Tre'Von Taylor,13,29,242
-401866695,2026,12,regular,Stony Brook,5091564,Aidan Leffler,3,6,19
-401866695,2026,12,regular,Stony Brook,5405801,Brittin Poffenbarger,2,5,52
+401866695,2026,12,regular,Hampton,-6113, Team,0,1,0
 401866695,2026,12,regular,Stony Brook,5226896,Quinn Boyd,12,19,120
+401866695,2026,12,regular,Stony Brook,5405801,Brittin Poffenbarger,2,5,52
+401866695,2026,12,regular,Stony Brook,5091564,Aidan Leffler,3,6,19
 401866696,2026,12,regular,Bryant,5226265,Brennan Myer,7,10,85
 401866696,2026,12,regular,Rhode Island,5226812,Alex McClelland,17,25,147
 401866696,2026,12,regular,Rhode Island,5301082,Ben Roden,1,1,3
-401866697,2026,12,regular,Campbell,-81909, Team,0,1,0
 401866697,2026,12,regular,Campbell,5154962,Kamden Sixkiller,26,40,323
 401866697,2026,12,regular,Campbell,5299326,Stevie Keener,1,1,21
+401866697,2026,12,regular,Campbell,-81909, Team,0,1,0
 401866697,2026,12,regular,Monmouth,5226663,Frankie Weaver,25,40,509
-401866698,2026,12,regular,Elon,-5914, Team,0,1,0
 401866698,2026,12,regular,Elon,5212705,Brady Stober,16,32,196
+401866698,2026,12,regular,Elon,-5914, Team,0,1,0
 401866698,2026,12,regular,Towson,5405931,Jacob Davis,35,46,345
 401866699,2026,12,regular,Maine,5300776,Michael McMaugh,10,23,188
 401866699,2026,12,regular,New Hampshire,5226704,Tommy McLeish,27,38,245
-401866700,2026,12,regular,Merrimack,5225304,Cole Meehan,1,1,5
 401866700,2026,12,regular,Merrimack,5146355,AJ Hairston,15,26,180
+401866700,2026,12,regular,Merrimack,5225304,Cole Meehan,1,1,5
 401866700,2026,12,regular,Sacred Heart,5225700,Jack Snyder,11,13,124
 401867812,2026,12,regular,Brown,5155943,James Murphy,16,28,149
 401867812,2026,12,regular,Dartmouth,5155398,Grayson Saunier,24,31,234
@@ -4811,14 +4811,14 @@ game_id,season,week,season_type,team,player_id,player,completions,attempts,yards
 401867844,2026,12,regular,Yale,5079683,Dante Reno,17,24,130
 401867854,2026,12,regular,Illinois State,5227699,Beckham Pellant,19,42,160
 401867854,2026,12,regular,South Dakota,5302115,Austyn Modrzewski,15,32,192
-401867864,2026,12,regular,Indiana State,5442088,Jayden Reed,1,1,26
 401867864,2026,12,regular,Indiana State,5442068,John Bargen,18,35,197
+401867864,2026,12,regular,Indiana State,5442088,Jayden Reed,1,1,26
 401867864,2026,12,regular,South Dakota State,5085784,Chase Mason,18,28,240
 401867864,2026,12,regular,South Dakota State,5151506,Josh Holst,3,6,38
 401867873,2026,12,regular,Murray State,5083941,Collin Shannon,17,27,259
 401867873,2026,12,regular,Murray State,5227854,Baxter Wright,1,3,2
-401867873,2026,12,regular,Northern Iowa,5150653,Ayden Price,1,1,6
 401867873,2026,12,regular,Northern Iowa,4826635,Jaxon Dailey,16,32,91
+401867873,2026,12,regular,Northern Iowa,5150653,Ayden Price,1,1,6
 401867881,2026,12,regular,North Dakota,5155528,Jerry Kaminski,29,38,387
 401867881,2026,12,regular,Southern Illinois,4697094,DJ Williams,22,35,268
 401867881,2026,12,regular,Southern Illinois,5227786,Jake Curry,1,1,1
@@ -4827,38 +4827,38 @@ game_id,season,week,season_type,team,player_id,player,completions,attempts,yards
 401867906,2026,12,regular,Duquesne,4695784,Carson Camp,10,20,120
 401867915,2026,12,regular,Long Island University,4837195,Luca Stanzani,12,18,126
 401867915,2026,12,regular,Long Island University,5095771,Ethan Greenwood,6,11,118
-401867915,2026,12,regular,Robert Morris,-7208, Team,0,2,0
 401867915,2026,12,regular,Robert Morris,4832789,Carson Haggard,27,42,275
+401867915,2026,12,regular,Robert Morris,-7208, Team,0,2,0
 401867927,2026,12,regular,Stonehill,5106897,Jack O'Connell,17,29,246
 401867927,2026,12,regular,Wagner,5440760,Jason Wiley,23,35,222
 401867959,2026,12,regular,Delaware State,5154019,Noah Brannock,22,38,262
 401867959,2026,12,regular,South Carolina State,5096134,Keely Watson,19,33,211
-401867965,2026,12,regular,Howard,5098448,Isaiah Freeman,9,17,90
 401867965,2026,12,regular,Howard,5405550,Ryan Umphrey,9,17,100
+401867965,2026,12,regular,Howard,5098448,Isaiah Freeman,9,17,90
 401867965,2026,12,regular,Norfolk State,5439441,Da'Jean Golmond,9,20,170
-401867971,2026,12,regular,Morgan State,5088896,Keith Jenkins Jr.,0,1,0
 401867971,2026,12,regular,Morgan State,5221616,Ade Olanegan,19,33,222
+401867971,2026,12,regular,Morgan State,5088896,Keith Jenkins Jr.,0,1,0
 401867971,2026,12,regular,North Carolina Central,5230073,Cobey Thompkins,11,15,171
 401867971,2026,12,regular,North Carolina Central,5159177,Joshua Jones,3,10,27
 401867998,2026,12,regular,Bucknell,5402059,Emmett Dowling,25,35,253
-401867998,2026,12,regular,Colgate,5226989,Joey Tomasso,10,16,93
 401867998,2026,12,regular,Colgate,5155751,Jackson Kilburg,4,10,99
+401867998,2026,12,regular,Colgate,5226989,Joey Tomasso,10,16,93
 401868015,2026,12,regular,Fordham,4812381,Gunnar Smith,14,25,163
 401868015,2026,12,regular,Holy Cross,5154302,David Lynch,16,23,218
-401868021,2026,12,regular,Georgetown,5152626,Jacob Holtschlag,2,4,14
 401868021,2026,12,regular,Georgetown,5402159,Gavin Beard,12,28,149
-401868021,2026,12,regular,Villanova,5301181,Braden Reed,1,1,18
+401868021,2026,12,regular,Georgetown,5152626,Jacob Holtschlag,2,4,14
 401868021,2026,12,regular,Villanova,4875733,Pat McQuaide,19,29,308
-401868032,2026,12,regular,Lafayette,5225800,Jakyre Henley,0,1,0
-401868032,2026,12,regular,Lafayette,5225799,Jason Penza,3,5,25
+401868021,2026,12,regular,Villanova,5301181,Braden Reed,1,1,18
 401868032,2026,12,regular,Lafayette,5271361,Eddie Jordan,21,24,347
+401868032,2026,12,regular,Lafayette,5225799,Jason Penza,3,5,25
+401868032,2026,12,regular,Lafayette,5225800,Jakyre Henley,0,1,0
 401868032,2026,12,regular,Lehigh,5402237,Patrick Coan,13,16,258
 401868039,2026,12,regular,Richmond,5299849,Jack Callaghan,6,14,101
 401868039,2026,12,regular,Richmond,5150671,Jaden Fair,1,1,20
 401868039,2026,12,regular,Richmond,5402261,Calum O'Shea,0,1,0
 401868039,2026,12,regular,William & Mary,5301114,Carter Carroll,9,25,106
-401868059,2026,12,regular,Abilene Christian,5110494,Marcos Davila,6,7,65
 401868059,2026,12,regular,Abilene Christian,5147465,Tucker Parks,15,26,255
+401868059,2026,12,regular,Abilene Christian,5110494,Marcos Davila,6,7,65
 401868059,2026,12,regular,Abilene Christian,4690984,Jayden York,1,1,3
 401868059,2026,12,regular,Eastern Kentucky,4714009,Myles Burkett,15,23,198
 401868069,2026,12,regular,Austin Peay,4870889,Chris Parson,13,28,155
@@ -4871,8 +4871,8 @@ game_id,season,week,season_type,team,player_id,player,completions,attempts,yards
 401868092,2026,12,regular,Portland State,5075571,John-Keawe Sagapolutele,28,41,370
 401868100,2026,12,regular,Idaho,4923050,Israel Carter,11,27,115
 401868100,2026,12,regular,Idaho,4832830,Joshua Wood,3,12,34
-401868100,2026,12,regular,Idaho State,5405721,Owen Tomich,0,1,0
 401868100,2026,12,regular,Idaho State,5224050,Davis Harsin,26,43,247
+401868100,2026,12,regular,Idaho State,5405721,Owen Tomich,0,1,0
 401868117,2026,12,regular,Montana,5153708,Keali'i Ah Yat,35,50,337
 401868117,2026,12,regular,Montana State,4684502,Justin Lamson,16,24,265
 401868117,2026,12,regular,Montana State,5083213,Jordan Reed,0,1,0
@@ -4883,24 +4883,24 @@ game_id,season,week,season_type,team,player_id,player,completions,attempts,yards
 401868178,2026,12,regular,Charleston Southern,5224320,Jared Echols,1,1,11
 401868178,2026,12,regular,Charleston Southern,5224323,Brandon Musch,1,3,10
 401868178,2026,12,regular,Charleston Southern,5402480,Brody Woolbright,1,1,3
-401868178,2026,12,regular,Eastern Illinois,5154306,Devin Whitlock,0,1,0
-401868178,2026,12,regular,Eastern Illinois,-5869, Team,0,1,0
-401868178,2026,12,regular,Eastern Illinois,5113896,Cole Lacrue,3,7,8
 401868178,2026,12,regular,Eastern Illinois,5083199,Jeremiah Salem,21,35,172
-401868193,2026,12,regular,Gardner-Webb,5439737,Lan Farmer,3,4,26
+401868178,2026,12,regular,Eastern Illinois,5113896,Cole Lacrue,3,7,8
+401868178,2026,12,regular,Eastern Illinois,-5869, Team,0,1,0
+401868178,2026,12,regular,Eastern Illinois,5154306,Devin Whitlock,0,1,0
 401868193,2026,12,regular,Gardner-Webb,4869817,Cole Pennington,20,31,186
+401868193,2026,12,regular,Gardner-Webb,5439737,Lan Farmer,3,4,26
 401868193,2026,12,regular,Gardner-Webb,-6031, Team,0,1,0
 401868193,2026,12,regular,Tennessee State,5162467,Daylin Lee,15,30,211
 401868203,2026,12,regular,Southeast Missouri State,5152442,Chance Wilson,6,15,94
 401868203,2026,12,regular,UT Martin,5299226,Tate Surber,19,31,405
 401868208,2026,12,regular,Lindenwood,5225648,Pops Battle,10,23,89
-401868208,2026,12,regular,Western Illinois,5299364,Cason Carswell,0,1,0
 401868208,2026,12,regular,Western Illinois,5165011,Kennedy McGill,8,16,96
-401868218,2026,12,regular,Butler,5224464,Jarrin Alley,1,3,17
+401868208,2026,12,regular,Western Illinois,5299364,Cason Carswell,0,1,0
 401868218,2026,12,regular,Butler,5224468,Gabe Passini,5,15,87
+401868218,2026,12,regular,Butler,5224464,Jarrin Alley,1,3,17
 401868218,2026,12,regular,Morehead State,5229448,David Parsons,22,37,238
-401868226,2026,12,regular,Davidson,5298578,Jim Franklin,1,3,7
 401868226,2026,12,regular,Davidson,5224535,Casey Bullock,14,23,203
+401868226,2026,12,regular,Davidson,5298578,Jim Franklin,1,3,7
 401868226,2026,12,regular,Marist,5088964,Sonny Mannino,18,29,252
 401868226,2026,12,regular,Marist,5298895,Jayden Taylor,1,1,1
 401868234,2026,12,regular,North Alabama,4685698,Destin Wade,15,28,223
@@ -4915,8 +4915,8 @@ game_id,season,week,season_type,team,player_id,player,completions,attempts,yards
 401868283,2026,12,regular,St. Thomas (MN),5151370,Anthony Policare,14,24,96
 401868283,2026,12,regular,Valparaiso,5089335,Rowan Keefe,13,24,84
 401868283,2026,12,regular,Valparaiso,5195374,Noah Ehrlich,6,13,30
-401868287,2026,12,regular,San Diego,5232445,CJ Ceron,2,2,32
 401868287,2026,12,regular,San Diego,5165884,Dom Nankil,19,26,237
+401868287,2026,12,regular,San Diego,5232445,CJ Ceron,2,2,32
 401868287,2026,12,regular,Stetson,5161159,Chris Stephenson,10,15,130
 401868287,2026,12,regular,Stetson,5226397,Kael Alexander,14,25,104
 401868294,2026,12,regular,Houston Christian,5154855,Cutter Stewart,18,28,179
@@ -4930,16 +4930,16 @@ game_id,season,week,season_type,team,player_id,player,completions,attempts,yards
 401868314,2026,12,regular,Northwestern State,5405870,Luke Delafield,0,1,0
 401868314,2026,12,regular,Stephen F. Austin,5303186,JT Kitna,14,19,253
 401868314,2026,12,regular,Stephen F. Austin,5303183,Bryson Broadway,11,13,164
-401868323,2026,12,regular,Nicholls,5439296,Jack Landry,0,2,0
 401868323,2026,12,regular,Nicholls,5226521,Preston Welch,8,29,90
+401868323,2026,12,regular,Nicholls,5439296,Jack Landry,0,2,0
 401868323,2026,12,regular,SE Louisiana,4685440,Kyle Lowe,16,24,153
 401868352,2026,12,regular,East Tennessee State,5164309,Mason Mims,17,25,118
 401868352,2026,12,regular,East Tennessee State,5114331,Suderian Harrison,2,2,28
-401868352,2026,12,regular,Mercer,5224266,Zachary Lowe,1,1,31
 401868352,2026,12,regular,Mercer,5193282,JP Pickles,11,20,65
+401868352,2026,12,regular,Mercer,5224266,Zachary Lowe,1,1,31
 401868353,2026,12,regular,Alabama State,5441396,Aaron Frye,19,31,173
-401868353,2026,12,regular,Prairie View A&M,5425111,Kaeden Smith,5,7,51
 401868353,2026,12,regular,Prairie View A&M,4801301,Tevin Carter,11,13,68
+401868353,2026,12,regular,Prairie View A&M,5425111,Kaeden Smith,5,7,51
 401868353,2026,12,regular,Prairie View A&M,4570154,Preston Brown,2,3,18
 401868365,2026,12,regular,Alcorn State,4878822,Jaylon Tolbert,25,39,362
 401868365,2026,12,regular,Alcorn State,-5186, Team,0,1,0
@@ -4949,9 +4949,9 @@ game_id,season,week,season_type,team,player_id,player,completions,attempts,yards
 401868380,2026,12,regular,Furman,5153361,Nehuel Garcia,3,5,38
 401868380,2026,12,regular,VMI,5225341,JoJo Crump,2,5,7
 401868396,2026,12,regular,The Citadel,5223107,Quentin Hayes,8,12,78
-401868396,2026,12,regular,Western Carolina,5441193,Patrick Harding,1,1,3
-401868396,2026,12,regular,Western Carolina,5301981,Michael Rossin,1,1,5
 401868396,2026,12,regular,Western Carolina,4875128,Lex Thomas,24,36,321
+401868396,2026,12,regular,Western Carolina,5301981,Michael Rossin,1,1,5
+401868396,2026,12,regular,Western Carolina,5441193,Patrick Harding,1,1,3
 401868941,2026,12,regular,Arkansas-Pine Bluff,5163068,Jack Schierholz,12,20,265
 401868941,2026,12,regular,Arkansas-Pine Bluff,5412069,Champion Edwards,0,1,0
 401868941,2026,12,regular,Texas Southern,4917305,Cam'Ron McCoy,6,13,30
@@ -4963,8 +4963,8 @@ game_id,season,week,season_type,team,player_id,player,completions,attempts,yards
 401869141,2026,12,regular,Lamar,5154911,Aiden McCown,14,29,160
 401869141,2026,12,regular,McNeese,5275329,Brady Barrier,13,18,164
 401869141,2026,12,regular,McNeese,5196964,Hutch Swilley,0,1,0
-401869149,2026,12,regular,East Texas A&M,5441947,Reese Mooney,13,27,129
 401869149,2026,12,regular,East Texas A&M,5441956,Nicky Johnson,10,16,140
+401869149,2026,12,regular,East Texas A&M,5441947,Reese Mooney,13,27,129
 401869149,2026,12,regular,Incarnate Word,5085112,Emmett Brown,18,29,313
 401869149,2026,12,regular,Incarnate Word,5152821,David Rasor,2,2,4
 401869929,2026,12,regular,App State,4870999,Malachi Singleton,19,32,188
@@ -4972,8 +4972,8 @@ game_id,season,week,season_type,team,player_id,player,completions,attempts,yards
 401869929,2026,12,regular,UL Monroe,5122054,Aidan Armenta,2,4,7
 401869938,2026,12,regular,Arkansas State,5123665,Trey Owens,18,28,209
 401869938,2026,12,regular,Louisiana Tech,5150998,Blake Baker,16,23,291
-401869938,2026,12,regular,Louisiana Tech,5121453,Eli Finley,0,1,0
 401869938,2026,12,regular,Louisiana Tech,5296376,Trey Kukuk,3,4,28
+401869938,2026,12,regular,Louisiana Tech,5121453,Eli Finley,0,1,0
 401869946,2026,12,regular,Coastal Carolina,5211952,Osiris Lopez,6,11,159
 401869946,2026,12,regular,Coastal Carolina,5296439,Deuce Bailey,15,27,131
 401869946,2026,12,regular,Louisiana,4871091,D'Wayne' Winfield,14,20,229
@@ -4985,8 +4985,8 @@ game_id,season,week,season_type,team,player_id,player,completions,attempts,yards
 401869958,2026,12,regular,Georgia State,-95576, Team,0,1,0
 401869958,2026,12,regular,Marshall,4432691,Carlos Del Rio-Wilson,12,23,199
 401871077,2026,12,regular,Delaware,5153846,Nick Minicucci,31,41,398
-401871077,2026,12,regular,New Mexico State,5220785,TJ Pride,1,1,20
 401871077,2026,12,regular,New Mexico State,5224084,Trey Hedden,17,33,258
+401871077,2026,12,regular,New Mexico State,5220785,TJ Pride,1,1,20
 401871078,2026,12,regular,Florida International,4870883,J.J. Kohl,27,39,231
 401871078,2026,12,regular,Kennesaw State,5382898,Landon Varnes,21,27,219
 401871079,2026,12,regular,Jacksonville State,5122157,Caden Creel,24,32,266
@@ -4995,20 +4995,20 @@ game_id,season,week,season_type,team,player_id,player,completions,attempts,yards
 401871080,2026,12,regular,Liberty,5138131,Deshawn Purdie,19,25,344
 401871080,2026,12,regular,Western Kentucky,4920158,Brock Glenn,24,47,273
 401871081,2026,12,regular,Middle Tennessee,5194626,Roman Gagliano,18,29,189
+401871081,2026,12,regular,Sam Houston,5212648,Mason Holtzclaw,16,25,191
 401871081,2026,12,regular,Sam Houston,5148427,Landyn Locke,2,4,19
 401871081,2026,12,regular,Sam Houston,5384797,Brett Holloway,2,4,-1
-401871081,2026,12,regular,Sam Houston,5212648,Mason Holtzclaw,16,25,191
 401871101,2026,12,regular,South Alabama,4869553,Bishop Davenport,20,28,267
-401871101,2026,12,regular,Southern Miss,-7384, Team,0,1,0
 401871101,2026,12,regular,Southern Miss,5079628,John White,21,35,294
-401872619,2026,12,regular,Pennsylvania,5442857,Simon Cofrancesco,1,1,4
+401871101,2026,12,regular,Southern Miss,-7384, Team,0,1,0
 401872619,2026,12,regular,Pennsylvania,5289943,Miles Teodecki,15,24,103
+401872619,2026,12,regular,Pennsylvania,5442857,Simon Cofrancesco,1,1,4
 401872619,2026,12,regular,Princeton,5302683,Ty Ciongoli,20,40,323
-401872643,2026,12,regular,Mercyhurst,5227557,Alex Gevaudan,1,7,4
 401872643,2026,12,regular,Mercyhurst,5304132,Tyler Tusai,14,21,174
+401872643,2026,12,regular,Mercyhurst,5227557,Alex Gevaudan,1,7,4
 401872643,2026,12,regular,New Haven,4685334,A.J. Duffy,12,24,94
 401891330,2026,12,regular,Chicago State,5440776,Jacob Tiberi,15,34,46
-401891330,2026,12,regular,Southern Utah,5441497,Jackson Rasmussen,0,3,0
 401891330,2026,12,regular,Southern Utah,5151171,Will Burns,7,10,125
 401891330,2026,12,regular,Southern Utah,5441452,Jackson Stevens,2,2,27
 401891330,2026,12,regular,Southern Utah,5146666,Noah Lugo,1,2,9
+401891330,2026,12,regular,Southern Utah,5441497,Jackson Rasmussen,0,3,0
