@@ -659,6 +659,10 @@ def grade_bankroll(df: pd.DataFrame, ledger: pd.DataFrame, at=None) -> pd.DataFr
     """
     at = at or now_utc()
     out = freeze_kicked_off(df, at=at)
+    # Empty CSV columns load as float64; make text columns object so 'win'/'loss'/status can be written.
+    for _c in ("result", "status"):
+        if _c in out.columns and out[_c].dtype != object:
+            out[_c] = out[_c].astype(object)
     if ledger is None or not len(ledger):
         return _recompute_balance(out)
 
