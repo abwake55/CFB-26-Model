@@ -1,9 +1,9 @@
 {
   "generated_from": {
     "walk_forward_games": 5184,
-    "live_2026_priced_settled": 301,
-    "all_2026_priced_settled": 711,
-    "excluded_2026_unpriced_fallback": 1270
+    "live_2026_priced_settled": 379,
+    "all_2026_priced_settled": 789,
+    "excluded_2026_unpriced_fallback": 1295
   },
   "raw": {
     "dev 2019-23": {
@@ -27,24 +27,24 @@
       "ece": 0.029508750560080857
     },
     "live 2026": {
-      "ece_noise_floor": 0.060309901957457904,
+      "ece_noise_floor": 0.05266002192956632,
       "label": "live 2026",
-      "n": 301,
-      "mean_pred_home": 0.595043701757755,
-      "home_win_rate": 0.6112956810631229,
-      "brier": 0.18103190388877916,
-      "log_loss": 0.5362054436940678,
-      "ece": 0.06975139318229168
+      "n": 379,
+      "mean_pred_home": 0.5913330754911507,
+      "home_win_rate": 0.6068601583113457,
+      "brier": 0.17996045521242587,
+      "log_loss": 0.5346273336126451,
+      "ece": 0.06135180445739224
     },
     "2026 all (incl. replay/backfill)": {
-      "ece_noise_floor": 0.03746267541282207,
+      "ece_noise_floor": 0.03598046929264521,
       "label": "2026 all (incl. replay/backfill)",
-      "n": 711,
-      "mean_pred_home": 0.6290497526991741,
-      "home_win_rate": 0.630098452883263,
-      "brier": 0.16891473316564398,
-      "log_loss": 0.5048858983722375,
-      "ece": 0.0332677755511665
+      "n": 789,
+      "mean_pred_home": 0.6239055203436942,
+      "home_win_rate": 0.6261089987325729,
+      "brier": 0.1695979527702912,
+      "log_loss": 0.5072240743091748,
+      "ece": 0.03541420816999814
     }
   },
   "corrections": {
@@ -122,27 +122,27 @@
     },
     {
       "split": "live 2026",
-      "n": 289,
-      "coverage": 0.9601328903654485,
-      "model_brier": 0.18845402876939618,
-      "market_brier": 0.18354453445139032,
-      "model_logloss": 0.5565061197532928,
-      "market_logloss": 0.5484097581838738,
-      "model_ece": 0.07073285737723546,
-      "market_ece": 0.09376166345228547,
-      "mean_abs_model_minus_market": 0.07821015133626966
+      "n": 367,
+      "coverage": 0.9683377308707124,
+      "model_brier": 0.18577009201455688,
+      "market_brier": 0.18189624069762103,
+      "model_logloss": 0.550561824239727,
+      "market_logloss": 0.5453607766629743,
+      "model_ece": 0.061850028129435734,
+      "market_ece": 0.07627464703734235,
+      "mean_abs_model_minus_market": 0.07244607629983497
     },
     {
       "split": "2026 all (incl. replay/backfill)",
-      "n": 666,
-      "coverage": 0.9367088607594937,
-      "model_brier": 0.18025313476450058,
-      "market_brier": 0.1802069579454567,
-      "model_logloss": 0.5368969056886327,
-      "market_logloss": 0.5398541927316562,
-      "model_ece": 0.03449976230040098,
-      "market_ece": 0.030241840258587414,
-      "mean_abs_model_minus_market": 0.06500443379685916
+      "n": 744,
+      "coverage": 0.9429657794676806,
+      "model_brier": 0.17978897474212935,
+      "market_brier": 0.17974379552587272,
+      "model_logloss": 0.5360205108547144,
+      "market_logloss": 0.5392471468809881,
+      "model_ece": 0.036195244155400846,
+      "market_ece": 0.027676900022536484,
+      "mean_abs_model_minus_market": 0.06354560372925497
     }
   ]
 }
