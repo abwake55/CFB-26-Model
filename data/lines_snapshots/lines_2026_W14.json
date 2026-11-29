@@ -1,0 +1,302 @@
+{
+  "season": 2026,
+  "week": 14,
+  "games": {
+    "401869546": {
+      "home": "Georgia Southern",
+      "away": "Louisiana Tech",
+      "kickoff": "2026-12-05T00:00:00.000Z",
+      "first_seen": "2026-11-29T21:34:33+00:00",
+      "first": {
+        "spread": -3.5,
+        "over_under": 51.5,
+        "home_ml": -160.0,
+        "away_ml": 136.0,
+        "sharp_spread": -3.5,
+        "sharp_total": 51.5,
+        "sharp_book": "lowvig"
+      },
+      "current": {
+        "spread": -3.5,
+        "over_under": 51.5,
+        "home_ml": -160.0,
+        "away_ml": 136.0,
+        "sharp_spread": -3.5,
+        "sharp_total": 51.5,
+        "sharp_book": "lowvig"
+      },
+      "updated": "2026-11-29T21:34:33+00:00",
+      "history": [
+        {
+          "ts": "2026-11-29T21:34:33+00:00",
+          "spread": -3.5,
+          "over_under": 51.5,
+          "home_ml": -160.0,
+          "away_ml": 136.0,
+          "sharp_spread": -3.5,
+          "sharp_total": 51.5,
+          "sharp_book": "lowvig"
+        }
+      ]
+    },
+    "401869535": {
+      "home": "Liberty",
+      "away": "Jacksonville State",
+      "kickoff": "2026-12-05T00:00:00.000Z",
+      "first_seen": "2026-11-29T21:34:33+00:00",
+      "first": {
+        "spread": -13.5,
+        "over_under": 52.0,
+        "home_ml": -550.0,
+        "away_ml": 415.0,
+        "sharp_spread": -13.5,
+        "sharp_total": 52.0,
+        "sharp_book": "lowvig"
+      },
+      "current": {
+        "spread": -13.5,
+        "over_under": 52.0,
+        "home_ml": -550.0,
+        "away_ml": 415.0,
+        "sharp_spread": -13.5,
+        "sharp_total": 52.0,
+        "sharp_book": "lowvig"
+      },
+      "updated": "2026-11-29T21:34:33+00:00",
+      "history": [
+        {
+          "ts": "2026-11-29T21:34:33+00:00",
+          "spread": -13.5,
+          "over_under": 52.0,
+          "home_ml": -550.0,
+          "away_ml": 415.0,
+          "sharp_spread": -13.5,
+          "sharp_total": 52.0,
+          "sharp_book": "lowvig"
+        }
+      ]
+    },
+    "401869533": {
+      "home": "Utah",
+      "away": "Texas Tech",
+      "kickoff": "2026-12-05T01:00:00.000Z",
+      "first_seen": "2026-11-29T21:34:33+00:00",
+      "first": {
+        "spread": -3.0,
+        "over_under": 61.5,
+        "home_ml": -146.0,
+        "away_ml": 120.0,
+        "sharp_spread": -3.0,
+        "sharp_total": 61.5,
+        "sharp_book": "betonlineag"
+      },
+      "current": {
+        "spread": -3.0,
+        "over_under": 61.5,
+        "home_ml": -146.0,
+        "away_ml": 120.0,
+        "sharp_spread": -3.0,
+        "sharp_total": 61.5,
+        "sharp_book": "betonlineag"
+      },
+      "updated": "2026-11-29T21:34:33+00:00",
+      "history": [
+        {
+          "ts": "2026-11-29T21:34:33+00:00",
+          "spread": -3.0,
+          "over_under": 61.5,
+          "home_ml": -146.0,
+          "away_ml": 120.0,
+          "sharp_spread": -3.0,
+          "sharp_total": 61.5,
+          "sharp_book": "betonlineag"
+        }
+      ]
+    },
+    "401869542": {
+      "home": "Boise State",
+      "away": "San Diego State",
+      "kickoff": "2026-12-05T01:00:00.000Z",
+      "first_seen": "2026-11-29T21:34:33+00:00",
+      "first": {
+        "spread": -16.5,
+        "over_under": 58.0,
+        "home_ml": -750.0,
+        "away_ml": 525.0,
+        "sharp_spread": -16.0,
+        "sharp_total": 58.0,
+        "sharp_book": "lowvig"
+      },
+      "current": {
+        "spread": -16.5,
+        "over_under": 58.0,
+        "home_ml": -750.0,
+        "away_ml": 525.0,
+        "sharp_spread": -16.0,
+        "sharp_total": 58.0,
+        "sharp_book": "lowvig"
+      },
+      "updated": "2026-11-29T21:34:33+00:00",
+      "history": [
+        {
+          "ts": "2026-11-29T21:34:33+00:00",
+          "spread": -16.5,
+          "over_under": 58.0,
+          "home_ml": -750.0,
+          "away_ml": 525.0,
+          "sharp_spread": -16.0,
+          "sharp_total": 58.0,
+          "sharp_book": "lowvig"
+        }
+      ]
+    },
+    "401869536": {
+      "home": "Buffalo",
+      "away": "Toledo",
+      "kickoff": "2026-12-05T17:00:00.000Z",
+      "first_seen": "2026-11-29T21:34:33+00:00",
+      "first": {
+        "spread": 7.5,
+        "over_under": 49.5,
+        "home_ml": 240.0,
+        "away_ml": -295.0,
+        "sharp_spread": 7.5,
+        "sharp_total": 49.5,
+        "sharp_book": "lowvig"
+      },
+      "current": {
+        "spread": 7.5,
+        "over_under": 49.5,
+        "home_ml": 240.0,
+        "away_ml": -295.0,
+        "sharp_spread": 7.5,
+        "sharp_total": 49.5,
+        "sharp_book": "lowvig"
+      },
+      "updated": "2026-11-29T21:34:33+00:00",
+      "history": [
+        {
+          "ts": "2026-11-29T21:34:33+00:00",
+          "spread": 7.5,
+          "over_under": 49.5,
+          "home_ml": 240.0,
+          "away_ml": -295.0,
+          "sharp_spread": 7.5,
+          "sharp_total": 49.5,
+          "sharp_book": "lowvig"
+        }
+      ]
+    },
+    "401858318": {
+      "home": "Miami",
+      "away": "Wake Forest",
+      "kickoff": "2026-12-05T17:00:00.000Z",
+      "first_seen": "2026-11-29T21:34:33+00:00",
+      "first": {
+        "spread": -3.0,
+        "over_under": 58.5,
+        "home_ml": -160.0,
+        "away_ml": 134.0,
+        "sharp_spread": -3.0,
+        "sharp_total": 58.5,
+        "sharp_book": "lowvig"
+      },
+      "current": {
+        "spread": -3.0,
+        "over_under": 58.5,
+        "home_ml": -160.0,
+        "away_ml": 134.0,
+        "sharp_spread": -3.0,
+        "sharp_total": 58.5,
+        "sharp_book": "lowvig"
+      },
+      "updated": "2026-11-29T21:34:33+00:00",
+      "history": [
+        {
+          "ts": "2026-11-29T21:34:33+00:00",
+          "spread": -3.0,
+          "over_under": 58.5,
+          "home_ml": -160.0,
+          "away_ml": 134.0,
+          "sharp_spread": -3.0,
+          "sharp_total": 58.5,
+          "sharp_book": "lowvig"
+        }
+      ]
+    },
+    "401869545": {
+      "home": "Georgia",
+      "away": "Texas",
+      "kickoff": "2026-12-05T21:00:00.000Z",
+      "first_seen": "2026-11-29T21:34:33+00:00",
+      "first": {
+        "spread": -9.5,
+        "over_under": 44.5,
+        "home_ml": -345.0,
+        "away_ml": 270.0,
+        "sharp_spread": -9.5,
+        "sharp_total": 44.5,
+        "sharp_book": "lowvig"
+      },
+      "current": {
+        "spread": -9.5,
+        "over_under": 44.5,
+        "home_ml": -345.0,
+        "away_ml": 270.0,
+        "sharp_spread": -9.5,
+        "sharp_total": 44.5,
+        "sharp_book": "lowvig"
+      },
+      "updated": "2026-11-29T21:34:33+00:00",
+      "history": [
+        {
+          "ts": "2026-11-29T21:34:33+00:00",
+          "spread": -9.5,
+          "over_under": 44.5,
+          "home_ml": -345.0,
+          "away_ml": 270.0,
+          "sharp_spread": -9.5,
+          "sharp_total": 44.5,
+          "sharp_book": "lowvig"
+        }
+      ]
+    },
+    "401869532": {
+      "home": "UTSA",
+      "away": "North Texas",
+      "kickoff": "2026-12-06T01:00:00.000Z",
+      "first_seen": "2026-11-29T21:34:33+00:00",
+      "first": {
+        "spread": -7.5,
+        "over_under": 52.5,
+        "home_ml": -300.0,
+        "away_ml": 245.0,
+        "sharp_spread": -7.5,
+        "sharp_total": 52.0,
+        "sharp_book": "lowvig"
+      },
+      "current": {
+        "spread": -7.5,
+        "over_under": 52.5,
+        "home_ml": -300.0,
+        "away_ml": 245.0,
+        "sharp_spread": -7.5,
+        "sharp_total": 52.0,
+        "sharp_book": "lowvig"
+      },
+      "updated": "2026-11-29T21:34:33+00:00",
+      "history": [
+        {
+          "ts": "2026-11-29T21:34:33+00:00",
+          "spread": -7.5,
+          "over_under": 52.5,
+          "home_ml": -300.0,
+          "away_ml": 245.0,
+          "sharp_spread": -7.5,
+          "sharp_total": 52.0,
+          "sharp_book": "lowvig"
+        }
+      ]
+    }
+  }
+}
