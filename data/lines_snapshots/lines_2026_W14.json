@@ -17,7 +17,7 @@
         "sharp_book": "lowvig"
       },
       "current": {
-        "spread": -3.5,
+        "spread": -3.0,
         "over_under": 51.5,
         "home_ml": -160.0,
         "away_ml": 136.0,
@@ -25,11 +25,21 @@
         "sharp_total": 51.5,
         "sharp_book": "lowvig"
       },
-      "updated": "2026-11-29T21:34:33+00:00",
+      "updated": "2026-11-30T02:35:27+00:00",
       "history": [
         {
           "ts": "2026-11-29T21:34:33+00:00",
           "spread": -3.5,
+          "over_under": 51.5,
+          "home_ml": -160.0,
+          "away_ml": 136.0,
+          "sharp_spread": -3.5,
+          "sharp_total": 51.5,
+          "sharp_book": "lowvig"
+        },
+        {
+          "ts": "2026-11-30T02:35:27+00:00",
+          "spread": -3.0,
           "over_under": 51.5,
           "home_ml": -160.0,
           "away_ml": 136.0,
@@ -62,7 +72,7 @@
         "sharp_total": 52.0,
         "sharp_book": "lowvig"
       },
-      "updated": "2026-11-29T21:34:33+00:00",
+      "updated": "2026-11-30T02:35:27+00:00",
       "history": [
         {
           "ts": "2026-11-29T21:34:33+00:00",
@@ -91,15 +101,15 @@
         "sharp_book": "betonlineag"
       },
       "current": {
-        "spread": -3.0,
+        "spread": -2.5,
         "over_under": 61.5,
-        "home_ml": -146.0,
+        "home_ml": -142.0,
         "away_ml": 120.0,
-        "sharp_spread": -3.0,
-        "sharp_total": 61.5,
+        "sharp_spread": -2.5,
+        "sharp_total": 62.0,
         "sharp_book": "betonlineag"
       },
-      "updated": "2026-11-29T21:34:33+00:00",
+      "updated": "2026-11-30T02:35:27+00:00",
       "history": [
         {
           "ts": "2026-11-29T21:34:33+00:00",
@@ -109,6 +119,16 @@
           "away_ml": 120.0,
           "sharp_spread": -3.0,
           "sharp_total": 61.5,
+          "sharp_book": "betonlineag"
+        },
+        {
+          "ts": "2026-11-30T02:35:27+00:00",
+          "spread": -2.5,
+          "over_under": 61.5,
+          "home_ml": -142.0,
+          "away_ml": 120.0,
+          "sharp_spread": -2.5,
+          "sharp_total": 62.0,
           "sharp_book": "betonlineag"
         }
       ]
@@ -136,7 +156,7 @@
         "sharp_total": 58.0,
         "sharp_book": "lowvig"
       },
-      "updated": "2026-11-29T21:34:33+00:00",
+      "updated": "2026-11-30T02:35:27+00:00",
       "history": [
         {
           "ts": "2026-11-29T21:34:33+00:00",
@@ -167,13 +187,13 @@
       "current": {
         "spread": 7.5,
         "over_under": 49.5,
-        "home_ml": 240.0,
-        "away_ml": -295.0,
+        "home_ml": 245.0,
+        "away_ml": -300.0,
         "sharp_spread": 7.5,
         "sharp_total": 49.5,
         "sharp_book": "lowvig"
       },
-      "updated": "2026-11-29T21:34:33+00:00",
+      "updated": "2026-11-30T02:35:27+00:00",
       "history": [
         {
           "ts": "2026-11-29T21:34:33+00:00",
@@ -181,6 +201,16 @@
           "over_under": 49.5,
           "home_ml": 240.0,
           "away_ml": -295.0,
+          "sharp_spread": 7.5,
+          "sharp_total": 49.5,
+          "sharp_book": "lowvig"
+        },
+        {
+          "ts": "2026-11-30T02:35:27+00:00",
+          "spread": 7.5,
+          "over_under": 49.5,
+          "home_ml": 245.0,
+          "away_ml": -300.0,
           "sharp_spread": 7.5,
           "sharp_total": 49.5,
           "sharp_book": "lowvig"
@@ -205,12 +235,12 @@
         "spread": -3.0,
         "over_under": 58.5,
         "home_ml": -160.0,
-        "away_ml": 134.0,
+        "away_ml": 135.0,
         "sharp_spread": -3.0,
         "sharp_total": 58.5,
         "sharp_book": "lowvig"
       },
-      "updated": "2026-11-29T21:34:33+00:00",
+      "updated": "2026-11-30T02:35:27+00:00",
       "history": [
         {
           "ts": "2026-11-29T21:34:33+00:00",
@@ -218,6 +248,16 @@
           "over_under": 58.5,
           "home_ml": -160.0,
           "away_ml": 134.0,
+          "sharp_spread": -3.0,
+          "sharp_total": 58.5,
+          "sharp_book": "lowvig"
+        },
+        {
+          "ts": "2026-11-30T02:35:27+00:00",
+          "spread": -3.0,
+          "over_under": 58.5,
+          "home_ml": -160.0,
+          "away_ml": 135.0,
           "sharp_spread": -3.0,
           "sharp_total": 58.5,
           "sharp_book": "lowvig"
@@ -241,19 +281,29 @@
       "current": {
         "spread": -9.5,
         "over_under": 44.5,
-        "home_ml": -345.0,
+        "home_ml": -350.0,
         "away_ml": 270.0,
         "sharp_spread": -9.5,
         "sharp_total": 44.5,
         "sharp_book": "lowvig"
       },
-      "updated": "2026-11-29T21:34:33+00:00",
+      "updated": "2026-11-30T02:35:27+00:00",
       "history": [
         {
           "ts": "2026-11-29T21:34:33+00:00",
           "spread": -9.5,
           "over_under": 44.5,
           "home_ml": -345.0,
+          "away_ml": 270.0,
+          "sharp_spread": -9.5,
+          "sharp_total": 44.5,
+          "sharp_book": "lowvig"
+        },
+        {
+          "ts": "2026-11-30T02:35:27+00:00",
+          "spread": -9.5,
+          "over_under": 44.5,
+          "home_ml": -350.0,
           "away_ml": 270.0,
           "sharp_spread": -9.5,
           "sharp_total": 44.5,
@@ -277,14 +327,14 @@
       },
       "current": {
         "spread": -7.5,
-        "over_under": 52.5,
+        "over_under": 53.0,
         "home_ml": -300.0,
         "away_ml": 245.0,
         "sharp_spread": -7.5,
-        "sharp_total": 52.0,
+        "sharp_total": 53.5,
         "sharp_book": "lowvig"
       },
-      "updated": "2026-11-29T21:34:33+00:00",
+      "updated": "2026-11-30T02:35:27+00:00",
       "history": [
         {
           "ts": "2026-11-29T21:34:33+00:00",
@@ -294,6 +344,53 @@
           "away_ml": 245.0,
           "sharp_spread": -7.5,
           "sharp_total": 52.0,
+          "sharp_book": "lowvig"
+        },
+        {
+          "ts": "2026-11-30T02:35:27+00:00",
+          "spread": -7.5,
+          "over_under": 53.0,
+          "home_ml": -300.0,
+          "away_ml": 245.0,
+          "sharp_spread": -7.5,
+          "sharp_total": 53.5,
+          "sharp_book": "lowvig"
+        }
+      ]
+    },
+    "401874049": {
+      "home": "New Mexico",
+      "away": "North Dakota State",
+      "kickoff": "2026-12-05T02:00:00.000Z",
+      "first_seen": "2026-11-30T02:35:27+00:00",
+      "first": {
+        "spread": -7.0,
+        "over_under": 40.5,
+        "home_ml": -275.0,
+        "away_ml": 220.0,
+        "sharp_spread": -7.0,
+        "sharp_total": 40.5,
+        "sharp_book": "lowvig"
+      },
+      "current": {
+        "spread": -7.0,
+        "over_under": 40.5,
+        "home_ml": -275.0,
+        "away_ml": 220.0,
+        "sharp_spread": -7.0,
+        "sharp_total": 40.5,
+        "sharp_book": "lowvig"
+      },
+      "updated": "2026-11-30T02:35:27+00:00",
+      "history": [
+        {
+          "ts": "2026-11-30T02:35:27+00:00",
+          "spread": -7.0,
+          "over_under": 40.5,
+          "home_ml": -275.0,
+          "away_ml": 220.0,
+          "sharp_spread": -7.0,
+          "sharp_total": 40.5,
           "sharp_book": "lowvig"
         }
       ]
