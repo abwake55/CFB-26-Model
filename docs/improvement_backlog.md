@@ -1,0 +1,74 @@
+# Improvement backlog
+
+One idea per pass. Choose cutoffs on 2019–2023 only. Score 2024–2025 once.
+Promote a signal to 1u only after 50+ live bets with mean CLV > 0 against
+both the consensus close and the sharp close, and ATS ≥ 52.4%. Demote to
+paper if live CLV is ≤ 0 after 30 bets. New signals start as paper or 0.25u.
+Do not redo a row in the tested list unless the data definition changed.
+
+## Tested — do not redo
+
+| Idea | Result | Where |
+|---|---|---|
+| Same-season final SP+ as a feature | Leak. Fixed by shifting to prior-season SP+. Main-model spreads at edge ≥3 are 51.8% / −1.2% ROI (2019–25) and stay paper. | `docs/leak_fix_2026-11-24.md` |
+| Closing spread as a feature; observed game-day weather in training | Removed. | same |
+| LightGBM `num_leaves` 63 vs 15 vs 7 | 7 won on out-of-sample MAE. | same |
+| Platt and isotonic on win probability | Neither cleared the ship bar. Probabilities left as-is. | `docs/calibration_2026-11-24.md` |
+| Key-number margin pricer as a bet filter | Holdout cover Brier does not beat a coin flip. Do not size or filter by the pricer's EV. | `docs/key_number_pricing.md` |
+| Main model at the close, edge ≥2–6 | Dev and the dev-chosen rule lose to −110. Paper only. | `docs/spread_research_2026-11-24.md` |
+| Main model at the opener, edge ≥4 | Dev +4.52%. Holdout 26-33, −15.87%, CLV −0.08. | same |
+| Opener-anchored residual | Holdout −5.63% ROI. | same |
+| Market-free margin vs opener, gap ≥11 | Small-n holdout positive. Superseded by the gap ≥5 flag below. | same |
+| Blend of main and opener-anchored, edge ≥3 | Holdout 124-124, −4.55%. | same |
+| In-season ratings as residual features (18 settings) | Every setting worsened dev residual MAE. Not adopted. | same |
+| In-season ratings inside the market-free margin (pr 0.8, λ 2) | Adopted as the opener-gap model. Flag at \|gap\| ≥ 5. Holdout ROI still negative (−0.99%, CLV +0.42). Paper or 0.25u. | `src/opener_gap.py` |
+| Pre-kickoff QB stability features | Did not lower holdout error enough to adopt. | spread research |
+| Confirmed starter as a feature | Lowers error but the starter is not known at the opener. Game-day check only. | `docs/bowl_module_2026-11-24.md` |
+| Regular-season "primary QB out" as a bet | Close already prices it. Dev cover vs close +0.28 ± 0.54. Not a signal. | same |
+| Segment rules on main-model edge ≥3 (weeks, home, P4, dogs, conference) | A few dev-and-holdout positives. None beats 52.4% after the ~32 tests. Leads, not rules. | `outputs/research/segments.csv` |
+| Bet only when the line moves toward the model | Did not hold. The against-the-move slice was one of ~20 filters. Not a rule. | spread research §5 |
+| Sharp vs soft, 2026 archive only | \|gap\| ≥ 0.5: 58-48-2, +4.46%, p=0.35. Not significant. Needs a paid sharp history to extend backward. | same |
+| Prediction Tracker: consensus gap, Massey, Sagarin, low-disagreement filters | Weaker than FPI or failed the holdout. | `docs/prediction_tracker_signals_2026-11-24.md` |
+| PT FPI − opener gap ≥ 7 | Adopted at 0.25–0.5u. Dev 133-88-4, +14.89%, CLV +2.71. Holdout 50-39-2, +7.25%, CLV +0.80. Live 2026 still n=6. | `models/pt_rule.json` |
+| High-total under, close ≥ 65 | Best dev ROI, holdout 23-26, −10.39%. Not used. | `docs/high_total_under_2026-11-24.md` |
+| High-total under, first total ≥ 60 | Adopted at 0.25u. Holdout at the opener 118-90-1, +8.30%, CLV +0.70. | `src/high_total_under.py` |
+| Lookahead and sandwich spots | The old lift was the SP+ leak. With prior-season SP+ they add no demonstrated out-of-sample spread value. | `src/situational.py`, leak-fix doc |
+| Bowl adjustment (QB change, coach, portal), 27 variants, \|adj\| ≥ 2 | Holdout 29-18-1, +17.4%, but p≈0.06 after the search. Paper only. CLV is 0 at the close. | `docs/bowl_module_2026-11-24.md` |
+| Bowl portal counts | Slope on the cover margin ≈ 0. | same |
+| Draft rounds 1–3 as an opt-out proxy | Post-hoc. Research only. Never a live rule. | same |
+| Opener-gap and PT FPI inside bowls | Holdout opener-gap 13-22. PT 1-5. Paper only in bowls. | same |
+| Bowl underdogs, and underdogs of 7+ | Negative in dev and holdout. | same |
+| Bowl rest: bet the more-rested side, gap ≥ 7 days | **Fail.** See the 2026-11-30 entry below. | `docs/rest_advantage_2026-11-30.md` |
+
+## 2026-11-30 — bowl rest advantage (fail)
+
+Bet the more-rested team in FBS bowls when the uncapped rest gap is at least
+T days. Four cutoffs on 2019–2023 (7, 10, 14, 21). Only ≥7 had n ≥ 30, so it
+was the chosen rule. Dev opener 21-21-0, 50.00%, −4.55% ROI, CLV −0.988,
+n=42. Holdout 2024–25 scored once: opener 6-16-0, 27.27%, −47.93% ROI, CLV
+−1.136, n=22. Same tickets at the close: dev 22-18-2 (+5.00%), holdout
+6-15-1 (−45.45%). Not shipped.
+
+Do not promote the mirror (bet the shorter-rested side) off this run. Dev
+opener was 21-21, so the mirror is the same losing price. The holdout mirror
+is 16-6 only because the pre-specified side failed.
+
+## Open — not yet a pre-specified test
+
+- Regular-season rest or bye weeks, as their own rule. Thresholds on
+  2019–2023, one score on 2024–2025. The 7-day cutoff has already been
+  applied to the 2026 regular-season ledger (live, both teams in the SP+
+  file: 21-15-2, +11.36% ROI at the close, CLV −0.083 on 6 openers). That
+  slice is spoiled as an unseen check. It is not evidence.
+- Pre-kickoff opt-outs. CFBD has no opt-out feed. The draft proxy is already
+  marked research-only because the draft happens after the bowl.
+- A real injury or depth-chart feed, if one is licensed. The game-day QB
+  check is still "likely," not confirmed. SportsDataIO's college injury
+  endpoint exists and does not publish a price (quote only). Do not buy it
+  from this note.
+- Historical Pinnacle / sharp closes, for the promotion rule's sharp-CLV
+  leg. The Odds API historical endpoint is paid. On 2026-11-30 the public
+  plans were $30/month (20,000 credits), $59 (100,000), $119 (5 million),
+  $249 (15 million). A historical snapshot costs 10 credits per region per
+  market, and Pinnacle is in the EU region, not `us`. This rest test did
+  not need it. The free credit budget was not spent.
