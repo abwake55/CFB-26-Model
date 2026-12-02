@@ -1,0 +1,17 @@
+Week 14 CFB — ready-to-place slip
+Paper bankroll $1,000. 1u = $20 (flat).
+
+Texas Tech/Utah under 61.5    $5 at -110 (sportsbook fallback)    worst acceptable: under 61.5 at -110
+San Diego State +16 vs Boise State    $5 at -110 (sportsbook fallback)    worst acceptable: San Diego State +16 at -110
+Mercer +7.5 vs North Dakota    $5 at -110 (sportsbook fallback)    worst acceptable: Mercer +7.5 at -110
+Tennessee Tech/Youngstown State under 62.5    $5 at -110 (sportsbook fallback)    worst acceptable: under 62.5 at -110
+Tennessee Tech +11.5 vs Youngstown State    $5 at -110 (sportsbook fallback)    worst acceptable: Tennessee Tech +11.5 at -110
+Harvard +18.5 vs Montana State    $5 at -110 (sportsbook fallback)    worst acceptable: Harvard +18.5 at -110
+Weber State +20.5 vs South Dakota State    $5 at -110 (sportsbook fallback)    worst acceptable: Weber State +20.5 at -110
+Montana/Tarleton State under 67.5    $5 at -110 (sportsbook fallback)    worst acceptable: under 67.5 at -110
+UCLA +13.5 vs Indiana    $5 at -110 (sportsbook fallback)    worst acceptable: UCLA +13.5 at -110
+Northern Arizona +9.5 vs South Dakota    $5 at -110 (sportsbook fallback)    worst acceptable: Northern Arizona +9.5 at -110
+
+2 additional flag(s) are paper only ($0) and are not on this ticket.
+
+Prices: sportsbook snapshot at -110. DraftKings Predictions contract prices were not publicly reachable from this environment (see docs/paper_bankroll.md).

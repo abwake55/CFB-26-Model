@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "basis": "live rows only (recorded before kickoff)",
-  "games_tracked": 1584,
+  "games_tracked": 1617,
   "games_completed": 1579,
   "live_brier": 0.24,
   "live_brier_n": 1579,
@@ -122,7 +122,8 @@
     6,
     8,
     9,
-    13
+    13,
+    14
   ],
   "not_live": {
     "backfill_not_live": {

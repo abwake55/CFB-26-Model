@@ -9,7 +9,7 @@
   },
   "w_ridge": 0.8,
   "val_season": 2026,
-  "val_rmse_pre_refit": 15.5062,
+  "val_rmse_pre_refit": 15.5126,
   "n_train": 6905,
   "features": [
     "sp_diff",
