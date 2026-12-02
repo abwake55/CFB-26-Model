@@ -10,8 +10,9 @@ Harvard +18.5 vs Montana State    $5 at -110 (sportsbook fallback)    worst acce
 Weber State +20.5 vs South Dakota State    $5 at -110 (sportsbook fallback)    worst acceptable: Weber State +20.5 at -110
 Montana/Tarleton State under 67.5    $5 at -110 (sportsbook fallback)    worst acceptable: under 67.5 at -110
 UCLA +13.5 vs Indiana    $5 at -110 (sportsbook fallback)    worst acceptable: UCLA +13.5 at -110
+North Texas +7.5 vs UTSA    $10 at -110 (sportsbook fallback)    worst acceptable: North Texas -8.5 at -110
 Northern Arizona +9.5 vs South Dakota    $5 at -110 (sportsbook fallback)    worst acceptable: Northern Arizona +9.5 at -110
 
-2 additional flag(s) are paper only ($0) and are not on this ticket.
+3 additional flag(s) are paper only ($0) and are not on this ticket.
 
 Prices: sportsbook snapshot at -110. DraftKings Predictions contract prices were not publicly reachable from this environment (see docs/paper_bankroll.md).
