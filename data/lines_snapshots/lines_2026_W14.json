@@ -640,11 +640,11 @@
         "over_under": 57.5,
         "home_ml": -200.0,
         "away_ml": 170.0,
-        "sharp_spread": -5.0,
-        "sharp_total": 57.0,
+        "sharp_spread": -4.5,
+        "sharp_total": 58.0,
         "sharp_book": "lowvig"
       },
-      "updated": "2026-12-04T21:49:23+00:00",
+      "updated": "2026-12-05T21:42:59+00:00",
       "history": [
         {
           "ts": "2026-11-29T21:34:33+00:00",
@@ -714,6 +714,16 @@
           "away_ml": 170.0,
           "sharp_spread": -5.0,
           "sharp_total": 57.0,
+          "sharp_book": "lowvig"
+        },
+        {
+          "ts": "2026-12-05T21:42:59+00:00",
+          "spread": -4.5,
+          "over_under": 57.5,
+          "home_ml": -200.0,
+          "away_ml": 170.0,
+          "sharp_spread": -4.5,
+          "sharp_total": 58.0,
           "sharp_book": "lowvig"
         }
       ]
@@ -811,14 +821,14 @@
       },
       "current": {
         "spread": -14.0,
-        "over_under": 38.0,
-        "home_ml": -650.0,
-        "away_ml": 476.0,
+        "over_under": 40.5,
+        "home_ml": -670.0,
+        "away_ml": 488.0,
         "sharp_spread": -14.0,
-        "sharp_total": 38.0,
+        "sharp_total": 40.5,
         "sharp_book": "lowvig"
       },
-      "updated": "2026-12-04T21:49:23+00:00",
+      "updated": "2026-12-05T21:42:59+00:00",
       "history": [
         {
           "ts": "2026-12-02T12:15:07+00:00",
@@ -848,6 +858,16 @@
           "away_ml": 476.0,
           "sharp_spread": -14.0,
           "sharp_total": 38.0,
+          "sharp_book": "lowvig"
+        },
+        {
+          "ts": "2026-12-05T21:42:59+00:00",
+          "spread": -14.0,
+          "over_under": 40.5,
+          "home_ml": -670.0,
+          "away_ml": 488.0,
+          "sharp_spread": -14.0,
+          "sharp_total": 40.5,
           "sharp_book": "lowvig"
         }
       ]

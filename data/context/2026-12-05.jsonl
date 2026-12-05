@@ -1,0 +1,1 @@
+{"_id": "a772e17360d17e5b03a0259909f9547b393483c2825b311193677acbc5fb811f", "game_id": 401869532, "kind": "weather", "observed_at": "2026-12-05T21:45:12.110249+00:00", "payload": {"is_dome": 0, "precipitation": 0.0, "temp_avg": 67.8, "wind_speed": 10.5}, "published_at": "2026-12-05T21:45:12.110249+00:00", "source_url": "https://api.open-meteo.com/v1/forecast"}
