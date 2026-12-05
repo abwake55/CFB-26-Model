@@ -1,0 +1,60 @@
+{
+  "season": 2026,
+  "week": 14,
+  "generated_at": "2026-12-05T22:47:50+00:00",
+  "games_checked": 3,
+  "qb_effect_pts": -0.68,
+  "changed": [
+    {
+      "game": "North Texas @ UTSA",
+      "kickoff": "2026-12-06T01:00:00.000Z",
+      "line_recorded": -4.5,
+      "line_now": -4.5,
+      "reasons": [
+        "pt edge -8.2 at the bet line -> -5.2 now",
+        "pt edge below 7 at the current line",
+        "North Texas new QB: James Tyre (1 starts; most-started Tayven Jackson; started last game, likely)"
+      ]
+    },
+    {
+      "game": "UCLA @ Indiana",
+      "kickoff": "2026-12-06T01:00:00.000Z",
+      "line_recorded": -14.0,
+      "line_now": -14.0,
+      "reasons": [
+        "opener_gap edge +22.5 at the bet line -> -5.0 now",
+        "opener_gap edge below 5 at the current line"
+      ]
+    },
+    {
+      "game": "Northern Arizona @ South Dakota",
+      "kickoff": "2026-12-06T03:00:00.000Z",
+      "line_recorded": -7.5,
+      "line_now": -7.5,
+      "reasons": [
+        "opener_gap edge -5.5 at the bet line -> -3.5 now",
+        "opener_gap edge below 5 at the current line"
+      ]
+    }
+  ],
+  "qb_changes": [
+    {
+      "team": "North Texas",
+      "primary_qb": "Tayven Jackson",
+      "likely_starter": "James Tyre",
+      "likely_starts": 1,
+      "source": "started last game",
+      "status": "likely"
+    },
+    {
+      "team": "UCLA",
+      "primary_qb": "Nico Iamaleava",
+      "likely_starter": "Ty Dieffenbach",
+      "likely_starts": 7,
+      "source": "started last game",
+      "status": "likely"
+    }
+  ],
+  "note": "Likely starters come from last game's box score unless data/context/qb_overrides.csv has confirmed news.",
+  "cfbd_calls": 2
+}
