@@ -1,0 +1,235 @@
+{
+  "season": 2026,
+  "generated_at": "2026-12-06T22:53:59+00:00",
+  "status": "paper",
+  "rule": "bowl adj [live] lam5 |adj|>=2 (at close)",
+  "n_games": 36,
+  "flags": [
+    {
+      "game": "Western Michigan vs Texas State",
+      "bowl": "Famous Idaho Potato Bowl",
+      "kickoff": "2026-12-21T19:30:00.000Z",
+      "pick": "Western Michigan",
+      "bowl_adj_pts": -2.2,
+      "expected_cover_pts": 3.64,
+      "expected_range80": [
+        1.68,
+        5.6
+      ],
+      "qb": {
+        "home": [
+          "Brad Jackson",
+          "started last game"
+        ],
+        "away": [
+          "Broc Lowry",
+          "started last game"
+        ]
+      },
+      "status": "paper"
+    },
+    {
+      "game": "Wyoming vs Tulane",
+      "bowl": "Isleta New Mexico Bowl",
+      "kickoff": "2026-12-24T19:30:00.000Z",
+      "pick": "Wyoming",
+      "bowl_adj_pts": -2.1,
+      "expected_cover_pts": 3.61,
+      "expected_range80": [
+        1.59,
+        5.63
+      ],
+      "qb": {
+        "home": [
+          "Trace Johnson",
+          "started last game"
+        ],
+        "away": [
+          "Landon Sims",
+          "started last game"
+        ]
+      },
+      "status": "paper"
+    },
+    {
+      "game": "Louisville vs Auburn",
+      "bowl": "TaxSlayer Gator Bowl",
+      "kickoff": "2026-12-30T16:30:00.000Z",
+      "pick": "Louisville",
+      "bowl_adj_pts": -2.8,
+      "expected_cover_pts": 3.83,
+      "expected_range80": [
+        2.05,
+        5.61
+      ],
+      "qb": {
+        "home": [
+          "Byrum Brown",
+          "started last game"
+        ],
+        "away": [
+          "Lincoln Kienholz",
+          "started last game"
+        ]
+      },
+      "status": "paper"
+    }
+  ],
+  "qb_watch": [
+    {
+      "team": "Air Force",
+      "primary_qb": "Liam Szarka",
+      "likely_starter": "Evan Medders",
+      "source": "started last game",
+      "status": "likely"
+    },
+    {
+      "team": "Arizona State",
+      "primary_qb": "Cutter Boley",
+      "likely_starter": "Jake Fette",
+      "source": "started last game",
+      "status": "likely"
+    },
+    {
+      "team": "Clemson",
+      "primary_qb": "Tait Reynolds",
+      "likely_starter": "Trent Pearman",
+      "source": "started last game",
+      "status": "likely"
+    },
+    {
+      "team": "East Carolina",
+      "primary_qb": "Emory Williams",
+      "likely_starter": "Mitch Griffis",
+      "source": "started last game",
+      "status": "likely"
+    },
+    {
+      "team": "Houston",
+      "primary_qb": "Conner Weigman",
+      "likely_starter": "Keisean Henderson",
+      "source": "started last game",
+      "status": "likely"
+    },
+    {
+      "team": "Illinois",
+      "primary_qb": "Katin Houser",
+      "likely_starter": "Dane Eisenmenger",
+      "source": "started last game",
+      "status": "likely"
+    },
+    {
+      "team": "James Madison",
+      "primary_qb": "Camden Coleman",
+      "likely_starter": "JC Evans",
+      "source": "started last game",
+      "status": "likely"
+    },
+    {
+      "team": "Kennesaw State",
+      "primary_qb": "Rickie Collins",
+      "likely_starter": "Landon Varnes",
+      "source": "started last game",
+      "status": "likely"
+    },
+    {
+      "team": "Memphis",
+      "primary_qb": "Marcus Stokes",
+      "likely_starter": "Air Noland",
+      "source": "primary QB in transfer portal",
+      "status": "likely"
+    },
+    {
+      "team": "Miami (OH)",
+      "primary_qb": "Caleb Heavner",
+      "likely_starter": "Drew Bellisari",
+      "source": "started last game",
+      "status": "likely"
+    },
+    {
+      "team": "Minnesota",
+      "primary_qb": "Drake Lindsey",
+      "likely_starter": "Brady Palmer",
+      "source": "primary QB in transfer portal",
+      "status": "likely"
+    },
+    {
+      "team": "New Mexico",
+      "primary_qb": "Toa Faavae",
+      "likely_starter": "Luke Moga",
+      "source": "started last game",
+      "status": "likely"
+    },
+    {
+      "team": "North Carolina",
+      "primary_qb": "Billy Edwards",
+      "likely_starter": "Travis Burgess",
+      "source": "started last game",
+      "status": "likely"
+    },
+    {
+      "team": "North Texas",
+      "primary_qb": "Tayven Jackson",
+      "likely_starter": "James Tyre",
+      "source": "started last game",
+      "status": "likely"
+    },
+    {
+      "team": "Northwestern",
+      "primary_qb": "Aidan Chiles",
+      "likely_starter": "Nicco Marchiol",
+      "source": "started last game",
+      "status": "likely"
+    },
+    {
+      "team": "Ohio",
+      "primary_qb": "Nick Poulos",
+      "likely_starter": "Levi Davis",
+      "source": "started last game",
+      "status": "likely"
+    },
+    {
+      "team": "Pittsburgh",
+      "primary_qb": "Mason Heintschel",
+      "likely_starter": "Corey Dailey",
+      "source": "started last game",
+      "status": "likely"
+    },
+    {
+      "team": "San Diego State",
+      "primary_qb": "Jayden Denegal",
+      "likely_starter": "Stone Saunders",
+      "source": "started last game",
+      "status": "likely"
+    },
+    {
+      "team": "Texas Tech",
+      "primary_qb": "Will Hammond",
+      "likely_starter": "Thomas Castellanos",
+      "source": "started last game",
+      "status": "likely"
+    },
+    {
+      "team": "Tulsa",
+      "primary_qb": "Baylor Hayes",
+      "likely_starter": "Dexter Williams II",
+      "source": "primary QB in transfer portal",
+      "status": "likely"
+    },
+    {
+      "team": "UCF",
+      "primary_qb": "Keyone Jenkins",
+      "likely_starter": "Alonza Barnett",
+      "source": "started last game",
+      "status": "likely"
+    },
+    {
+      "team": "Wyoming",
+      "primary_qb": "Tyler Hughes",
+      "likely_starter": "Landon Sims",
+      "source": "started last game",
+      "status": "likely"
+    }
+  ],
+  "cfbd_calls": 8
+}

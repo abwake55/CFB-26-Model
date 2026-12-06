@@ -78,5 +78,5 @@
     "slip_pattern": "outputs/picks/slip_2026_WNN.txt"
   },
   "pricing_note": "Prefer DraftKings Predictions public contract prices (fee-inclusive). When those are not reachable, use the sportsbook snapshot line at -110 and mark the row price_source=sportsbook_fallback.",
-  "last_updated": "2026-12-06T22:26:37+00:00"
+  "last_updated": "2026-12-06T22:56:01+00:00"
 }
