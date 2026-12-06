@@ -159,8 +159,8 @@
   "spread_target": "margin_residual",
   "totals_target": "ou_deviation",
   "trained_through": 2026,
-  "training_games": 6905,
-  "model_data_asof": "2026-11-29T03:00:00+00:00",
+  "training_games": 6914,
+  "model_data_asof": "2026-12-06T01:00:00+00:00",
   "calibration_method": "season_forward_sigmoid",
   "gbm_params": {
     "spread": {
