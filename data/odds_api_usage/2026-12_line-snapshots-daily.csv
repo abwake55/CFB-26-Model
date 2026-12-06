@@ -9,3 +9,5 @@ ts_utc,source,endpoint,regions,markets,credits_last,used,remaining
 2026-12-04T21:53:37+00:00,Line Snapshots (daily),sports(free),,,0,18,482
 2026-12-05T21:43:02+00:00,Line Snapshots (daily),odds,us,"h2h,spreads,totals",3,21,479
 2026-12-05T21:46:16+00:00,Line Snapshots (daily),sports(free),,,0,21,479
+2026-12-06T21:37:33+00:00,Line Snapshots (daily),odds,us,"h2h,spreads,totals",3,27,473
+2026-12-06T21:38:44+00:00,Line Snapshots (daily),sports(free),,,0,27,473

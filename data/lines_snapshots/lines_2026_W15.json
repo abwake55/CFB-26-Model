@@ -1,0 +1,43 @@
+{
+  "season": 2026,
+  "week": 15,
+  "games": {
+    "401862844": {
+      "home": "Army",
+      "away": "Navy",
+      "kickoff": "2026-12-12T20:00:00.000Z",
+      "first_seen": "2026-12-06T21:37:31+00:00",
+      "first": {
+        "spread": -1.0,
+        "over_under": 38.0,
+        "home_ml": -113.0,
+        "away_ml": -108.0,
+        "sharp_spread": -1.0,
+        "sharp_total": 38.0,
+        "sharp_book": "lowvig"
+      },
+      "current": {
+        "spread": -1.0,
+        "over_under": 38.0,
+        "home_ml": -113.0,
+        "away_ml": -108.0,
+        "sharp_spread": -1.0,
+        "sharp_total": 38.0,
+        "sharp_book": "lowvig"
+      },
+      "updated": "2026-12-06T21:37:31+00:00",
+      "history": [
+        {
+          "ts": "2026-12-06T21:37:31+00:00",
+          "spread": -1.0,
+          "over_under": 38.0,
+          "home_ml": -113.0,
+          "away_ml": -108.0,
+          "sharp_spread": -1.0,
+          "sharp_total": 38.0,
+          "sharp_book": "lowvig"
+        }
+      ]
+    }
+  }
+}
