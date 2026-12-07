@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T02:24:34.151191+00:00",
+  "generated_at": "2026-12-07T09:09:48.182923+00:00",
   "season": 2026,
   "week": 15,
   "mode": "research_not_validated_bets",
@@ -18,8 +18,25 @@
       "Win %": 58.1,
       "Push %": 0.0,
       "Calibration games": 1333,
-      "Quote updated": "2026-12-07T02:22:48Z",
+      "Quote updated": "2026-12-07T09:07:58Z",
       "Needs attention": "availability review required, prospective validation required"
+    },
+    {
+      "Game": "Navy at Army",
+      "Market": "totals",
+      "Pick": "Under",
+      "Line": 37.5,
+      "Odds": 100,
+      "Book": "fanduel",
+      "Tier": "RESEARCH_A",
+      "Status": "REVIEW",
+      "Estimated EV %": 3.94,
+      "Sampling lower EV %": 1.21,
+      "Win %": 52.0,
+      "Push %": 0.0,
+      "Calibration games": 5184,
+      "Quote updated": "2026-12-07T09:08:15Z",
+      "Needs attention": "availability review required, weather review required, prospective validation required"
     },
     {
       "Game": "Navy at Army",
@@ -35,7 +52,7 @@
       "Win %": 51.6,
       "Push %": 2.7,
       "Calibration games": 5184,
-      "Quote updated": "2026-12-07T02:23:17Z",
+      "Quote updated": "2026-12-07T09:07:54Z",
       "Needs attention": "availability review required, prospective validation required"
     }
   ]

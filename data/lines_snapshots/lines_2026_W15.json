@@ -18,14 +18,14 @@
       },
       "current": {
         "spread": -1.0,
-        "over_under": 38.0,
+        "over_under": 37.5,
         "home_ml": -114.0,
         "away_ml": -106.0,
         "sharp_spread": -1.0,
-        "sharp_total": 38.0,
+        "sharp_total": 37.5,
         "sharp_book": "lowvig"
       },
-      "updated": "2026-12-07T02:24:18+00:00",
+      "updated": "2026-12-07T09:08:32+00:00",
       "history": [
         {
           "ts": "2026-12-06T21:37:31+00:00",
@@ -45,6 +45,16 @@
           "away_ml": -106.0,
           "sharp_spread": -1.0,
           "sharp_total": 38.0,
+          "sharp_book": "lowvig"
+        },
+        {
+          "ts": "2026-12-07T09:08:32+00:00",
+          "spread": -1.0,
+          "over_under": 37.5,
+          "home_ml": -114.0,
+          "away_ml": -106.0,
+          "sharp_spread": -1.0,
+          "sharp_total": 37.5,
           "sharp_book": "lowvig"
         }
       ]
