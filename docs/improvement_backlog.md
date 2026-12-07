@@ -39,6 +39,8 @@ Do not redo a row in the tested list unless the data definition changed.
 | Opener-gap and PT FPI inside bowls | Holdout opener-gap 13-22. PT 1-5. Paper only in bowls. | same |
 | Bowl underdogs, and underdogs of 7+ | Negative in dev and holdout. | same |
 | Bowl rest: bet the more-rested side, gap ≥ 7 days | **Fail.** See the 2026-11-30 entry below. | `docs/rest_advantage_2026-11-30.md` |
+| High-total under (first total ≥ 60) inside bowls / CFP | **Fail.** Dev 24-33, −19.62%. Holdout 4-4, n=8. Stays 0u in bowls. See the 2026-12-07 entry. | `docs/bowl_high_total_under_2026-12-07.md` |
+| Every bowl under (no threshold) | Context only. Dev 89-98-1, −9.14%; holdout 49-43, +1.68%. Not a signal. | same |
 
 ## 2026-11-30 — bowl rest advantage (fail)
 
@@ -52,6 +54,23 @@ n=42. Holdout 2024–25 scored once: opener 6-16-0, 27.27%, −47.93% ROI, CLV
 Do not promote the mirror (bet the shorter-rested side) off this run. Dev
 opener was 21-21, so the mirror is the same losing price. The holdout mirror
 is 16-6 only because the pre-specified side failed.
+
+## 2026-12-07 — high-total under in bowls (fail)
+
+The adopted regular-season rule (first total ≥ 60) applied to FBS bowl / CFP
+games, threshold inherited and not re-fit (one rule plus an all-unders
+context row; two rules total). Dev 2019–23: 24-33-0, 42.11%, −19.62% ROI,
+CLV +1.03 on the 34 games with an opener (2019–20 have no CFBD bowl
+opening totals and were graded at the close), n=57. Holdout 2024–25 scored
+once: 4-4-0, 50.00%, −4.55%, CLV +0.41, n=8. Not shipped. High bowl totals
+drop before kickoff (opt-out pricing) yet still go over the opener. No 2026
+bowls have been played, so there is no live check yet.
+
+Live ledger read on the same day (no demotions — no small-stake signal has
+30 graded bets): high-total under n=11, 3-8, CLV −0.09 consensus / +0.25
+sharp (6); opener-gap n=24, 13-10-1, CLV +1.08 / +1.70; PT FPI n=14, 9-5,
+CLV −1.46 / −1.50 at the bet line (+0.50 / +0.62 at the opener). Re-check
+the high-total under and PT CLV when each reaches 30.
 
 ## Open — not yet a pre-specified test
 

@@ -1,0 +1,281 @@
+game_id,season,week,start_date,neutral_site,home_team,away_team,home_conference,away_conference,home_classification,away_classification,home_points,away_points,notes,venue,points,close_total,open_total,decision_line,line_src
+401135260,2019,1,2019-12-20T19:00:00.000Z,True,Charlotte,Buffalo,Conference USA,Mid-American,fbs,fbs,9,31,MAKERS WANTED BAHAMAS BOWL,Thomas A. Robinson National Stadium,40,51.5,,51.5,close
+401135261,2019,1,2019-12-21T00:30:00.000Z,True,Kent State,Utah State,Mid-American,Mountain West,fbs,fbs,51,41,TROPICAL SMOOTHIE CAFE FRISCO BOWL,Toyota Stadium,92,71.5,,71.5,close
+401135263,2019,1,2019-12-21T19:00:00.000Z,True,San Diego State,Central Michigan,Mountain West,Mid-American,fbs,fbs,48,11,NEW MEXICO BOWL,University Stadium (NM),59,40.5,,40.5,close
+401147693,2019,1,2019-12-21T19:30:00.000Z,True,Georgia Southern,Liberty,Sun Belt,FBS Independents,fbs,fbs,16,23,FBC MORTGAGE CURE BOWL,Orlando City Stadium,39,58.5,,58.5,close
+401135264,2019,1,2019-12-21T20:30:00.000Z,False,Florida Atlantic,SMU,Conference USA,American Athletic,fbs,fbs,52,28,CHERIBUNDI BOCA RATON BOWL,FAU Stadium,80,63.5,,63.5,close
+401135265,2019,1,2019-12-21T22:30:00.000Z,True,Arkansas State,Florida International,Sun Belt,Conference USA,fbs,fbs,34,26,CAMELLIA BOWL,Cramton Bowl,60,59.5,,59.5,close
+401135266,2019,1,2019-12-22T00:30:00.000Z,True,Washington,Boise State,Pac-12,Mountain West,fbs,fbs,38,7,MITSUBISHI MOTORS LAS VEGAS BOWL,Sam Boyd Stadium,45,48.0,,48.0,close
+401135267,2019,1,2019-12-22T02:00:00.000Z,True,UAB,App State,Conference USA,Sun Belt,fbs,fbs,17,31,R+L CARRIERS NEW ORLEANS BOWL,Caesars Superdome,48,47.5,,47.5,close
+401135268,2019,1,2019-12-23T19:30:00.000Z,True,Marshall,UCF,Conference USA,American Athletic,fbs,fbs,25,48,BAD BOY MOWERS GASPARILLA BOWL,Raymond James Stadium,73,59.5,,59.5,close
+401135269,2019,1,2019-12-25T01:00:00.000Z,True,BYU,Hawai'i,FBS Independents,Mountain West,fbs,fbs,34,38,SOFI HAWAI'I BOWL,Aloha Stadium,72,65.0,,65.0,close
+401135270,2019,1,2019-12-26T21:00:00.000Z,True,Miami,Louisiana Tech,ACC,Conference USA,fbs,fbs,0,14,WALK-ON'S INDEPENDENCE BOWL,Independence Stadium,14,49.5,,49.5,close
+401135271,2019,1,2019-12-27T01:00:00.000Z,True,Eastern Michigan,Pittsburgh,Mid-American,ACC,fbs,fbs,30,34,QUICK LANE BOWL,Ford Field,64,51.0,,51.0,close
+401135272,2019,1,2019-12-27T17:00:00.000Z,True,Temple,North Carolina,American Athletic,ACC,fbs,fbs,13,55,MILITARY BOWL PRESENTED BY NORTHROP GRUMMAN,Navy-Marine Corps Memorial Stadium,68,56.5,,56.5,close
+401135273,2019,1,2019-12-27T20:20:00.000Z,True,Wake Forest,Michigan State,ACC,Big Ten,fbs,fbs,21,27,NEW ERA PINSTRIPE BOWL,Yankee Stadium,48,51.5,,51.5,close
+401135274,2019,1,2019-12-27T23:45:00.000Z,True,Texas A&M,Oklahoma State,SEC,Big 12,fbs,fbs,24,21,ACADEMY SPORTS + OUTDOORS TEXAS BOWL,NRG Stadium,45,55.0,,55.0,close
+401136253,2019,1,2019-12-28T01:00:00.000Z,True,Iowa,USC,Big Ten,Pac-12,fbs,fbs,49,24,SAN DIEGO COUNTY CREDIT UNION HOLIDAY BOWL,Qualcomm Stadium,73,54.5,,54.5,close
+401135275,2019,1,2019-12-28T03:15:00.000Z,True,Washington State,Air Force,Pac-12,Mountain West,fbs,fbs,21,31,CHEEZ-IT BOWL,Chase Field,52,71.5,,71.5,close
+401135277,2019,1,2019-12-28T17:00:00.000Z,True,Penn State,Memphis,Big Ten,American Athletic,fbs,fbs,53,39,GOODYEAR COTTON BOWL CLASSIC,AT&T Stadium,92,59.5,,59.5,close
+401135276,2019,1,2019-12-28T17:00:00.000Z,True,Iowa State,Notre Dame,Big 12,FBS Independents,fbs,fbs,9,33,CAMPING WORLD BOWL,Camping World Stadium,42,54.5,,54.5,close
+401135278,2019,1,2019-12-28T21:20:00.000Z,True,LSU,Oklahoma,SEC,Big 12,fbs,fbs,63,28,CHICK-FIL-A PEACH BOWL - CFP SEMIFINAL,Mercedes-Benz Stadium,91,75.5,,75.5,close
+401135279,2019,1,2019-12-29T01:20:00.000Z,True,Ohio State,Clemson,Big Ten,ACC,fbs,fbs,23,29,PLAYSTATION FIESTA BOWL - CFP SEMIFINAL,State Farm Stadium,52,62.5,,62.5,close
+401135280,2019,1,2019-12-30T17:30:00.000Z,True,Western Michigan,Western Kentucky,Mid-American,Conference USA,fbs,fbs,20,23,SERVPRO FIRST RESPONDER BOWL,Gerald J. Ford Stadium,43,56.0,,56.0,close
+401136254,2019,1,2019-12-30T21:00:00.000Z,True,Illinois,California,Big Ten,Pac-12,fbs,fbs,20,35,REDBOX BOWL,Levi's Stadium,55,47.5,,47.5,close
+401135281,2019,1,2019-12-30T21:00:00.000Z,True,Louisville,Mississippi State,ACC,SEC,fbs,fbs,38,28,FRANKLIN AMERICAN MORTGAGE MUSIC CITY BOWL,Nissan Stadium,66,64.5,,64.5,close
+401135282,2019,1,2019-12-31T01:00:00.000Z,True,Virginia,Florida,ACC,SEC,fbs,fbs,28,36,CAPITAL ONE ORANGE BOWL,Hard Rock Stadium,64,55.0,,55.0,close
+401135283,2019,1,2019-12-31T17:00:00.000Z,True,Kentucky,Virginia Tech,SEC,ACC,fbs,fbs,37,30,,Bank of America Stadium,67,46.5,,46.5,close
+401136255,2019,1,2019-12-31T19:00:00.000Z,True,Arizona State,Florida State,Pac-12,ACC,fbs,fbs,20,14,,Sun Bowl,34,51.5,,51.5,close
+401135284,2019,1,2019-12-31T20:45:00.000Z,True,Kansas State,Navy,Big 12,American Athletic,fbs,fbs,17,20,,Simmons Bank Liberty Stadium,37,53.0,,53.0,close
+401147695,2019,1,2019-12-31T21:30:00.000Z,True,Georgia State,Wyoming,Sun Belt,Mountain West,fbs,fbs,17,38,,Arizona Stadium,55,49.0,,49.0,close
+401135285,2019,1,2020-01-01T00:30:00.000Z,True,Texas,Utah,Big 12,Pac-12,fbs,fbs,38,10,,Alamodome,48,55.5,,55.5,close
+401135286,2019,1,2020-01-01T18:00:00.000Z,True,Alabama,Michigan,SEC,Big Ten,fbs,fbs,35,16,VRBO CITRUS BOWL,Camping World Stadium,51,60.0,,60.0,close
+401135287,2019,1,2020-01-01T18:00:00.000Z,True,Auburn,Minnesota,SEC,Big Ten,fbs,fbs,24,31,OUTBACK BOWL,Raymond James Stadium,55,53.5,,53.5,close
+401135288,2019,1,2020-01-01T22:10:00.000Z,True,Wisconsin,Oregon,Big Ten,Pac-12,fbs,fbs,27,28,ROSE BOWL GAME PRESENTED BY NORTHWESTERN MUTUAL,Rose Bowl,55,52.5,,52.5,close
+401135289,2019,1,2020-01-02T01:45:00.000Z,True,Baylor,Georgia,Big 12,SEC,fbs,fbs,14,26,ALLSTATE SUGAR BOWL,Caesars Superdome,40,43.5,,43.5,close
+401135290,2019,1,2020-01-02T20:00:00.000Z,True,Cincinnati,Boston College,American Athletic,ACC,fbs,fbs,38,6,TICKETSMARTER BIRMINGHAM BOWL,Legion Field,44,53.5,,53.5,close
+401135291,2019,1,2020-01-03T00:00:00.000Z,True,Tennessee,Indiana,SEC,Big Ten,fbs,fbs,23,22,TAXSLAYER GATOR BOWL,EverBank Stadium,45,56.0,,56.0,close
+401135292,2019,1,2020-01-03T20:30:00.000Z,True,Nevada,Ohio,Mountain West,Mid-American,fbs,fbs,21,30,FAMOUS IDAHO POTATO BOWL,Albertsons Stadium,51,62.5,,62.5,close
+401135293,2019,1,2020-01-04T16:30:00.000Z,True,Tulane,Southern Miss,American Athletic,Conference USA,fbs,fbs,30,13,LOCKHEED MARTIN ARMED FORCES BOWL,Amon G. Carter Stadium,43,57.5,,57.5,close
+401135294,2019,1,2020-01-07T00:30:00.000Z,True,Miami (OH),Louisiana,Mid-American,Sun Belt,fbs,fbs,17,27,LENDINGTREE BOWL,Ladd Peebles Stadium,44,55.5,,55.5,close
+401135295,2019,1,2020-01-14T01:00:00.000Z,True,LSU,Clemson,SEC,ACC,fbs,fbs,42,25,CFP NATIONAL CHAMPIONSHIP PRES. BY AT&T,Caesars Superdome,67,66.5,,66.5,close
+401256135,2020,1,2020-12-21T19:30:00.000Z,True,North Texas,App State,Conference USA,Sun Belt,fbs,fbs,28,56,Myrtle Beach Bowl,Brooks Stadium (SC),84,67.5,,67.5,close
+401256136,2020,1,2020-12-22T20:30:00.000Z,True,Nevada,Tulane,Mountain West,American Athletic,fbs,fbs,38,27,Famous Idaho Potato Bowl,Albertsons Stadium,65,56.5,,56.5,close
+401256137,2020,1,2020-12-23T00:00:00.000Z,True,BYU,UCF,FBS Independents,American Athletic,fbs,fbs,49,23,RoofClaim.com Boca Raton Bowl,FAU Stadium,72,80.0,,80.0,close
+401256138,2020,1,2020-12-23T20:00:00.000Z,True,Georgia Southern,Louisiana Tech,Sun Belt,Conference USA,fbs,fbs,38,3,R+L Carriers New Orleans Bowl,Caesars Superdome,41,48.0,,48.0,close
+401256139,2020,1,2020-12-24T00:00:00.000Z,True,Florida Atlantic,Memphis,Conference USA,American Athletic,fbs,fbs,10,25,Montgomery Bowl,Cramton Bowl,35,52.5,,52.5,close
+401256140,2020,1,2020-12-24T20:30:00.000Z,True,Houston,Hawai'i,American Athletic,Mountain West,fbs,fbs,14,28,New Mexico Bowl,Toyota Stadium,42,60.5,,60.5,close
+401256141,2020,1,2020-12-25T19:30:00.000Z,True,Buffalo,Marshall,Mid-American,Conference USA,fbs,fbs,17,10,Camellia Bowl,Cramton Bowl,27,53.5,,53.5,close
+401256145,2020,1,2020-12-26T20:30:00.000Z,True,Georgia State,Western Kentucky,Sun Belt,Conference USA,fbs,fbs,39,21,LendingTree Bowl,Ladd Peebles Stadium,60,50.5,,50.5,close
+401256144,2020,1,2020-12-26T20:30:00.000Z,True,UTSA,Louisiana,Conference USA,Sun Belt,fbs,fbs,24,31,SERVPRO First Responder Bowl,Gerald J. Ford Stadium,55,54.5,,54.5,close
+401256143,2020,1,2020-12-27T00:30:00.000Z,True,Coastal Carolina,Liberty,Sun Belt,FBS Independents,fbs,fbs,34,37,FBC Mortgage Cure Bowl,Camping World Stadium,71,60.0,,60.0,close
+401256150,2020,1,2020-12-29T22:30:00.000Z,True,Miami,Oklahoma State,ACC,Big 12,fbs,fbs,34,37,Cheez-It Bowl,Camping World Stadium,71,63.0,,63.0,close
+401256151,2020,1,2020-12-30T02:00:00.000Z,True,Colorado,Texas,Pac-12,Big 12,fbs,fbs,23,55,Valero Alamo Bowl,Alamodome,78,65.5,,65.5,close
+401256152,2020,1,2020-12-30T17:00:00.000Z,True,Wisconsin,Wake Forest,Big Ten,ACC,fbs,fbs,42,28,Duke's Mayo Bowl,Bank of America Stadium,70,51.5,,51.5,close
+401256194,2020,1,2020-12-31T01:00:00.000Z,True,Oklahoma,Florida,Big 12,SEC,fbs,fbs,55,20,Goodyear Cotton Bowl Classic,AT&T Stadium,75,65.0,,65.0,close
+401256196,2020,1,2020-12-31T17:00:00.000Z,True,Mississippi State,Tulsa,SEC,American Athletic,fbs,fbs,28,26,Lockheed Martin Armed Forces Bowl,Amon G. Carter Stadium,54,45.5,,45.5,close
+401268773,2020,1,2020-12-31T19:00:00.000Z,True,San José State,Ball State,Mountain West,Mid-American,fbs,fbs,13,34,Offerpad Arizona Bowl,Arizona Stadium,47,65.5,,65.5,close
+401256197,2020,1,2020-12-31T21:00:00.000Z,True,Army,West Virginia,FBS Independents,Big 12,fbs,fbs,21,24,AutoZone Liberty Bowl,Simmons Bank Liberty Stadium,45,40.5,,40.5,close
+401256108,2020,1,2021-01-01T17:00:00.000Z,True,Georgia,Cincinnati,SEC,American Athletic,fbs,fbs,24,21,Chick-fil-A Peach Bowl,Mercedes-Benz Stadium,45,53.0,,53.0,close
+401256199,2020,1,2021-01-01T18:00:00.000Z,True,Northwestern,Auburn,Big Ten,SEC,fbs,fbs,35,19,Vrbo Citrus Bowl,Camping World Stadium,54,45.0,,45.0,close
+401240152,2020,1,2021-01-01T21:00:00.000Z,True,Alabama,Notre Dame,SEC,ACC,fbs,fbs,31,14,Rose Bowl Game Presented by Capital One - CFP Semifinal,AT&T Stadium,45,65.5,,65.5,close
+401240173,2020,1,2021-01-02T01:00:00.000Z,True,Clemson,Ohio State,ACC,Big Ten,fbs,fbs,28,49,Allstate Sugar Bowl - CFP Semifinal,Caesars Superdome,77,68.5,,68.5,close
+401256109,2020,1,2021-01-02T17:00:00.000Z,True,Kentucky,NC State,SEC,ACC,fbs,fbs,23,21,TaxSlayer Gator Bowl,EverBank Stadium,44,50.5,,50.5,close
+401256110,2020,1,2021-01-02T17:30:00.000Z,True,Indiana,Ole Miss,Big Ten,SEC,fbs,fbs,20,26,Outback Bowl,Raymond James Stadium,46,67.5,,67.5,close
+401256111,2020,1,2021-01-02T21:00:00.000Z,True,Iowa State,Oregon,Big 12,Pac-12,fbs,fbs,34,17,PlayStation Fiesta Bowl,State Farm Stadium,51,57.5,,57.5,close
+401256112,2020,1,2021-01-03T01:00:00.000Z,True,North Carolina,Texas A&M,ACC,SEC,fbs,fbs,27,41,Capital One Orange Bowl,Hard Rock Stadium,68,65.5,,65.5,close
+401240174,2020,1,2021-01-12T01:00:00.000Z,True,Alabama,Ohio State,SEC,Big Ten,fbs,fbs,52,24,CFP National Championship pres. by AT&T,Hard Rock Stadium,76,75.0,,75.0,close
+401331164,2021,1,2021-12-17T17:00:00.000Z,True,Toledo,Middle Tennessee,Mid-American,Conference USA,fbs,fbs,24,31,Bahamas Bowl,Thomas A. Robinson National Stadium,55,50.0,53.0,53.0,open
+401331165,2021,1,2021-12-17T23:00:00.000Z,True,Coastal Carolina,Northern Illinois,Sun Belt,Mid-American,fbs,fbs,47,41,Tailgreeter Cure Bowl,Orlando City Stadium,88,63.5,63.5,63.5,open
+401331166,2021,1,2021-12-18T16:00:00.000Z,True,App State,Western Kentucky,Sun Belt,Conference USA,fbs,fbs,38,59,RoofClaim.com Boca Raton Bowl,FAU Stadium,97,67.5,67.5,67.5,open
+401331167,2021,1,2021-12-18T19:15:00.000Z,True,Fresno State,UTEP,Mountain West,Conference USA,fbs,fbs,31,24,PUBG Mobile New Mexico Bowl,University Stadium (NM),55,54.5,51.0,51.0,open
+401331168,2021,1,2021-12-18T20:30:00.000Z,True,BYU,UAB,FBS Independents,Conference USA,fbs,fbs,28,31,Radiance Technologies Independence Bowl,Independence Stadium,59,54.0,55.0,55.0,open
+401331169,2021,1,2021-12-18T22:45:00.000Z,True,Liberty,Eastern Michigan,FBS Independents,Mid-American,fbs,fbs,56,20,LendingTree Bowl,Hancock Whitney Stadium,76,58.5,57.5,57.5,open
+401331170,2021,1,2021-12-19T00:30:00.000Z,True,Oregon State,Utah State,Pac-12,Mountain West,fbs,fbs,13,24,Jimmy Kimmel LA Bowl Presented by Stifel,SoFi Stadium,37,68.5,64.5,64.5,open
+401331171,2021,1,2021-12-19T02:15:00.000Z,True,Marshall,Louisiana,Conference USA,Sun Belt,fbs,fbs,21,36,R+L Carriers New Orleans Bowl,Caesars Superdome,57,55.5,51.5,51.5,open
+401331172,2021,1,2021-12-20T19:30:00.000Z,True,Tulsa,Old Dominion,American Athletic,Conference USA,fbs,fbs,30,17,Myrtle Beach Bowl Pres. by TaxAct,Brooks Stadium (SC),47,55.0,51.0,51.0,open
+401331213,2021,1,2021-12-21T20:30:00.000Z,True,Wyoming,Kent State,Mountain West,Mid-American,fbs,fbs,52,38,Famous Idaho Potato Bowl,Albertsons Stadium,90,60.5,58.5,58.5,open
+401331214,2021,1,2021-12-22T00:30:00.000Z,True,San Diego State,UTSA,Mountain West,Conference USA,fbs,fbs,38,24,Tropical Smoothie Cafe Frisco Bowl,Toyota Stadium,62,48.0,50.0,50.0,open
+401331215,2021,1,2021-12-23T01:00:00.000Z,True,Army,Missouri,FBS Independents,SEC,fbs,fbs,24,22,Lockheed Martin Armed Forces Bowl,Amon G. Carter Stadium,46,54.0,60.5,60.5,open
+401391158,2021,1,2021-12-23T20:30:00.000Z,True,Miami (OH),North Texas,Mid-American,Conference USA,fbs,fbs,27,14,Frisco Football Classic,Toyota Stadium,41,56.5,52.5,52.5,open
+401331216,2021,1,2021-12-24T00:00:00.000Z,True,Florida,UCF,SEC,American Athletic,fbs,fbs,17,29,Union Home Mortgage Gasparilla Bowl,Raymond James Stadium,46,56.0,56.5,56.5,open
+401331218,2021,1,2021-12-25T19:30:00.000Z,True,Ball State,Georgia State,Mid-American,Sun Belt,fbs,fbs,20,51,TaxAct Camellia Bowl,Cramton Bowl,71,53.0,49.5,49.5,open
+401331219,2021,1,2021-12-27T16:00:00.000Z,True,Nevada,Western Michigan,Mountain West,Mid-American,fbs,fbs,24,52,Quick Lane Bowl,Ford Field,76,57.0,66.0,66.0,open
+401331221,2021,1,2021-12-28T17:00:00.000Z,True,Auburn,Houston,SEC,American Athletic,fbs,fbs,13,17,TicketSmarter Birmingham Bowl,Protective Stadium,30,49.5,51.5,51.5,open
+401331222,2021,1,2021-12-28T20:15:00.000Z,True,Louisville,Air Force,ACC,Mountain West,fbs,fbs,28,31,SERVPRO First Responder Bowl,Gerald J. Ford Stadium,59,55.0,55.5,55.5,open
+401331223,2021,1,2021-12-28T23:45:00.000Z,True,Texas Tech,Mississippi State,Big 12,SEC,fbs,fbs,34,7,AutoZone Liberty Bowl,Simmons Bank Liberty Stadium,41,58.0,59.5,59.5,open
+401331224,2021,1,2021-12-29T03:15:00.000Z,True,Minnesota,West Virginia,Big Ten,Big 12,fbs,fbs,18,6,Guaranteed Rate Bowl,Chase Field,24,45.0,44.5,44.5,open
+401331226,2021,1,2021-12-29T19:15:00.000Z,True,Virginia Tech,Maryland,ACC,Big Ten,fbs,fbs,10,54,New Era Pinstripe Bowl,Yankee Stadium,64,55.5,53.5,53.5,open
+401331227,2021,1,2021-12-29T22:45:00.000Z,True,Iowa State,Clemson,Big 12,ACC,fbs,fbs,13,20,Cheez-It Bowl,Camping World Stadium,33,45.0,44.5,44.5,open
+401331228,2021,1,2021-12-30T02:15:00.000Z,True,Oklahoma,Oregon,Big 12,Pac-12,fbs,fbs,47,32,Valero Alamo Bowl,Alamodome,79,64.0,63.0,63.0,open
+401331229,2021,1,2021-12-30T16:30:00.000Z,True,South Carolina,North Carolina,SEC,ACC,fbs,fbs,38,21,Duke's Mayo Bowl,Bank of America Stadium,59,57.5,58.5,58.5,open
+401331230,2021,1,2021-12-30T20:00:00.000Z,True,Purdue,Tennessee,Big Ten,SEC,fbs,fbs,48,45,TransPerfect Music City Bowl,Nissan Stadium,93,66.5,58.5,58.5,open
+401331231,2021,1,2021-12-31T00:00:00.000Z,True,Michigan State,Pittsburgh,Big Ten,ACC,fbs,fbs,31,21,Chick-fil-A Peach Bowl,Mercedes-Benz Stadium,52,55.0,63.0,63.0,open
+401331232,2021,1,2021-12-31T03:30:00.000Z,True,Arizona State,Wisconsin,Pac-12,Big Ten,fbs,fbs,13,20,SRS Distribution Las Vegas Bowl,Allegiant Stadium,33,42.5,43.0,43.0,open
+401331233,2021,1,2021-12-31T16:00:00.000Z,True,Rutgers,Wake Forest,Big Ten,ACC,fbs,fbs,10,38,TaxSlayer Gator Bowl,EverBank Stadium,48,62.5,58.5,58.5,open
+401331654,2021,1,2021-12-31T17:00:00.000Z,True,Central Michigan,Washington State,Mid-American,Pac-12,fbs,fbs,24,21,Tony the Tiger Sun Bowl,Sun Bowl,45,56.0,57.0,57.0,open
+401331235,2021,1,2021-12-31T20:30:00.000Z,True,Alabama,Cincinnati,SEC,American Athletic,fbs,fbs,27,6,CFP Semifinal at the Goodyear Cotton Bowl Classic,AT&T Stadium,33,57.5,58.5,58.5,open
+401331234,2021,1,2022-01-01T00:30:00.000Z,True,Michigan,Georgia,Big Ten,SEC,fbs,fbs,11,34,CFP Semifinal at the Capital One Orange Bowl,Hard Rock Stadium,45,46.0,43.5,43.5,open
+401331236,2021,1,2022-01-01T17:00:00.000Z,True,Arkansas,Penn State,SEC,Big Ten,fbs,fbs,24,10,Outback Bowl,Raymond James Stadium,34,51.0,46.0,46.0,open
+401331238,2021,1,2022-01-01T18:00:00.000Z,True,Notre Dame,Oklahoma State,FBS Independents,Big 12,fbs,fbs,35,37,PlayStation Fiesta Bowl,State Farm Stadium,72,45.0,45.0,45.0,open
+401331237,2021,1,2022-01-01T18:00:00.000Z,True,Kentucky,Iowa,SEC,Big Ten,fbs,fbs,20,17,Vrbo Citrus Bowl,Camping World Stadium,37,43.5,45.0,45.0,open
+401331239,2021,1,2022-01-01T22:00:00.000Z,True,Ohio State,Utah,Big Ten,Pac-12,fbs,fbs,48,45,Rose Bowl Game Pres. by Capital One Venture X,Rose Bowl,93,64.5,67.0,67.0,open
+401331240,2021,1,2022-01-02T01:45:00.000Z,True,Ole Miss,Baylor,SEC,Big 12,fbs,fbs,7,21,Allstate Sugar Bowl,Caesars Superdome,28,60.0,52.0,52.0,open
+401331241,2021,1,2022-01-05T02:00:00.000Z,True,Kansas State,LSU,Big 12,SEC,fbs,fbs,42,20,TaxAct Texas Bowl,NRG Stadium,62,47.0,46.5,46.5,open
+401331242,2021,1,2022-01-11T01:00:00.000Z,True,Alabama,Georgia,SEC,SEC,fbs,fbs,18,33,CFP National Championship pres. by AT&T,Lucas Oil Stadium,51,53.0,52.0,52.0,open
+401441993,2022,1,2022-12-16T16:30:00.000Z,True,UAB,Miami (OH),Conference USA,Mid-American,fbs,fbs,24,20,HomeTown Lenders Bahamas Bowl,Thomas A. Robinson National Stadium,44,46.0,44.0,44.0,open
+401441994,2022,1,2022-12-16T20:00:00.000Z,True,Troy,UTSA,Sun Belt,Conference USA,fbs,fbs,18,12,Duluth Trading Cure Bowl,Orlando City Stadium,30,56.5,55.0,55.0,open
+401441995,2022,1,2022-12-17T16:00:00.000Z,True,Louisville,Cincinnati,ACC,American Athletic,fbs,fbs,24,7,Wasabi Fenway Bowl,Fenway Park,31,38.5,43.5,43.5,open
+401441999,2022,1,2022-12-17T19:30:00.000Z,True,Oregon State,Florida,Pac-12,SEC,fbs,fbs,30,3,SRS Distribution Las Vegas Bowl,Allegiant Stadium,33,51.5,55.5,55.5,open
+401442038,2022,1,2022-12-17T20:30:00.000Z,True,Fresno State,Washington State,Mountain West,Pac-12,fbs,fbs,29,6,Jimmy Kimmel LA Bowl Presented by Stifel,SoFi Stadium,35,54.0,54.0,54.0,open
+401442041,2022,1,2022-12-17T22:45:00.000Z,True,Southern Miss,Rice,Sun Belt,Conference USA,fbs,fbs,38,24,LendingTree Bowl,Hancock Whitney Stadium,62,45.5,48.0,48.0,open
+401441997,2022,1,2022-12-18T00:30:00.000Z,True,BYU,SMU,FBS Independents,American Athletic,fbs,fbs,24,23,New Mexico Bowl,University Stadium (NM),47,65.0,74.0,74.0,open
+401442001,2022,1,2022-12-18T02:15:00.000Z,True,Boise State,North Texas,Mountain West,Conference USA,fbs,fbs,35,32,Frisco Bowl Presented by SERVPRO,Toyota Stadium,67,63.0,55.5,55.5,open
+401442003,2022,1,2022-12-19T19:30:00.000Z,True,UConn,Marshall,FBS Independents,Sun Belt,fbs,fbs,14,28,Myrtle Beach Bowl,Brooks Stadium (SC),42,42.0,40.0,40.0,open
+401442004,2022,1,2022-12-20T20:30:00.000Z,True,San José State,Eastern Michigan,Mountain West,Mid-American,fbs,fbs,27,41,Famous Idaho Potato Bowl,Albertsons Stadium,68,54.0,53.5,53.5,open
+401442006,2022,1,2022-12-21T00:30:00.000Z,True,Toledo,Liberty,Mid-American,FBS Independents,fbs,fbs,21,19,RoofClaim.com Boca Raton Bowl,FAU Stadium,40,51.0,54.0,54.0,open
+401442039,2022,1,2022-12-22T02:00:00.000Z,True,South Alabama,Western Kentucky,Sun Belt,Conference USA,fbs,fbs,23,44,R+L Carriers New Orleans Bowl,Caesars Superdome,67,57.5,60.5,60.5,open
+401442040,2022,1,2022-12-23T00:30:00.000Z,True,Air Force,Baylor,Mountain West,Big 12,fbs,fbs,30,15,Lockheed Martin Armed Forces Bowl,Amon G. Carter Stadium,45,42.5,47.0,47.0,open
+401442042,2022,1,2022-12-23T20:00:00.000Z,True,Houston,Louisiana,American Athletic,Sun Belt,fbs,fbs,23,16,Radiance Technologies Independence Bowl,Independence Stadium,39,56.5,60.5,60.5,open
+401442007,2022,1,2022-12-23T23:30:00.000Z,True,Missouri,Wake Forest,SEC,ACC,fbs,fbs,17,27,Union Home Mortgage Gasparilla Bowl,Raymond James Stadium,44,58.5,62.0,62.0,open
+401442009,2022,1,2022-12-25T01:00:00.000Z,True,San Diego State,Middle Tennessee,Mountain West,Conference USA,fbs,fbs,23,25,EasyPost Hawai'i Bowl,Clarence T.C. Ching Athletics Complex,48,47.5,47.0,47.0,open
+401442037,2022,1,2022-12-26T19:30:00.000Z,True,Bowling Green,New Mexico State,Mid-American,FBS Independents,fbs,fbs,19,24,Quick Lane Bowl,Ford Field,43,50.5,49.5,49.5,open
+401441998,2022,1,2022-12-27T17:00:00.000Z,True,Buffalo,Georgia Southern,Mid-American,Sun Belt,fbs,fbs,23,21,Camellia Bowl,Cramton Bowl,44,66.5,63.5,63.5,open
+401442000,2022,1,2022-12-27T20:15:00.000Z,True,Utah State,Memphis,Mountain West,American Athletic,fbs,fbs,10,38,SERVPRO First Responder Bowl,Gerald J. Ford Stadium,48,57.0,61.5,61.5,open
+401442002,2022,1,2022-12-27T23:45:00.000Z,True,East Carolina,Coastal Carolina,American Athletic,Sun Belt,fbs,fbs,53,29,TicketSmarter Birmingham Bowl,Protective Stadium,82,67.0,63.0,63.0,open
+401442005,2022,1,2022-12-28T03:15:00.000Z,True,Oklahoma State,Wisconsin,Big 12,Big Ten,fbs,fbs,17,24,Guaranteed Rate Bowl,Chase Field,41,45.0,48.5,48.5,open
+401442008,2022,1,2022-12-28T19:00:00.000Z,True,Duke,UCF,ACC,American Athletic,fbs,fbs,30,13,Military Bowl Presented by Peraton,Navy-Marine Corps Memorial Stadium,43,62.5,61.5,61.5,open
+401442030,2022,1,2022-12-28T22:30:00.000Z,True,Arkansas,Kansas,SEC,Big 12,fbs,fbs,55,53,AutoZone Liberty Bowl,Simmons Bank Liberty Stadium,108,70.0,67.5,67.5,open
+401470891,2022,1,2022-12-29T01:00:00.000Z,True,North Carolina,Oregon,ACC,Pac-12,fbs,fbs,27,28,San Diego County Credit Union Holiday Bowl,Petco Park,55,76.0,74.0,74.0,open
+401442031,2022,1,2022-12-29T02:00:00.000Z,True,Ole Miss,Texas Tech,SEC,Big 12,fbs,fbs,25,42,TaxAct Texas Bowl,NRG Stadium,67,72.5,65.5,65.5,open
+401442032,2022,1,2022-12-29T19:00:00.000Z,True,Minnesota,Syracuse,Big Ten,ACC,fbs,fbs,28,20,Bad Boy Mowers Pinstripe Bowl,Yankee Stadium,48,44.5,42.0,42.0,open
+401442033,2022,1,2022-12-29T22:30:00.000Z,True,Florida State,Oklahoma,ACC,Big 12,fbs,fbs,35,32,Cheez-It Bowl,Camping World Stadium,67,66.5,62.0,62.0,open
+401442034,2022,1,2022-12-30T02:00:00.000Z,True,Washington,Texas,Pac-12,Big 12,fbs,fbs,27,20,Valero Alamo Bowl,Alamodome,47,67.5,68.5,68.5,open
+401442035,2022,1,2022-12-30T17:00:00.000Z,True,NC State,Maryland,ACC,Big Ten,fbs,fbs,12,16,Duke's Mayo Bowl,Bank of America Stadium,28,45.5,46.0,46.0,open
+401443542,2022,1,2022-12-30T19:00:00.000Z,True,UCLA,Pittsburgh,Pac-12,ACC,fbs,fbs,35,37,Tony the Tiger Sun Bowl,Sun Bowl,72,54.5,60.5,60.5,open
+401442036,2022,1,2022-12-30T20:30:00.000Z,True,South Carolina,Notre Dame,SEC,FBS Independents,fbs,fbs,38,45,TaxSlayer Gator Bowl,EverBank Stadium,83,50.5,51.5,51.5,open
+401443543,2022,1,2022-12-30T21:30:00.000Z,True,Wyoming,Ohio,Mountain West,Mid-American,fbs,fbs,27,30,Barstool Sports Arizona Bowl,Arizona Stadium,57,43.0,42.5,42.5,open
+401442019,2022,1,2022-12-31T01:00:00.000Z,True,Clemson,Tennessee,ACC,SEC,fbs,fbs,14,31,Capital One Orange Bowl,Hard Rock Stadium,45,61.0,64.0,64.0,open
+401442017,2022,1,2022-12-31T17:00:00.000Z,True,Kentucky,Iowa,SEC,Big Ten,fbs,fbs,0,21,TransPerfect Music City Bowl,Nissan Stadium,21,31.5,31.5,31.5,open
+401442018,2022,1,2022-12-31T17:00:00.000Z,True,Kansas State,Alabama,Big 12,SEC,fbs,fbs,20,45,Allstate Sugar Bowl,Caesars Superdome,65,58.0,55.0,55.0,open
+401442016,2022,1,2022-12-31T21:00:00.000Z,True,Michigan,TCU,Big Ten,Big 12,fbs,fbs,45,51,CFP Semifinal at the Vrbo Fiesta Bowl,State Farm Stadium,96,56.0,60.0,60.0,open
+401442015,2022,1,2023-01-01T01:00:00.000Z,True,Georgia,Ohio State,SEC,Big Ten,fbs,fbs,42,41,CFP Semifinal at the Chick-fil-A Peach Bowl,Mercedes-Benz Stadium,83,62.5,61.0,61.0,open
+401442011,2022,1,2023-01-02T17:00:00.000Z,True,Illinois,Mississippi State,Big Ten,SEC,fbs,fbs,10,19,ReliaQuest Bowl,Raymond James Stadium,29,46.5,46.0,46.0,open
+401442013,2022,1,2023-01-02T18:00:00.000Z,True,USC,Tulane,Pac-12,American Athletic,fbs,fbs,45,46,Goodyear Cotton Bowl Classic,AT&T Stadium,91,66.5,63.5,63.5,open
+401442012,2022,1,2023-01-02T18:00:00.000Z,True,Purdue,LSU,Big Ten,SEC,fbs,fbs,7,63,Cheez-It Citrus Bowl,Camping World Stadium,70,54.5,58.5,58.5,open
+401442014,2022,1,2023-01-02T22:00:00.000Z,True,Utah,Penn State,Pac-12,Big Ten,fbs,fbs,21,35,Rose Bowl Game Presented by Prudential,Rose Bowl,56,55.0,49.0,49.0,open
+401442010,2022,1,2023-01-10T00:30:00.000Z,True,Georgia,TCU,SEC,Big 12,fbs,fbs,65,7,CFP National Championship pres. by AT&T,SoFi Stadium,72,61.5,62.5,62.5,open
+401551733,2023,1,2023-12-16T16:00:00.000Z,True,Ohio,Georgia Southern,Mid-American,Sun Belt,fbs,fbs,41,21,Myrtle Beach Bowl,Brooks Stadium (SC),62,48.5,52.5,52.5,open
+401551751,2023,1,2023-12-16T19:15:00.000Z,True,Louisiana,Jacksonville State,Sun Belt,Conference USA,fbs,fbs,31,34,R+L Carriers New Orleans Bowl,Caesars Superdome,65,58.0,56.0,56.0,open
+401551731,2023,1,2023-12-16T20:30:00.000Z,True,App State,Miami (OH),Sun Belt,Mid-American,fbs,fbs,13,9,Avocados From Mexico Cure Bowl,FBC Mortgage Stadium,22,40.75,48.5,48.5,open
+401551732,2023,1,2023-12-16T22:45:00.000Z,True,Fresno State,New Mexico State,Mountain West,Conference USA,fbs,fbs,37,10,Isleta New Mexico Bowl,University Stadium (NM),47,53.0,51.5,51.5,open
+401551752,2023,1,2023-12-17T00:30:00.000Z,True,Boise State,UCLA,Mountain West,Pac-12,fbs,fbs,22,35,Starco Brands LA Bowl,SoFi Stadium,57,45.25,50.5,50.5,open
+401551753,2023,1,2023-12-17T02:15:00.000Z,True,Texas Tech,California,Big 12,Pac-12,fbs,fbs,34,14,Radiance Technologies Independence Bowl,Independence Stadium,48,55.5,58.5,58.5,open
+401551469,2023,1,2023-12-18T19:30:00.000Z,True,Old Dominion,Western Kentucky,Sun Belt,Conference USA,fbs,fbs,35,38,Famous Toastery Bowl,Jerry Richardson Stadium,73,48.75,56.0,56.0,open
+401551735,2023,1,2023-12-20T02:00:00.000Z,True,Marshall,UTSA,Sun Belt,American Athletic,fbs,fbs,17,35,Scooter's Coffee Frisco Bowl,Toyota Stadium,52,46.75,55.0,55.0,open
+401551737,2023,1,2023-12-22T01:00:00.000Z,True,Syracuse,South Florida,ACC,American Athletic,fbs,fbs,0,45,RoofClaim.com Boca Raton Bowl,FAU Stadium,45,55.75,59.0,59.0,open
+401551754,2023,1,2023-12-22T23:30:00.000Z,True,UCF,Georgia Tech,Big 12,ACC,fbs,fbs,17,30,Union Home Mortgage Gasparilla Bowl,Raymond James Stadium,47,66.0,63.0,63.0,open
+401551739,2023,1,2023-12-23T17:00:00.000Z,True,Duke,Troy,ACC,Sun Belt,fbs,fbs,17,10,76 Birmingham Bowl,Protective Stadium,27,44.25,44.0,44.0,open
+401551741,2023,1,2023-12-23T17:00:00.000Z,True,Northern Illinois,Arkansas State,Mid-American,Sun Belt,fbs,fbs,21,19,Camellia Bowl,Cramton Bowl,40,53.75,53.5,53.5,open
+401551743,2023,1,2023-12-23T20:30:00.000Z,True,Utah State,Georgia State,Mountain West,Sun Belt,fbs,fbs,22,45,Famous Idaho Potato Bowl,Albertsons Stadium,67,57.75,63.0,63.0,open
+401551742,2023,1,2023-12-23T20:30:00.000Z,True,Air Force,James Madison,Mountain West,Sun Belt,fbs,fbs,31,21,Lockheed Martin Armed Forces Bowl,Amon G. Carter Stadium,52,44.0,41.0,41.0,open
+401551755,2023,1,2023-12-24T00:00:00.000Z,False,Eastern Michigan,South Alabama,Mid-American,Sun Belt,fbs,fbs,10,59,68 Ventures Bowl,Hancock Whitney Stadium,69,42.75,48.0,48.0,open
+401551744,2023,1,2023-12-24T00:30:00.000Z,True,Northwestern,Utah,Big Ten,Pac-12,fbs,fbs,14,7,SRS Distribution Las Vegas Bowl,Allegiant Stadium,21,44.0,42.0,42.0,open
+401551746,2023,1,2023-12-24T03:30:00.000Z,True,San José State,Coastal Carolina,Mountain West,Sun Belt,fbs,fbs,14,24,EasyPost Hawaiʻi Bowl,Clarence T.C. Ching Athletics Complex,38,48.5,54.5,54.5,open
+401551756,2023,1,2023-12-26T19:00:00.000Z,True,Minnesota,Bowling Green,Big Ten,Mid-American,fbs,fbs,30,24,Quick Lane Bowl,Ford Field,54,44.75,37.5,37.5,open
+401551748,2023,1,2023-12-26T22:30:00.000Z,True,Rice,Texas State,American Athletic,Sun Belt,fbs,fbs,21,45,SERVPRO First Responder Bowl,Gerald J. Ford Stadium,66,59.0,60.0,60.0,open
+401551757,2023,1,2023-12-27T02:00:00.000Z,True,UNLV,Kansas,Mountain West,Big 12,fbs,fbs,36,49,Guaranteed Rate Bowl,Chase Field,85,64.5,64.75,64.75,open
+401551758,2023,1,2023-12-27T19:00:00.000Z,True,Tulane,Virginia Tech,American Athletic,ACC,fbs,fbs,20,41,Military Bowl Presented by GoBowling.com,Navy-Marine Corps Memorial Stadium,61,44.0,47.0,47.0,open
+401551761,2023,1,2023-12-27T22:30:00.000Z,True,West Virginia,North Carolina,Big 12,ACC,fbs,fbs,30,10,Duke's Mayo Bowl,Bank of America Stadium,40,61.75,56.5,56.5,open
+401581109,2023,1,2023-12-28T01:00:00.000Z,True,USC,Louisville,Pac-12,ACC,fbs,fbs,42,28,DIRECTV Holiday Bowl,Petco Park,70,57.25,57.0,57.0,open
+401551749,2023,1,2023-12-28T02:00:00.000Z,True,Oklahoma State,Texas A&M,Big 12,SEC,fbs,fbs,31,23,TaxAct Texas Bowl,NRG Stadium,54,55.5,53.25,53.25,open
+401551750,2023,1,2023-12-28T16:00:00.000Z,True,Boston College,SMU,ACC,American Athletic,fbs,fbs,23,14,Wasabi Fenway Bowl,Fenway Park,37,48.75,51.0,51.0,open
+401551762,2023,1,2023-12-28T19:15:00.000Z,True,Miami,Rutgers,ACC,Big Ten,fbs,fbs,24,31,Bad Boy Mowers Pinstripe Bowl,Yankee Stadium,55,40.75,41.5,41.5,open
+401551764,2023,1,2023-12-28T22:45:00.000Z,True,Kansas State,NC State,Big 12,ACC,fbs,fbs,28,19,Pop-Tarts Bowl,Camping World Stadium,47,48.5,48.25,48.25,open
+401551765,2023,1,2023-12-29T02:15:00.000Z,True,Oklahoma,Arizona,Big 12,Pac-12,fbs,fbs,24,38,Valero Alamo Bowl,Alamodome,62,59.5,63.25,63.25,open
+401551766,2023,1,2023-12-29T17:00:00.000Z,True,Kentucky,Clemson,SEC,ACC,fbs,fbs,35,38,TaxSlayer Gator Bowl,EverBank Stadium,73,44.5,47.75,47.75,open
+401551798,2023,1,2023-12-29T19:00:00.000Z,True,Notre Dame,Oregon State,FBS Independents,Pac-12,fbs,fbs,40,8,Tony the Tiger Sun Bowl,Sun Bowl,48,40.5,45.5,45.5,open
+401551767,2023,1,2023-12-29T20:30:00.000Z,False,Iowa State,Memphis,Big 12,American Athletic,fbs,fbs,26,36,AutoZone Liberty Bowl,Simmons Bank Liberty Stadium,62,58.0,57.5,57.5,open
+401551768,2023,1,2023-12-30T01:00:00.000Z,True,Ohio State,Missouri,Big Ten,SEC,fbs,fbs,3,14,Goodyear Cotton Bowl Classic,AT&T Stadium,17,51.0,50.25,50.25,open
+401551769,2023,1,2023-12-30T17:00:00.000Z,True,Penn State,Ole Miss,Big Ten,SEC,fbs,fbs,25,38,Chick-fil-A Peach Bowl,Mercedes-Benz Stadium,63,52.5,49.0,49.0,open
+401551770,2023,1,2023-12-30T19:00:00.000Z,True,Maryland,Auburn,Big Ten,SEC,fbs,fbs,31,13,TransPerfect Music City Bowl,Nissan Stadium,44,48.5,49.25,49.25,open
+401551773,2023,1,2023-12-30T21:00:00.000Z,True,Florida State,Georgia,ACC,SEC,fbs,fbs,3,63,Capital One Orange Bowl,Hard Rock Stadium,66,47.0,45.25,45.25,open
+401554566,2023,1,2023-12-30T21:30:00.000Z,True,Wyoming,Toledo,Mountain West,Mid-American,fbs,fbs,16,15,Barstool Sports Arizona Bowl,Arizona Stadium,31,44.0,46.0,46.0,open
+401551778,2023,1,2024-01-01T17:00:00.000Z,True,LSU,Wisconsin,SEC,Big Ten,fbs,fbs,35,31,ReliaQuest Bowl,Raymond James Stadium,66,58.5,55.5,55.5,open
+401551780,2023,1,2024-01-01T18:00:00.000Z,True,Tennessee,Iowa,SEC,Big Ten,fbs,fbs,35,0,Cheez-It Citrus Bowl,Camping World Stadium,35,36.5,36.25,36.25,open
+401551782,2023,1,2024-01-01T18:00:00.000Z,True,Oregon,Liberty,Pac-12,Conference USA,fbs,fbs,45,6,Vrbo Fiesta Bowl,State Farm Stadium,51,71.5,65.0,65.0,open
+401551786,2023,1,2024-01-01T22:00:00.000Z,True,Michigan,Alabama,Big Ten,SEC,fbs,fbs,27,20,CFP Semifinal at the Rose Bowl Game Pres. by Prudential,Rose Bowl,47,46.0,45.75,45.75,open
+401551788,2023,1,2024-01-02T01:45:00.000Z,True,Washington,Texas,Pac-12,Big 12,fbs,fbs,37,31,CFP Semifinal at the Allstate Sugar Bowl,Caesars Superdome,68,61.5,64.25,64.25,open
+401551789,2023,1,2024-01-09T00:30:00.000Z,True,Michigan,Washington,Big Ten,Pac-12,fbs,fbs,34,13,CFP National Championship Pres. by AT&T,NRG Stadium,47,55.5,54.5,54.5,open
+401677077,2024,1,2024-12-15T02:00:00.000Z,True,Western Michigan,South Alabama,Mid-American,Sun Belt,fbs,fbs,23,30,IS4S Salute to Veterans Bowl,Cramton Bowl,53,54.5,58.25,58.25,open
+401677080,2024,1,2024-12-18T02:00:00.000Z,True,West Virginia,Memphis,Big 12,American Athletic,fbs,fbs,37,42,Scooter's Coffee Frisco Bowl,Toyota Stadium,79,60.5,56.5,56.5,open
+401677079,2024,1,2024-12-18T22:30:00.000Z,True,James Madison,Western Kentucky,Sun Belt,Conference USA,fbs,fbs,27,17,Boca Raton Bowl,FAU Stadium,44,50.5,53.0,53.0,open
+401677081,2024,1,2024-12-19T02:00:00.000Z,True,UNLV,California,Mountain West,ACC,fbs,fbs,24,13,Art of Sport LA Bowl,SoFi Stadium,37,45.0,51.5,51.5,open
+401677082,2024,1,2024-12-20T00:00:00.000Z,True,Sam Houston,Georgia Southern,Conference USA,Sun Belt,fbs,fbs,31,26,R+L Carriers New Orleans Bowl,Caesars Superdome,57,48.5,46.75,46.75,open
+401677083,2024,1,2024-12-20T17:00:00.000Z,True,Jacksonville State,Ohio,Conference USA,Mid-American,fbs,fbs,27,30,StaffDNA Cure Bowl,Camping World Stadium,57,57.5,53.5,53.5,open
+401677084,2024,1,2024-12-20T20:30:00.000Z,True,Florida,Tulane,SEC,American Athletic,fbs,fbs,33,8,Union Home Mortgage Gasparilla Bowl,Raymond James Stadium,41,49.5,50.5,50.5,open
+401677179,2024,1,2024-12-21T01:00:00.000Z,False,Notre Dame,Indiana,FBS Independents,Big Ten,fbs,fbs,27,17,College Football Playoff First Round Game Presented by Allstate,Notre Dame Stadium,44,50.5,50.5,50.5,open
+401677178,2024,1,2024-12-21T17:00:00.000Z,False,Penn State,SMU,Big Ten,ACC,fbs,fbs,38,10,College Football Playoff First Round Game Presented by Allstate,Beaver Stadium,48,52.5,53.0,53.0,open
+401677176,2024,1,2024-12-21T21:00:00.000Z,False,Texas,Clemson,SEC,ACC,fbs,fbs,38,24,College Football Playoff First Round Game Presented by Allstate,DKR-Texas Memorial Stadium,62,49.5,52.0,52.0,open
+401677177,2024,1,2024-12-22T01:00:00.000Z,False,Ohio State,Tennessee,Big Ten,SEC,fbs,fbs,42,17,College Football Playoff First Round Game Presented by Allstate,Ohio Stadium,59,47.0,47.75,47.75,open
+401677085,2024,1,2024-12-23T16:00:00.000Z,False,UTSA,Coastal Carolina,American Athletic,Sun Belt,fbs,fbs,44,15,Myrtle Beach Bowl,Brooks Stadium (SC),59,56.5,57.0,57.0,open
+401677086,2024,1,2024-12-23T19:30:00.000Z,True,Fresno State,Northern Illinois,Mountain West,Mid-American,fbs,fbs,20,28,Famous Idaho Potato Bowl,Albertsons Stadium,48,40.5,41.5,41.5,open
+401677087,2024,1,2024-12-25T01:00:00.000Z,True,San José State,South Florida,Mountain West,American Athletic,fbs,fbs,39,41,Hawaiʻi Bowl,Clarence T.C. Ching Athletics Complex,80,66.5,62.5,62.5,open
+401677180,2024,1,2024-12-26T19:00:00.000Z,True,Toledo,Pittsburgh,Mid-American,ACC,fbs,fbs,48,46,GameAbove Sports Bowl,Ford Field,94,48.5,51.5,51.5,open
+401677088,2024,1,2024-12-26T22:30:00.000Z,True,Kansas State,Rutgers,Big 12,Big Ten,fbs,fbs,44,41,Rate Bowl,Chase Field,85,52.0,51.25,51.25,open
+401677089,2024,1,2024-12-27T02:00:00.000Z,True,Bowling Green,Arkansas State,Mid-American,Sun Belt,fbs,fbs,31,38,68 Ventures Bowl,Hancock Whitney Stadium,69,54.5,50.0,50.0,open
+401677090,2024,1,2024-12-27T17:00:00.000Z,True,Navy,Oklahoma,American Athletic,SEC,fbs,fbs,21,20,Lockheed Martin Armed Forces Bowl,Amon G. Carter Stadium,41,44.0,44.5,44.5,open
+401677091,2024,1,2024-12-27T20:30:00.000Z,True,Vanderbilt,Georgia Tech,SEC,ACC,fbs,fbs,35,27,Birmingham Bowl,Protective Stadium,62,49.0,52.5,52.5,open
+401677092,2024,1,2024-12-28T00:00:00.000Z,True,Arkansas,Texas Tech,SEC,Big 12,fbs,fbs,39,26,AutoZone Liberty Bowl,Simmons Bank Liberty Stadium,65,52.5,60.0,60.0,open
+401729867,2024,1,2024-12-28T01:00:00.000Z,True,Washington State,Syracuse,Pac-12,ACC,fbs,fbs,35,52,DirecTV Holiday Bowl,Snapdragon Stadium,87,58.5,60.5,60.5,open
+401677093,2024,1,2024-12-28T03:30:00.000Z,True,USC,Texas A&M,Big Ten,SEC,fbs,fbs,35,31,SRS Distribution Las Vegas Bowl,Allegiant Stadium,66,56.5,50.5,50.5,open
+401677094,2024,1,2024-12-28T16:00:00.000Z,True,North Carolina,UConn,ACC,FBS Independents,fbs,fbs,14,27,Wasabi Fenway Bowl,Fenway Park,41,53.5,55.0,55.0,open
+401677095,2024,1,2024-12-28T17:00:00.000Z,True,Nebraska,Boston College,Big Ten,ACC,fbs,fbs,20,15,Bad Boy Mowers Pinstripe Bowl,Yankee Stadium,35,47.5,45.5,45.5,open
+401677096,2024,1,2024-12-28T19:15:00.000Z,True,TCU,Louisiana,Big 12,Sun Belt,fbs,fbs,34,3,Isleta New Mexico Bowl,University Stadium (NM),37,59.5,60.25,60.25,open
+401677097,2024,1,2024-12-28T20:30:00.000Z,True,Miami,Iowa State,ACC,Big 12,fbs,fbs,41,42,Pop-Tarts Bowl,Camping World Stadium,83,61.5,55.25,55.25,open
+401677188,2024,1,2024-12-28T21:30:00.000Z,True,Colorado State,Miami (OH),Mountain West,Mid-American,fbs,fbs,17,43,Snoop Dogg Arizona Bowl,Arizona Stadium,60,42.5,43.5,43.5,open
+401677098,2024,1,2024-12-28T22:45:00.000Z,True,NC State,East Carolina,ACC,American Athletic,fbs,fbs,21,26,Go Bowling Military Bowl,Navy-Marine Corps Memorial Stadium,47,60.5,58.75,58.75,open
+401677099,2024,1,2024-12-29T00:30:00.000Z,True,Colorado,BYU,Big 12,Big 12,fbs,fbs,14,36,Valero Alamo Bowl,Alamodome,50,55.5,53.75,53.75,open
+401677100,2024,1,2024-12-29T02:15:00.000Z,True,Army,Louisiana Tech,American Athletic,Conference USA,fbs,fbs,27,6,Radiance Technologies Independence Bowl,Independence Stadium,33,44.5,46.25,46.25,open
+401677101,2024,1,2024-12-30T19:30:00.000Z,True,Missouri,Iowa,SEC,Big Ten,fbs,fbs,27,24,TransPerfect Music City Bowl,Nissan Stadium,51,41.0,40.5,40.5,open
+401677102,2024,1,2024-12-31T17:00:00.000Z,True,Michigan,Alabama,Big Ten,SEC,fbs,fbs,19,13,ReliaQuest Bowl,Raymond James Stadium,32,45.5,43.5,43.5,open
+401677190,2024,1,2024-12-31T19:00:00.000Z,True,Washington,Louisville,Big Ten,ACC,fbs,fbs,34,35,Tony the Tiger Sun Bowl,Sun Bowl,69,50.5,51.75,51.75,open
+401677103,2024,1,2024-12-31T20:00:00.000Z,True,Illinois,South Carolina,Big Ten,SEC,fbs,fbs,21,17,Cheez-It Citrus Bowl,Camping World Stadium,38,50.0,47.75,47.75,open
+401677104,2024,1,2024-12-31T20:30:00.000Z,True,LSU,Baylor,SEC,Big 12,fbs,fbs,44,31,Kinder's Texas Bowl,NRG Stadium,75,62.5,60.0,60.0,open
+401677181,2024,1,2025-01-01T00:30:00.000Z,True,Boise State,Penn State,Mountain West,Big Ten,fbs,fbs,14,31,College Football Playoff Quarterfinal at the Vrbo Fiesta Bowl,State Farm Stadium,45,54.5,52.75,52.75,open
+401677182,2024,1,2025-01-01T18:00:00.000Z,True,Arizona State,Texas,Big 12,SEC,fbs,fbs,31,39,College Football Playoff Quarterfinal at the Chick-fil-A Peach Bowl,Mercedes-Benz Stadium,70,52.5,52.0,52.0,open
+401677183,2024,1,2025-01-01T22:00:00.000Z,True,Oregon,Ohio State,Big Ten,Big Ten,fbs,fbs,21,41,College Football Playoff Quarterfinal at the Rose Bowl Presented by Prudential,Rose Bowl,62,55.5,54.0,54.0,open
+401677184,2024,1,2025-01-02T21:00:00.000Z,True,Georgia,Notre Dame,SEC,FBS Independents,fbs,fbs,10,23,College Football Playoff Quarterfinal at the Allstate Sugar Bowl - Rescheduled from Jan 1,Caesars Superdome,33,46.0,44.25,44.25,open
+401677105,2024,1,2025-01-03T01:00:00.000Z,True,Ole Miss,Duke,SEC,ACC,fbs,fbs,52,20,TaxSlayer Gator Bowl,EverBank Stadium,72,50.5,53.5,53.5,open
+401677106,2024,1,2025-01-03T21:00:00.000Z,True,Texas State,North Texas,Sun Belt,American Athletic,fbs,fbs,30,28,SERVPRO First Responder Bowl,Gerald J. Ford Stadium,58,66.5,68.25,68.25,open
+401677107,2024,1,2025-01-04T00:30:00.000Z,True,Virginia Tech,Minnesota,ACC,Big Ten,fbs,fbs,10,24,Duke's Mayo Bowl,Bank of America Stadium,34,43.5,42.5,42.5,open
+401677108,2024,1,2025-01-04T16:00:00.000Z,True,Liberty,Buffalo,Conference USA,Mid-American,fbs,fbs,7,26,Bahamas Bowl Presented by Atlantis Resorts,Thomas A. Robinson National Stadium,33,50.5,51.5,51.5,open
+401677189,2024,1,2025-01-10T00:30:00.000Z,True,Penn State,Notre Dame,Big Ten,FBS Independents,fbs,fbs,24,27,College Football Playoff Semifinal at the Capital One Orange Bowl,Hard Rock Stadium,51,45.5,46.5,46.5,open
+401677191,2024,1,2025-01-11T00:30:00.000Z,True,Texas,Ohio State,SEC,Big Ten,fbs,fbs,14,28,College Football Playoff Semifinal at the Goodyear Cotton Bowl Classic,AT&T Stadium,42,51.5,53.5,53.5,open
+401677192,2024,1,2025-01-21T00:30:00.000Z,True,Notre Dame,Ohio State,FBS Independents,Big Ten,fbs,fbs,23,34,College Football Playoff National Championship Presented by AT&T,Mercedes-Benz Stadium,57,45.5,45.5,45.5,open
+401778302,2025,1,2025-12-14T01:00:00.000Z,True,Washington,Boise State,Big Ten,Mountain West,fbs,fbs,38,10,Bucked Up LA Bowl,SoFi Stadium,48,55.5,51.5,51.5,open
+401778303,2025,1,2025-12-17T02:00:00.000Z,True,Jacksonville State,Troy,Conference USA,Sun Belt,fbs,fbs,17,13,IS4S Salute to Veterans Bowl,Cramton Bowl,30,47.5,46.5,46.5,open
+401778304,2025,1,2025-12-17T22:00:00.000Z,True,South Florida,Old Dominion,American Athletic,Sun Belt,fbs,fbs,10,24,StaffDNA Cure Bowl,Camping World Stadium,34,53.25,55.5,55.5,open
+401778305,2025,1,2025-12-18T01:30:00.000Z,True,Delaware,Louisiana,Conference USA,Sun Belt,fbs,fbs,20,13,68 Ventures Bowl,Hancock Whitney Stadium,33,60.5,58.0,58.0,open
+401838053,2025,1,2025-12-19T02:00:00.000Z,True,Arkansas State,Missouri State,Sun Belt,Conference USA,fbs,fbs,34,28,Xbox Bowl,Ford Center At The Star,62,55.25,56.5,56.5,open
+401778306,2025,1,2025-12-19T16:00:00.000Z,True,Western Michigan,Kennesaw State,Mid-American,Conference USA,fbs,fbs,41,6,Myrtle Beach Bowl,Brooks Stadium (SC),47,47.25,49.5,49.5,open
+401778307,2025,1,2025-12-19T19:30:00.000Z,True,NC State,Memphis,ACC,American Athletic,fbs,fbs,31,7,Union Home Mortgage Gasparilla Bowl,Raymond James Stadium,38,56.5,58.5,58.5,open
+401779840,2025,1,2025-12-20T01:00:00.000Z,False,Oklahoma,Alabama,SEC,SEC,fbs,fbs,24,34,College Football Playoff First Round Game,"Memorial Stadium (Norman, OK)",58,42.25,41.0,41.0,open
+401779841,2025,1,2025-12-20T17:00:00.000Z,False,Texas A&M,Miami,SEC,ACC,fbs,fbs,3,10,College Football Playoff First Round Game,Kyle Field,13,48.5,50.5,50.5,open
+401779842,2025,1,2025-12-20T20:30:00.000Z,False,Ole Miss,Tulane,SEC,American Athletic,fbs,fbs,41,10,College Football Playoff First Round Game,Vaught-Hemingway Stadium,51,57.5,56.75,56.75,open
+401779843,2025,1,2025-12-21T00:30:00.000Z,False,Oregon,James Madison,Big Ten,Sun Belt,fbs,fbs,51,34,College Football Playoff First Round Game,Autzen Stadium,85,47.5,50.0,50.0,open
+401778308,2025,1,2025-12-22T19:00:00.000Z,True,Utah State,Washington State,Mountain West,Pac-12,fbs,fbs,21,34,Famous Idaho Potato Bowl,Albertsons Stadium,55,50.25,52.5,52.5,open
+401778309,2025,1,2025-12-23T19:00:00.000Z,True,Louisville,Toledo,ACC,Mid-American,fbs,fbs,27,22,Bush's Boca Raton Bowl,FAU Stadium,49,44.5,46.0,46.0,open
+401778310,2025,1,2025-12-23T22:30:00.000Z,True,Southern Miss,Western Kentucky,Sun Belt,Conference USA,fbs,fbs,16,27,New Orleans Bowl,Caesars Superdome,43,59.25,55.5,55.5,open
+401778311,2025,1,2025-12-24T02:00:00.000Z,True,Ohio,UNLV,Mid-American,Mountain West,fbs,fbs,17,10,Scooter's Coffee Frisco Bowl,Ford Center At The Star,27,64.5,62.5,62.5,open
+401778312,2025,1,2025-12-25T01:00:00.000Z,False,Hawai'i,California,Mountain West,ACC,fbs,fbs,35,31,Sheraton Hawaiʻi Bowl,Clarence T.C. Ching Athletics Complex,66,52.5,55.5,55.5,open
+401778313,2025,1,2025-12-26T18:00:00.000Z,True,Northwestern,Central Michigan,Big Ten,Mid-American,fbs,fbs,34,7,GameAbove Sports Bowl,Ford Field,41,43.25,43.5,43.5,open
+401778314,2025,1,2025-12-26T21:30:00.000Z,True,Minnesota,New Mexico,Big Ten,Mountain West,fbs,fbs,20,17,Rate Bowl,Chase Field,37,44.5,47.5,47.5,open
+401778315,2025,1,2025-12-27T01:00:00.000Z,True,UTSA,Florida International,American Athletic,Conference USA,fbs,fbs,57,20,SERVPRO First Responder Bowl,Gerald J. Ford Stadium,77,63.0,59.0,59.0,open
+401778316,2025,1,2025-12-27T16:00:00.000Z,True,East Carolina,Pittsburgh,American Athletic,ACC,fbs,fbs,23,17,Go Bowling Military Bowl,Navy-Marine Corps Memorial Stadium,40,55.25,59.5,59.5,open
+401778317,2025,1,2025-12-27T17:00:00.000Z,True,Clemson,Penn State,ACC,Big Ten,fbs,fbs,10,22,Bad Boy Mowers Pinstripe Bowl,Yankee Stadium,32,47.5,48.5,48.5,open
+401778318,2025,1,2025-12-27T19:15:00.000Z,True,Army,UConn,American Athletic,FBS Independents,fbs,fbs,41,16,Wasabi Fenway Bowl,Fenway Park,57,41.5,50.5,50.5,open
+401778319,2025,1,2025-12-27T20:30:00.000Z,True,BYU,Georgia Tech,Big 12,ACC,fbs,fbs,25,21,Pop-Tarts Bowl,Camping World Stadium,46,55.25,56.25,56.25,open
+401778320,2025,1,2025-12-27T21:30:00.000Z,True,Fresno State,Miami (OH),Mountain West,Mid-American,fbs,fbs,18,3,Snoop Dogg Arizona Bowl,Arizona Stadium,21,40.75,43.25,43.25,open
+401778321,2025,1,2025-12-27T22:45:00.000Z,True,San Diego State,North Texas,Mountain West,American Athletic,fbs,fbs,47,49,Isleta New Mexico Bowl,University Stadium (NM),96,55.0,56.0,56.0,open
+401778322,2025,1,2025-12-28T00:30:00.000Z,True,Missouri,Virginia,SEC,ACC,fbs,fbs,7,13,TaxSlayer Gator Bowl,EverBank Stadium,20,43.5,48.5,48.5,open
+401778323,2025,1,2025-12-28T02:15:00.000Z,True,Houston,LSU,Big 12,SEC,fbs,fbs,38,35,Kinder's Texas Bowl,NRG Stadium,73,43.75,41.5,41.5,open
+401778324,2025,1,2025-12-29T19:00:00.000Z,True,App State,Georgia Southern,Sun Belt,Sun Belt,fbs,fbs,10,29,JLab Birmingham Bowl,Protective Stadium,39,58.25,59.5,59.5,open
+401778325,2025,1,2025-12-30T19:00:00.000Z,True,Louisiana Tech,Coastal Carolina,Conference USA,Sun Belt,fbs,fbs,23,14,Radiance Technologies Independence Bowl,Independence Stadium,37,51.25,50.5,50.5,open
+401778326,2025,1,2025-12-30T22:30:00.000Z,True,Illinois,Tennessee,Big Ten,SEC,fbs,fbs,30,28,Liberty Mutual Music City Bowl,Nissan Stadium,58,61.75,61.5,61.5,open
+401778327,2025,1,2025-12-31T02:00:00.000Z,True,TCU,USC,Big 12,Big Ten,fbs,fbs,30,27,Valero Alamo Bowl,Alamodome,57,56.5,59.5,59.5,open
+401778328,2025,1,2025-12-31T17:00:00.000Z,True,Vanderbilt,Iowa,SEC,Big Ten,fbs,fbs,27,34,ReliaQuest Bowl,Raymond James Stadium,61,47.25,49.25,49.25,open
+401778329,2025,1,2025-12-31T19:00:00.000Z,True,Duke,Arizona State,ACC,Big 12,fbs,fbs,42,39,Tony the Tiger Sun Bowl,Sun Bowl,81,49.5,49.5,49.5,open
+401778330,2025,1,2025-12-31T20:00:00.000Z,True,Texas,Michigan,SEC,Big Ten,fbs,fbs,41,27,Cheez-It Citrus Bowl,Camping World Stadium,68,50.25,46.0,46.0,open
+401778331,2025,1,2025-12-31T20:30:00.000Z,True,Utah,Nebraska,Big 12,Big Ten,fbs,fbs,44,22,SRS Distribution Las Vegas Bowl,Allegiant Stadium,66,51.25,49.5,49.5,open
+401769070,2025,1,2026-01-01T00:30:00.000Z,True,Ohio State,Miami,Big Ten,ACC,fbs,fbs,14,24,College Football Playoff Quarterfinal at the Goodyear Cotton Bowl Classic,AT&T Stadium,38,39.75,41.5,41.5,open
+401769071,2025,1,2026-01-01T17:00:00.000Z,True,Texas Tech,Oregon,Big 12,Big Ten,fbs,fbs,0,23,College Football Playoff Quarterfinal at the Capital One Orange Bowl,Hard Rock Stadium,23,50.75,52.5,52.5,open
+401769072,2025,1,2026-01-01T21:00:00.000Z,True,Indiana,Alabama,Big Ten,SEC,fbs,fbs,38,3,College Football Playoff Quarterfinal at the Rose Bowl Presented by Prudential,Rose Bowl,41,46.5,48.0,48.0,open
+401769073,2025,1,2026-01-02T01:00:00.000Z,True,Georgia,Ole Miss,SEC,SEC,fbs,fbs,34,39,College Football Playoff Quarterfinal at the Allstate Sugar Bowl,Caesars Superdome,73,53.75,56.0,56.0,open
+401778332,2025,1,2026-01-02T18:00:00.000Z,True,Texas State,Rice,Sun Belt,American Athletic,fbs,fbs,41,10,Lockheed Martin Armed Forces Bowl,Amon G. Carter Stadium,51,55.5,59.5,59.5,open
+401778333,2025,1,2026-01-02T21:30:00.000Z,True,Cincinnati,Navy,Big 12,American Athletic,fbs,fbs,13,35,AutoZone Liberty Bowl,Simmons Bank Liberty Stadium,48,57.5,55.5,55.5,open
+401831583,2025,1,2026-01-03T01:00:00.000Z,True,SMU,Arizona,ACC,Big 12,fbs,fbs,24,19,Trust & Will Holiday Bowl,Snapdragon Stadium,43,55.25,52.5,52.5,open
+401778334,2025,1,2026-01-03T01:00:00.000Z,True,Mississippi State,Wake Forest,SEC,ACC,fbs,fbs,29,43,Duke's Mayo Bowl,Bank of America Stadium,72,52.5,56.5,56.5,open
+401769075,2025,1,2026-01-09T00:30:00.000Z,True,Ole Miss,Miami,SEC,ACC,fbs,fbs,27,31,College Football Playoff Semifinal at the Vrbo Fiesta Bowl,State Farm Stadium,58,52.75,52.0,52.0,open
+401769074,2025,1,2026-01-10T00:30:00.000Z,True,Indiana,Oregon,Big Ten,Big Ten,fbs,fbs,56,22,College Football Playoff Semifinal at the Chick-fil-A Peach Bowl,Mercedes-Benz Stadium,78,50.25,46.5,46.5,open
+401769076,2025,1,2026-01-20T00:30:00.000Z,True,Indiana,Miami,Big Ten,ACC,fbs,fbs,27,21,College Football Playoff National Championship Presented by AT&T,Hard Rock Stadium,48,47.25,48.5,48.5,open

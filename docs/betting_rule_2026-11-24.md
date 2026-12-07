@@ -16,7 +16,7 @@ the 2023–24 holdout bowls and PT FPI went 1-5. They stay on the bowl board
 as paper. The bowl adjustment (QB change, coaching change, portal) went
 29-18-1 on the holdout (+17.4%) and 12-9 in 2025 (+9.1%). That isn't
 significant once you allow for the 27 variants tried, so it's paper too.
-The high-total under has not been tested on bowls; treat it as paper there.
+The high-total under was tested on bowls on Dec 7, 2026 and failed (dev 24-33, −19.62%; holdout 4-4, n=8; `docs/bowl_high_total_under_2026-12-07.md`). It stays 0u in bowls; do not bet bowl unders off it.
 
 Uncertainty: each signal now carries `expected cover (80% range)` from
 `models/edge_ranges.json`. Use it to keep stakes small, not to pick bets.
