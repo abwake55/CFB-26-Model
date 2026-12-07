@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T22:26:52.662060+00:00",
+  "generated_at": "2026-12-07T02:24:34.151191+00:00",
   "season": 2026,
   "week": 15,
   "mode": "research_not_validated_bets",
@@ -18,7 +18,7 @@
       "Win %": 58.1,
       "Push %": 0.0,
       "Calibration games": 1333,
-      "Quote updated": "2026-12-06T22:26:33Z",
+      "Quote updated": "2026-12-07T02:22:48Z",
       "Needs attention": "availability review required, prospective validation required"
     },
     {
@@ -35,7 +35,7 @@
       "Win %": 51.6,
       "Push %": 2.7,
       "Calibration games": 5184,
-      "Quote updated": "2026-12-06T22:25:40Z",
+      "Quote updated": "2026-12-07T02:23:17Z",
       "Needs attention": "availability review required, prospective validation required"
     }
   ]
