@@ -1,19 +1,42 @@
 {
   "season": 2026,
-  "generated_at": "2026-12-06T22:53:59+00:00",
+  "generated_at": "2026-12-08T05:23:08+00:00",
   "status": "paper",
   "rule": "bowl adj [live] lam5 |adj|>=2 (at close)",
-  "n_games": 36,
+  "n_games": 40,
   "flags": [
+    {
+      "game": "Indiana vs BYU",
+      "bowl": "College Football Playoff First Round Game",
+      "kickoff": "2026-12-19T01:00:00.000Z",
+      "pick": "BYU -1.5",
+      "bowl_adj_pts": 3.9,
+      "expected_cover_pts": 4.13,
+      "expected_range80": [
+        2.01,
+        6.26
+      ],
+      "qb": {
+        "home": [
+          "Bear Bachmeier",
+          "started last game"
+        ],
+        "away": [
+          "Josh Hoover",
+          "started last game"
+        ]
+      },
+      "status": "paper"
+    },
     {
       "game": "Western Michigan vs Texas State",
       "bowl": "Famous Idaho Potato Bowl",
       "kickoff": "2026-12-21T19:30:00.000Z",
-      "pick": "Western Michigan",
+      "pick": "Western Michigan +10.0",
       "bowl_adj_pts": -2.2,
-      "expected_cover_pts": 3.64,
+      "expected_cover_pts": 3.65,
       "expected_range80": [
-        1.68,
+        1.69,
         5.6
       ],
       "qb": {
@@ -29,23 +52,184 @@
       "status": "paper"
     },
     {
-      "game": "Wyoming vs Tulane",
-      "bowl": "Isleta New Mexico Bowl",
-      "kickoff": "2026-12-24T19:30:00.000Z",
-      "pick": "Wyoming",
-      "bowl_adj_pts": -2.1,
-      "expected_cover_pts": 3.61,
+      "game": "Delaware vs Miami (OH)",
+      "bowl": "Sanders Grossman Law Puerto Rico Bowl",
+      "kickoff": "2026-12-22T18:30:00.000Z",
+      "pick": "Delaware +2.5",
+      "bowl_adj_pts": -3.1,
+      "expected_cover_pts": 3.92,
       "expected_range80": [
-        1.59,
-        5.63
+        2.11,
+        5.72
       ],
       "qb": {
         "home": [
-          "Trace Johnson",
+          "Drew Bellisari",
           "started last game"
         ],
         "away": [
-          "Landon Sims",
+          "Nick Minicucci",
+          "started last game"
+        ]
+      },
+      "status": "paper"
+    },
+    {
+      "game": "Arizona State vs Washington",
+      "bowl": "Radiance Technologies Independence Bowl",
+      "kickoff": "2026-12-23T01:30:00.000Z",
+      "pick": "Washington -4.5",
+      "bowl_adj_pts": 3.2,
+      "expected_cover_pts": 3.93,
+      "expected_range80": [
+        2.12,
+        5.75
+      ],
+      "qb": {
+        "home": [
+          "Demond Williams Jr.",
+          "started last game"
+        ],
+        "away": [
+          "Jake Fette",
+          "started last game"
+        ]
+      },
+      "status": "paper"
+    },
+    {
+      "game": "Louisiana vs Jacksonville State",
+      "bowl": "AWM New Orleans Bowl",
+      "kickoff": "2026-12-23T19:00:00.000Z",
+      "pick": "Louisiana +1.5",
+      "bowl_adj_pts": -3.6,
+      "expected_cover_pts": 4.05,
+      "expected_range80": [
+        2.09,
+        6.01
+      ],
+      "qb": {
+        "home": [
+          "Caden Creel",
+          "started last game"
+        ],
+        "away": [
+          "D'Wayne' Winfield",
+          "started last game"
+        ]
+      },
+      "status": "paper"
+    },
+    {
+      "game": "Stanford vs Oregon State",
+      "bowl": "San Diego County Credit Union Poinsettia Bowl",
+      "kickoff": "2026-12-24T00:30:00.000Z",
+      "pick": "Stanford +1.5",
+      "bowl_adj_pts": -2.1,
+      "expected_cover_pts": 3.62,
+      "expected_range80": [
+        1.63,
+        5.62
+      ],
+      "qb": {
+        "home": [
+          "Maalik Murphy",
+          "started last game"
+        ],
+        "away": [
+          "Davis Warren",
+          "started last game"
+        ]
+      },
+      "status": "paper"
+    },
+    {
+      "game": "San Diego State vs UNLV",
+      "bowl": "Sheraton Hawai\u02bbi Bowl",
+      "kickoff": "2026-12-25T00:00:00.000Z",
+      "pick": "UNLV -1.5",
+      "bowl_adj_pts": 3.6,
+      "expected_cover_pts": 4.04,
+      "expected_range80": [
+        2.1,
+        5.97
+      ],
+      "qb": {
+        "home": [
+          "Jackson Arnold",
+          "started last game"
+        ],
+        "away": [
+          "Stone Saunders",
+          "started last game"
+        ]
+      },
+      "status": "paper"
+    },
+    {
+      "game": "Minnesota vs UCF",
+      "bowl": "Cactus Bowl",
+      "kickoff": "2026-12-27T00:30:00.000Z",
+      "pick": "UCF -3.5",
+      "bowl_adj_pts": 2.2,
+      "expected_cover_pts": 3.64,
+      "expected_range80": [
+        1.67,
+        5.61
+      ],
+      "qb": {
+        "home": [
+          "Alonza Barnett",
+          "started last game"
+        ],
+        "away": [
+          "Brady Palmer",
+          "primary QB in transfer portal"
+        ]
+      },
+      "status": "paper"
+    },
+    {
+      "game": "Duke vs Arizona",
+      "bowl": "The Onion Holiday Bowl",
+      "kickoff": "2026-12-28T22:00:00.000Z",
+      "pick": "Arizona -5.5",
+      "bowl_adj_pts": 2.2,
+      "expected_cover_pts": 3.66,
+      "expected_range80": [
+        1.73,
+        5.59
+      ],
+      "qb": {
+        "home": [
+          "Noah Fifita",
+          "started last game"
+        ],
+        "away": [
+          "Dan Mahan",
+          "started last game"
+        ]
+      },
+      "status": "paper"
+    },
+    {
+      "game": "Oklahoma State vs Clemson",
+      "bowl": "Pop-Tarts Bowl",
+      "kickoff": "2026-12-29T22:30:00.000Z",
+      "pick": "Oklahoma State -2.5",
+      "bowl_adj_pts": -2.2,
+      "expected_cover_pts": 3.66,
+      "expected_range80": [
+        1.73,
+        5.59
+      ],
+      "qb": {
+        "home": [
+          "Trent Pearman",
+          "started last game"
+        ],
+        "away": [
+          "Drew Mestemaker",
           "started last game"
         ]
       },
@@ -55,12 +239,12 @@
       "game": "Louisville vs Auburn",
       "bowl": "TaxSlayer Gator Bowl",
       "kickoff": "2026-12-30T16:30:00.000Z",
-      "pick": "Louisville",
-      "bowl_adj_pts": -2.8,
-      "expected_cover_pts": 3.83,
+      "pick": "Louisville +7.0",
+      "bowl_adj_pts": -3.0,
+      "expected_cover_pts": 3.87,
       "expected_range80": [
-        2.05,
-        5.61
+        2.09,
+        5.65
       ],
       "qb": {
         "home": [
@@ -73,16 +257,55 @@
         ]
       },
       "status": "paper"
+    },
+    {
+      "game": "Florida vs Nebraska",
+      "bowl": "ReliaQuest Bowl",
+      "kickoff": "2026-12-31T17:00:00.000Z",
+      "pick": "Nebraska +2.5",
+      "bowl_adj_pts": 2.2,
+      "expected_cover_pts": 3.64,
+      "expected_range80": [
+        1.68,
+        5.6
+      ],
+      "qb": {
+        "home": [
+          "Anthony Colandrea",
+          "started last game"
+        ],
+        "away": [
+          "Aaron Philo",
+          "started last game"
+        ]
+      },
+      "status": "paper"
+    },
+    {
+      "game": "SMU vs UCLA",
+      "bowl": "Old El Paso Sun Bowl",
+      "kickoff": "2026-12-31T19:00:00.000Z",
+      "pick": "SMU +4.5",
+      "bowl_adj_pts": -3.1,
+      "expected_cover_pts": 3.91,
+      "expected_range80": [
+        2.11,
+        5.71
+      ],
+      "qb": {
+        "home": [
+          "Ty Dieffenbach",
+          "started last game"
+        ],
+        "away": [
+          "Kevin Jennings",
+          "started last game"
+        ]
+      },
+      "status": "paper"
     }
   ],
   "qb_watch": [
-    {
-      "team": "Air Force",
-      "primary_qb": "Liam Szarka",
-      "likely_starter": "Evan Medders",
-      "source": "started last game",
-      "status": "likely"
-    },
     {
       "team": "Arizona State",
       "primary_qb": "Cutter Boley",
@@ -98,9 +321,9 @@
       "status": "likely"
     },
     {
-      "team": "East Carolina",
-      "primary_qb": "Emory Williams",
-      "likely_starter": "Mitch Griffis",
+      "team": "Duke",
+      "primary_qb": "Walker Eget",
+      "likely_starter": "Dan Mahan",
       "source": "started last game",
       "status": "likely"
     },
@@ -189,6 +412,13 @@
       "status": "likely"
     },
     {
+      "team": "Oregon State",
+      "primary_qb": "Braden Atkinson",
+      "likely_starter": "Maalik Murphy",
+      "source": "started last game",
+      "status": "likely"
+    },
+    {
       "team": "Pittsburgh",
       "primary_qb": "Mason Heintschel",
       "likely_starter": "Corey Dailey",
@@ -214,13 +444,6 @@
       "primary_qb": "Baylor Hayes",
       "likely_starter": "Dexter Williams II",
       "source": "primary QB in transfer portal",
-      "status": "likely"
-    },
-    {
-      "team": "UCF",
-      "primary_qb": "Keyone Jenkins",
-      "likely_starter": "Alonza Barnett",
-      "source": "started last game",
       "status": "likely"
     },
     {
