@@ -18,7 +18,10 @@
     "start_date": "2026-12-05T17:00:00.000Z",
     "wind_speed": NaN,
     "is_dome": NaN,
-    "neutral": true
+    "neutral": true,
+    "closing_line": "+255",
+    "clv": 0.0,
+    "clv_beat": false
   },
   {
     "type": "MONEYLINE",
@@ -39,7 +42,10 @@
     "start_date": "2026-12-05T17:00:00.000Z",
     "wind_speed": NaN,
     "is_dome": NaN,
-    "neutral": false
+    "neutral": false,
+    "closing_line": "+214",
+    "clv": 36.0,
+    "clv_beat": true
   },
   {
     "type": "MONEYLINE",
@@ -60,7 +66,10 @@
     "start_date": "2026-12-05T19:00:00.000Z",
     "wind_speed": NaN,
     "is_dome": NaN,
-    "neutral": false
+    "neutral": false,
+    "closing_line": "-130",
+    "clv": 6.4,
+    "clv_beat": true
   },
   {
     "type": "TOTAL_HT",
@@ -80,7 +89,10 @@
     "start_date": "2026-12-05T17:00:00.000Z",
     "wind_speed": NaN,
     "is_dome": NaN,
-    "neutral": false
+    "neutral": false,
+    "closing_line": "62.5",
+    "clv": 0.0,
+    "clv_beat": false
   },
   {
     "type": "TOTAL_HT",
@@ -100,7 +112,10 @@
     "start_date": "2026-12-05T21:00:00.000Z",
     "wind_speed": NaN,
     "is_dome": NaN,
-    "neutral": false
+    "neutral": false,
+    "closing_line": "70.5",
+    "clv": -3.0,
+    "clv_beat": false
   },
   {
     "type": "TOTAL_HT",
@@ -120,6 +135,9 @@
     "start_date": "2026-12-05T01:00:00.000Z",
     "wind_speed": NaN,
     "is_dome": NaN,
-    "neutral": true
+    "neutral": true,
+    "closing_line": "63.0",
+    "clv": -1.5,
+    "clv_beat": false
   }
 ]

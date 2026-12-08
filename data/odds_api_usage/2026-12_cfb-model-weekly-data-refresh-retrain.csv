@@ -3,3 +3,5 @@ ts_utc,source,endpoint,regions,markets,credits_last,used,remaining
 2026-12-02T05:16:45+00:00,CFB Model — Weekly Data Refresh & Retrain,sports(free),,,0,6,494
 2026-12-06T22:26:54+00:00,CFB Model — Weekly Data Refresh & Retrain,odds,us,"h2h,spreads,totals",3,30,470
 2026-12-06T22:28:40+00:00,CFB Model — Weekly Data Refresh & Retrain,sports(free),,,0,30,470
+2026-12-08T19:56:15+00:00,CFB Model — Weekly Data Refresh & Retrain,odds,us,"h2h,spreads,totals",3,42,458
+2026-12-08T20:01:13+00:00,CFB Model — Weekly Data Refresh & Retrain,sports(free),,,0,42,458

@@ -33806,7 +33806,8 @@ game_id,season,week,home_team,away_team,provider,spread,formatted_spread,spread_
 401867920,2026,7,Robert Morris,New Haven,DraftKings,-9.5,Robert Morris -9.5,-10.0,45.5,46.5,-378.0,281.0
 401856729,2026,8,Kentucky,Vanderbilt,DraftKings,-9.5,Kentucky -9.5,-9.5,51.5,52.5,-440.0,340.0
 401856729,2026,8,Kentucky,Vanderbilt,Bovada,-10.5,Kentucky -10.5,-10.5,51.5,51.5,-450.0,335.0
-401874295,2026,1,BYU,Indiana,DraftKings,1.5,Indiana -1.5,2.5,43.5,42.5,105.0,-125.0
+401874296,2026,1,Tennessee,Iowa,DraftKings,-4.0,Tennessee -4,-6.0,36.5,36.5,-198.0,164.0
+401874296,2026,1,Tennessee,Iowa,Bovada,-4.0,Tennessee -4.0,-5.0,37.0,37.5,,
 401858262,2026,7,Stanford,Elon,DraftKings,-33.5,Stanford -33.5,-35.5,55.5,56.5,,
 401867837,2026,7,Dartmouth,Merrimack,DraftKings,-10.5,Dartmouth -10.5,-11.5,44.5,47.5,-427.0,312.0
 401868398,2026,7,Wofford,VMI,DraftKings,-30.5,Wofford -30.5,-28.5,46.5,46.5,,
@@ -33821,9 +33822,8 @@ game_id,season,week,home_team,away_team,provider,spread,formatted_spread,spread_
 401866664,2026,7,Maine,Bryant,DraftKings,-1.5,Maine -1.5,1.5,45.5,44.5,-150.0,120.0
 401866663,2026,7,Sacred Heart,Hampton,DraftKings,-14.5,Sacred Heart -14.5,-13.5,43.5,45.5,-880.0,544.0
 401867830,2026,7,Cornell,Lehigh,DraftKings,11.5,Lehigh -11.5,11.5,46.5,46.5,317.0,-435.0
-401862844,2026,15,Army,Navy,Bovada,-1.0,Army -1.0,-1.0,38.0,38.0,-115.0,-105.0
-401862844,2026,15,Army,Navy,DraftKings,-1.5,Army -1.5,2.5,38.5,37.5,-112.0,-108.0
-401874296,2026,1,Tennessee,Iowa,DraftKings,-6.0,Tennessee -6,-6.0,36.5,36.5,-238.0,195.0
+401862844,2026,15,Army,Navy,Bovada,2.0,Navy -2.0,-1.0,37.5,38.0,-115.0,-105.0
+401862844,2026,15,Army,Navy,DraftKings,1.5,Navy -1.5,2.5,37.5,37.5,102.0,-122.0
 401856731,2026,8,South Carolina,Tennessee,DraftKings,-2.5,South Carolina -2.5,2.5,50.5,51.5,-135.0,114.0
 401856731,2026,8,South Carolina,Tennessee,Bovada,-2.5,South Carolina -2.5,1.0,50.5,50.5,-105.0,-115.0
 401858274,2026,8,Miami,Pittsburgh,DraftKings,-20.5,Miami -20.5,-23.5,50.5,53.5,-1800.0,1000.0
@@ -33835,13 +33835,17 @@ game_id,season,week,home_team,away_team,provider,spread,formatted_spread,spread_
 401868002,2026,7,Colgate,Georgetown,DraftKings,-20.5,Colgate -20.5,-18.5,43.5,45.5,-2200.0,930.0
 401858497,2026,8,Minnesota,Iowa,DraftKings,7.5,Iowa -7.5,4.5,40.5,42.5,235.0,-290.0
 401858497,2026,8,Minnesota,Iowa,Bovada,8.0,Iowa -8.0,7.0,41.0,41.0,220.0,-270.0
-401874297,2026,1,Texas,Boise State,DraftKings,-20.5,Texas -20.5,-20.5,50.5,50.5,-1450.0,850.0
+401874297,2026,1,Texas,Boise State,DraftKings,-20.5,Texas -20.5,-20.5,51.5,50.5,-1450.0,850.0
+401874297,2026,1,Texas,Boise State,Bovada,-21.0,Texas -21.0,-20.0,,,,
 401874298,2026,1,Miami,Texas Tech,DraftKings,-6.5,Miami -6.5,-6.5,64.5,64.5,-250.0,205.0
+401874298,2026,1,Miami,Texas Tech,Bovada,-7.0,Miami -7.0,-7.0,64.5,63.5,,
 401856728,2026,8,Auburn,LSU,DraftKings,7.0,LSU -7,6.5,51.5,50.5,230.0,-285.0
 401856728,2026,8,Auburn,LSU,Bovada,7.0,LSU -7.0,7.0,52.5,50.0,235.0,-285.0
 401867878,2026,7,North Dakota,South Dakota State,DraftKings,14.0,South Dakota State -14,11.5,56.5,56.5,400.0,-579.0
 401866668,2026,7,North Carolina A&T,Chicago State,DraftKings,-18.5,North Carolina A&T -18.5,-13.5,54.5,54.5,-1340.0,710.0
 401858261,2026,7,Clemson,Charleston Southern,DraftKings,-42.5,Clemson -42.5,-43.5,53.5,58.5,,
+401874295,2026,1,BYU,Indiana,DraftKings,-1.5,BYU -1.5,2.5,43.5,42.5,-130.0,110.0
+401874295,2026,1,BYU,Indiana,Bovada,-1.5,BYU -1.5,1.0,44.0,44.0,,
 401858500,2026,8,Wisconsin,USC,DraftKings,1.5,USC -1.5,1.5,50.5,52.5,110.0,-130.0
 401858500,2026,8,Wisconsin,USC,Bovada,2.5,USC -2.5,2.5,51.0,49.5,115.0,-135.0
 401856838,2026,8,Arizona,Iowa State,DraftKings,-11.5,Arizona -11.5,-10.0,51.5,50.5,-375.0,295.0
@@ -33921,8 +33925,14 @@ game_id,season,week,home_team,away_team,provider,spread,formatted_spread,spread_
 401869129,2026,1,Louisiana Tech,Northwestern State,Bovada,-44.5,Louisiana Tech -44.5,-44.5,56.5,55.5,,
 401869142,2026,1,Louisiana,Lamar,DraftKings,-20.5,Louisiana -20.5,-18.5,48.5,48.5,-1200.0,750.0
 401869142,2026,1,Louisiana,Lamar,Bovada,-20.0,Louisiana -20.0,-20.0,48.5,48.5,-1400.0,750.0
+401874404,2026,1,Buffalo,North Texas,Bovada,12.0,North Texas -12.0,11.5,58.5,58.5,350.0,-450.0
+401874404,2026,1,Buffalo,North Texas,DraftKings,11.5,North Texas -11.5,11.5,57.5,58.5,340.0,-440.0
+401932016,2026,1,Fresno State,South Alabama,Bovada,-5.5,Fresno State -5.5,-6.0,55.5,55.5,-230.0,190.0
+401932016,2026,1,Fresno State,South Alabama,DraftKings,-5.5,Fresno State -5.5,-6.0,55.5,55.5,-218.0,180.0
 401858423,2026,1,Rutgers,Massachusetts,Bovada,-29.0,Rutgers -29.0,-30.5,54.5,54.5,,
 401858423,2026,1,Rutgers,Massachusetts,DraftKings,-29.5,Rutgers -29.5,-30.5,55.5,,-8000.0,2200.0
+401874403,2026,1,Tulsa,Kennesaw State,Bovada,-7.0,Tulsa -7.0,-8.0,53.0,55.0,-330.0,265.0
+401874403,2026,1,Tulsa,Kennesaw State,DraftKings,-7.0,Tulsa -7,-6.5,53.5,53.5,-290.0,235.0
 401856768,2026,1,Utah,Idaho,DraftKings,-38.5,Utah -38.5,-32.5,60.5,56.5,-100000.0,5000.0
 401870790,2026,1,New Mexico State,Mercyhurst,DraftKings,-29.5,New Mexico State -29.5,-24.5,52.5,50.5,-8000.0,2200.0
 401870790,2026,1,New Mexico State,Mercyhurst,Bovada,-28.5,New Mexico State -28.5,-28.5,52.0,52.0,,
@@ -33942,6 +33952,8 @@ game_id,season,week,home_team,away_team,provider,spread,formatted_spread,spread_
 401868943,2026,7,Mississippi Valley State,Bethune-Cookman,DraftKings,6.5,Bethune-Cookman -6.5,7.5,50.5,57.5,196.0,-252.0
 401868949,2026,7,Jackson State,Florida A&M,DraftKings,-15.5,Jackson State -15.5,-13.5,54.5,54.5,-700.0,462.0
 401867912,2026,7,Wagner,Long Island University,DraftKings,6.5,Long Island University -6.5,7.0,39.5,41.5,201.0,-259.0
+401874408,2026,1,Texas State,Western Michigan,Bovada,-10.0,Texas State -10.0,-7.0,56.5,55.5,-285.0,235.0
+401874408,2026,1,Texas State,Western Michigan,DraftKings,-10.0,Texas State -10,-7.5,56.5,55.5,-340.0,270.0
 401858249,2026,5,Clemson,Miami,DraftKings,14.0,Miami -14,7.0,49.5,55.5,500.0,-700.0
 401858249,2026,5,Clemson,Miami,Bovada,15.5,Miami -15.5,17.0,47.5,49.0,600.0,-950.0
 401856704,2026,4,Tennessee,Texas,DraftKings,5.5,Texas -5.5,6.5,54.5,56.5,170.0,-205.0
@@ -33969,6 +33981,8 @@ game_id,season,week,home_team,away_team,provider,spread,formatted_spread,spread_
 401858317,2026,13,Virginia Tech,Virginia,Bovada,-1.5,Virginia Tech -1.5,-3.0,50.0,52.0,-160.0,135.0
 401866617,2026,1,Merrimack,Rhode Island,DraftKings,21.0,Rhode Island -21,20.5,47.5,53.5,890.0,-1960.0
 401867882,2026,1,South Dakota,Central Connecticut,DraftKings,-20.5,South Dakota -20.5,-22.5,49.5,53.5,-3900.0,1180.0
+401874409,2026,1,Miami (OH),Delaware,Bovada,-2.0,Miami (OH) -2.0,-2.0,55.5,56.0,-130.0,110.0
+401874409,2026,1,Miami (OH),Delaware,DraftKings,-2.5,Miami (OH) -2.5,-2.5,55.5,55.5,-125.0,105.0
 401868301,2026,7,Alabama A&M,Grambling,DraftKings,-7.0,Alabama A&M -7,-7.0,60.5,59.5,-219.0,173.0
 401856712,2026,6,Alabama,Georgia,DraftKings,-2.5,Alabama -2.5,3.0,51.5,50.5,-125.0,105.0
 401856712,2026,6,Alabama,Georgia,Bovada,-2.5,Alabama -2.5,1.0,52.0,55.5,-110.0,-110.0
@@ -33978,6 +33992,10 @@ game_id,season,week,home_team,away_team,provider,spread,formatted_spread,spread_
 401868079,2026,7,Northern Colorado,Cal Poly,DraftKings,3.0,Cal Poly -3,3.0,52.5,53.5,139.0,-174.0
 401868161,2026,7,Southern Utah,UC Davis,DraftKings,4.5,UC Davis -4.5,5.5,65.5,64.5,155.0,-196.0
 401867993,2026,7,Bucknell,Lafayette,DraftKings,4.5,Lafayette -4.5,4.5,52.5,52.5,146.0,-184.0
+401915245,2026,1,Oregon State,Stanford,Bovada,-2.0,Oregon State -2.0,-1.5,65.5,66.0,-122.0,102.0
+401915245,2026,1,Oregon State,Stanford,DraftKings,-1.5,Oregon State -1.5,-1.5,65.5,65.5,-125.0,105.0
+401874410,2026,1,Georgia Southern,Toledo,Bovada,-8.0,Georgia Southern -8.0,-6.5,51.0,51.5,-260.0,215.0
+401874410,2026,1,Georgia Southern,Toledo,DraftKings,-7.5,Georgia Southern -7.5,-7.5,51.5,51.5,-298.0,240.0
 401856762,2026,13,Ole Miss,Mississippi State,DraftKings,-17.5,Ole Miss -17.5,-14.5,56.5,56.5,-1000.0,650.0
 401856762,2026,13,Ole Miss,Mississippi State,Bovada,-17.0,Ole Miss -17.0,-19.0,56.5,56.5,-1100.0,700.0
 401856734,2026,9,Georgia,Florida,DraftKings,-11.5,Georgia -11.5,-12.5,56.5,53.5,-455.0,350.0
@@ -33999,16 +34017,22 @@ game_id,season,week,home_team,away_team,provider,spread,formatted_spread,spread_
 401856752,2026,12,Oklahoma,Texas A&M,Bovada,-7.0,Oklahoma -7.0,-7.0,37.0,38.5,-290.0,240.0
 401858296,2026,11,Miami,Duke,DraftKings,-14.0,Miami -14,-21.0,55.5,55.5,-600.0,440.0
 401858296,2026,11,Miami,Duke,Bovada,-14.0,Miami -14.0,-13.5,55.0,54.0,-550.0,410.0
+401874412,2026,1,Jacksonville State,Louisiana,Bovada,-1.0,Jacksonville State -1.0,-1.0,51.5,51.5,-120.0,100.0
+401874412,2026,1,Jacksonville State,Louisiana,DraftKings,-1.5,Jacksonville State -1.5,-1.5,51.5,51.5,-115.0,-105.0
 401856888,2026,11,Texas A&M,Tennessee,DraftKings,1.5,Tennessee -1.5,-8.5,44.5,55.5,-105.0,-115.0
 401856888,2026,11,Texas A&M,Tennessee,Bovada,1.0,Tennessee -1.0,2.5,44.5,42.5,115.0,-135.0
 401858302,2026,12,Miami,Virginia Tech,DraftKings,-21.5,Miami -21.5,-16.5,62.5,56.5,-1800.0,1000.0
 401858302,2026,12,Miami,Virginia Tech,Bovada,-21.5,Miami -21.5,-20.5,62.0,61.0,-1400.0,800.0
+401874411,2026,1,Washington,Arizona State,Bovada,-5.0,Washington -5.0,-4.0,50.0,50.0,-195.0,167.0
+401874411,2026,1,Washington,Arizona State,DraftKings,-4.5,Washington -4.5,-4.5,50.5,49.5,-205.0,170.0
 401858291,2026,10,Notre Dame,Miami,DraftKings,-7.5,Notre Dame -7.5,-6.5,54.5,54.5,-290.0,235.0
 401858291,2026,10,Notre Dame,Miami,Bovada,-7.0,Notre Dame -7.0,-5.5,54.5,57.5,-225.0,185.0
 401856765,2026,13,Vanderbilt,Tennessee,DraftKings,14.0,Tennessee -14,3.0,42.5,57.5,410.0,-550.0
 401856765,2026,13,Vanderbilt,Tennessee,Bovada,14.0,Tennessee -14.0,11.5,43.0,43.0,355.0,-460.0
 401858307,2026,12,Notre Dame,SMU,DraftKings,-20.5,Notre Dame -20.5,-17.5,55.5,56.5,-1450.0,850.0
 401858307,2026,12,Notre Dame,SMU,Bovada,-20.5,Notre Dame -20.5,-20.5,56.0,57.0,-1500.0,850.0
+401874413,2026,1,Air Force,UTSA,Bovada,-7.0,Air Force -7.0,-7.0,53.5,53.5,-280.0,230.0
+401874413,2026,1,Air Force,UTSA,DraftKings,-7.5,Air Force -7.5,-7.5,53.5,53.5,-290.0,235.0
 401864528,2026,8,Nevada,San José State,DraftKings,-6.0,Nevada -6,-5.5,46.5,45.5,-218.0,180.0
 401864528,2026,8,Nevada,San José State,Bovada,-5.5,Nevada -5.5,-5.0,46.0,46.0,-210.0,175.0
 401858541,2026,13,Oregon,Washington,DraftKings,-13.5,Oregon -13.5,-15.5,51.5,54.5,-575.0,425.0
@@ -34090,12 +34114,20 @@ game_id,season,week,home_team,away_team,provider,spread,formatted_spread,spread_
 401856727,2026,8,Alabama,Texas A&M,Bovada,-13.0,Alabama -13.0,-14.5,49.5,50.5,-675.0,460.0
 401862809,2026,8,Florida Atlantic,Rice,DraftKings,-9.5,Florida Atlantic -9.5,-10.5,55.5,58.5,-355.0,280.0
 401862809,2026,8,Florida Atlantic,Rice,Bovada,-9.5,Florida Atlantic -9.5,-10.0,55.0,56.0,-400.0,300.0
+401874418,2026,1,Pittsburgh,James Madison,Bovada,2.5,James Madison -2.5,2.5,51.5,54.0,115.0,-135.0
+401874418,2026,1,Pittsburgh,James Madison,DraftKings,2.5,James Madison -2.5,2.5,51.5,53.5,114.0,-135.0
 401866446,2026,8,Kent State,Akron,DraftKings,-3.0,Kent State -3,-3.5,48.5,43.5,-148.0,124.0
 401866446,2026,8,Kent State,Akron,Bovada,-3.0,Kent State -3.0,-3.0,48.0,45.5,-150.0,130.0
+401915453,2026,1,Arizona,Duke,Bovada,-4.5,Arizona -4.5,-5.5,51.0,51.0,-225.0,185.0
+401915453,2026,1,Arizona,Duke,DraftKings,-5.5,Arizona -5.5,-5.5,51.5,51.5,-205.0,170.0
+401874425,2026,1,Clemson,Oklahoma State,Bovada,2.0,Oklahoma State -2.0,-1.0,52.0,51.0,-117.0,-103.0
+401874425,2026,1,Clemson,Oklahoma State,DraftKings,2.5,Oklahoma State -2.5,2.5,51.5,52.5,110.0,-130.0
 401860907,2026,8,Washington State,Boise State,DraftKings,14.5,Boise State -14.5,14.0,52.5,50.5,455.0,-625.0
 401860907,2026,8,Washington State,Boise State,Bovada,15.0,Boise State -15.0,12.5,52.5,51.0,370.0,-510.0
 401862810,2026,8,Navy,North Texas,DraftKings,3.0,North Texas -3,1.5,60.5,61.5,124.0,-148.0
 401862810,2026,8,Navy,North Texas,Bovada,3.0,North Texas -3.0,2.0,60.5,63.0,105.0,-125.0
+401874417,2026,1,Northwestern,Virginia,Bovada,1.0,Virginia -1.0,1.0,42.5,42.5,-112.0,-108.0
+401874417,2026,1,Northwestern,Virginia,DraftKings,-1.5,Northwestern -1.5,-1.5,42.5,42.5,-110.0,-110.0
 401862807,2026,8,Memphis,East Carolina,DraftKings,-10.5,Memphis -10.5,-9.5,55.5,53.5,-425.0,330.0
 401862807,2026,8,Memphis,East Carolina,Bovada,-10.5,Memphis -10.5,-10.0,55.5,54.0,-410.0,305.0
 401871093,2026,8,Louisiana Tech,Old Dominion,DraftKings,-13.5,Louisiana Tech -13.5,-8.5,43.5,44.5,-550.0,410.0
@@ -34104,6 +34136,16 @@ game_id,season,week,home_team,away_team,provider,spread,formatted_spread,spread_
 401856834,2026,8,Kansas,Baylor,Bovada,-1.5,Kansas -1.5,1.5,54.5,54.5,100.0,-120.0
 401856840,2026,8,Cincinnati,Texas Tech,DraftKings,10.5,Texas Tech -10.5,11.5,57.5,56.5,330.0,-425.0
 401856840,2026,8,Cincinnati,Texas Tech,Bovada,11.0,Texas Tech -11.0,10.0,57.5,56.5,315.0,-420.0
+401874420,2026,1,Central Michigan,Marshall,Bovada,2.0,Marshall -2.0,2.0,49.0,50.0,110.0,-130.0
+401874420,2026,1,Central Michigan,Marshall,DraftKings,2.5,Marshall -2.5,2.5,48.5,49.5,105.0,-125.0
+401874414,2026,1,New Mexico,Liberty,Bovada,3.0,Liberty -3.0,2.5,42.0,42.0,112.0,-132.0
+401874414,2026,1,New Mexico,Liberty,DraftKings,3.0,Liberty -3,2.5,41.5,41.5,130.0,-155.0
+401874422,2026,1,UCF,Minnesota,Bovada,-3.5,UCF -3.5,-3.5,41.5,41.5,-178.0,153.0
+401874422,2026,1,UCF,Minnesota,DraftKings,-3.5,UCF -3.5,-3.5,41.5,41.5,-162.0,136.0
+401874419,2026,1,North Carolina,Illinois,Bovada,-3.5,North Carolina -3.5,-3.5,48.5,48.5,-180.0,155.0
+401874419,2026,1,North Carolina,Illinois,DraftKings,-4.0,North Carolina -4,-4.0,48.5,48.5,-185.0,154.0
+401874424,2026,1,South Carolina,East Carolina,Bovada,-11.5,South Carolina -11.5,-12.5,45.5,45.5,-510.0,385.0
+401874424,2026,1,South Carolina,East Carolina,DraftKings,-11.5,South Carolina -11.5,-11.5,45.5,45.5,-550.0,410.0
 401858202,2026,1,Virginia,NC State,Bovada,-4.0,Virginia -4.0,-3.5,50.5,54.5,-145.0,125.0
 401858202,2026,1,Virginia,NC State,DraftKings,-4.0,Virginia -4,,50.5,,-185.0,154.0
 401856667,2026,1,Texas,Texas State,DraftKings,-29.5,Texas -29.5,-30.5,61.5,,-9000.0,2500.0
@@ -34119,6 +34161,8 @@ game_id,season,week,home_team,away_team,provider,spread,formatted_spread,spread_
 401869967,2026,8,Southern Miss,Louisiana,Bovada,11.5,Louisiana -11.5,10.0,52.5,52.5,310.0,-415.0
 401856839,2026,8,Arizona State,Kansas State,DraftKings,1.5,Kansas State -1.5,3.0,51.5,56.5,-102.0,-118.0
 401856839,2026,8,Arizona State,Kansas State,Bovada,1.5,Kansas State -1.5,3.5,51.5,56.0,145.0,-170.0
+401874415,2026,1,Tulane,Wyoming,Bovada,2.5,Wyoming -2.5,3.0,45.5,45.5,138.0,-163.0
+401874415,2026,1,Tulane,Wyoming,DraftKings,2.5,Wyoming -2.5,2.5,45.5,45.5,120.0,-142.0
 401858275,2026,8,North Carolina,Syracuse,DraftKings,-7.5,North Carolina -7.5,-9.5,49.5,44.5,-360.0,285.0
 401858275,2026,8,North Carolina,Syracuse,Bovada,-9.0,North Carolina -9.0,-9.0,49.5,46.0,-360.0,280.0
 401867935,2026,1,Howard,Alabama A&M,DraftKings,1.5,Alabama A&M -1.5,-2.5,46.5,46.5,-124.0,100.0
@@ -34140,10 +34184,34 @@ game_id,season,week,home_team,away_team,provider,spread,formatted_spread,spread_
 401862811,2026,8,Tulane,UTSA,Bovada,3.0,UTSA -3.0,2.5,52.0,51.5,110.0,-130.0
 401869935,2026,8,Arkansas State,Georgia State,DraftKings,2.5,Georgia State -2.5,1.5,58.5,55.5,120.0,-142.0
 401869935,2026,8,Arkansas State,Georgia State,Bovada,2.5,Georgia State -2.5,2.5,58.5,56.5,110.0,-130.0
+401874416,2026,1,UNLV,San Diego State,Bovada,-2.0,UNLV -2.0,-3.0,51.5,52.0,-145.0,125.0
+401874416,2026,1,UNLV,San Diego State,DraftKings,-1.5,UNLV -1.5,-1.5,51.5,51.5,-135.0,114.0
+401874426,2026,1,Oregon,Houston,Bovada,-4.0,Oregon -4.0,-4.0,56.0,56.0,-188.0,163.0
+401874426,2026,1,Oregon,Houston,DraftKings,-4.0,Oregon -4,-4.0,55.5,55.5,-192.0,160.0
 401866447,2026,8,Ball State,Sacramento State,Bovada,-14.5,Ball State -14.5,-11.5,51.5,51.0,-460.0,340.0
 401866447,2026,8,Ball State,Sacramento State,DraftKings,-14.5,Ball State -14.5,-9.5,51.5,49.5,-600.0,440.0
+401874432,2026,1,Wisconsin,Oklahoma,Bovada,4.0,Oklahoma -4.0,5.0,37.5,37.5,176.0,-215.0
+401874432,2026,1,Wisconsin,Oklahoma,DraftKings,4.5,Oklahoma -4.5,5.5,37.5,37.5,185.0,-225.0
+401874429,2026,1,Nebraska,Florida,Bovada,3.0,Florida -3.0,2.5,47.0,47.0,115.0,-135.0
+401874429,2026,1,Nebraska,Florida,DraftKings,3.0,Florida -3,2.5,47.5,47.5,124.0,-148.0
+401874428,2026,1,Kentucky,Penn State,Bovada,-3.0,Kentucky -3.0,-3.0,46.5,46.5,-163.0,138.0
+401874428,2026,1,Kentucky,Penn State,DraftKings,-3.0,Kentucky -3,-3.0,46.5,46.5,-166.0,140.0
 401858273,2026,8,Georgia Tech,Boston College,Bovada,-6.5,Georgia Tech -6.5,-5.0,50.5,49.5,-210.0,175.0
 401858273,2026,8,Georgia Tech,Boston College,DraftKings,-6.5,Georgia Tech -6.5,-4.5,50.5,49.5,-245.0,200.0
+401874433,2026,1,Louisiana Tech,Memphis,Bovada,-2.5,Louisiana Tech -2.5,-2.5,59.5,59.5,-142.0,122.0
+401874433,2026,1,Louisiana Tech,Memphis,DraftKings,-2.5,Louisiana Tech -2.5,-2.5,59.5,59.5,-142.0,120.0
+401874395,2026,1,LSU,Iowa State,Bovada,-6.0,LSU -6.0,-6.5,52.0,52.0,-245.0,205.0
+401874395,2026,1,LSU,Iowa State,DraftKings,-6.5,LSU -6.5,-6.5,51.5,52.5,-258.0,210.0
+401874427,2026,1,Auburn,Louisville,Bovada,-7.5,Auburn -7.5,-1.5,50.0,55.0,-125.0,105.0
+401874427,2026,1,Auburn,Louisville,DraftKings,-7.5,Auburn -7.5,-7.0,49.5,49.5,-270.0,220.0
+401874430,2026,1,Ole Miss,USC,Bovada,-1.0,Ole Miss -1.0,-1.0,58.5,58.5,-108.0,-112.0
+401874430,2026,1,Ole Miss,USC,DraftKings,-1.5,Ole Miss -1.5,1.5,58.5,58.5,-108.0,-112.0
+401874431,2026,1,Missouri,Baylor,Bovada,-2.5,Missouri -2.5,-7.0,44.0,48.0,-275.0,225.0
+401874431,2026,1,Missouri,Baylor,DraftKings,-2.5,Missouri -2.5,-6.5,43.5,48.5,-142.0,120.0
+401874396,2026,1,UCLA,SMU,Bovada,-4.0,UCLA -4.0,-4.5,49.0,49.0,-205.0,172.0
+401874396,2026,1,UCLA,SMU,DraftKings,-4.5,UCLA -4.5,-4.5,48.5,49.5,-198.0,164.0
+401923399,2026,1,North Dakota State,Ohio,Bovada,-11.0,North Dakota State -11.0,-10.0,44.5,44.5,-410.0,315.0
+401923399,2026,1,North Dakota State,Ohio,DraftKings,-10.0,North Dakota State -10,-10.0,44.5,44.5,-440.0,340.0
 401868007,2026,1,Fordham,Colgate,DraftKings,8.5,Colgate -8.5,10.0,55.5,50.5,242.0,-318.0
 401868073,2026,1,Cal Poly,Idaho,DraftKings,5.5,Idaho -5.5,3.5,53.5,55.5,172.0,-219.0
 401868154,2026,1,Portland State,UC Davis,DraftKings,25.5,UC Davis -25.5,24.5,60.5,62.5,1300.0,-5400.0
@@ -34169,6 +34237,8 @@ game_id,season,week,home_team,away_team,provider,spread,formatted_spread,spread_
 401856837,2026,8,Utah,Houston,Bovada,-6.5,Utah -6.5,-6.5,57.0,56.5,-240.0,200.0
 401858271,2026,8,Virginia,Duke,DraftKings,-2.5,Virginia -2.5,-6.5,47.5,53.5,-135.0,114.0
 401858271,2026,8,Virginia,Duke,Bovada,-2.5,Virginia -2.5,-1.0,47.0,47.0,-115.0,-105.0
+401874407,2026,1,Middle Tennessee,App State,DraftKings,3.5,App State -3.5,4.0,52.5,53.5,145.0,-175.0
+401874407,2026,1,Middle Tennessee,App State,Bovada,3.0,App State -3.0,4.0,53.0,53.0,163.0,-188.0
 401858283,2026,9,Louisville,Stanford,DraftKings,-22.5,Louisville -22.5,-21.0,59.5,61.5,-2100.0,1100.0
 401858283,2026,9,Louisville,Stanford,Bovada,-23.0,Louisville -23.0,-23.0,60.0,61.5,-2000.0,950.0
 401868230,2026,8,Dayton,San Diego,DraftKings,-6.0,Dayton -6,-6.0,54.5,55.5,-230.0,181.0
@@ -34214,9 +34284,13 @@ game_id,season,week,home_team,away_team,provider,spread,formatted_spread,spread_
 401856848,2026,9,Cincinnati,Utah,DraftKings,7.0,Utah -7,9.5,56.5,56.5,220.0,-270.0
 401856848,2026,9,Cincinnati,Utah,Bovada,7.5,Utah -7.5,6.5,56.5,58.0,210.0,-250.0
 401867808,2026,8,Brown,Cornell,DraftKings,2.5,Cornell -2.5,1.5,49.5,46.5,107.0,-133.0
+401874405,2026,1,Florida Atlantic,UConn,Bovada,3.0,UConn -3.0,4.0,65.5,65.5,167.0,-195.0
+401874405,2026,1,Florida Atlantic,UConn,DraftKings,3.0,UConn -3,3.0,65.5,65.5,130.0,-155.0
 401856735,2026,9,Ole Miss,Auburn,DraftKings,-10.5,Ole Miss -10.5,-10.5,58.5,53.5,-410.0,320.0
 401856735,2026,9,Ole Miss,Auburn,Bovada,-12.0,Ole Miss -12.0,-13.5,58.5,57.5,-575.0,400.0
 401868392,2026,8,The Citadel,Tennessee Tech,DraftKings,18.5,Tennessee Tech -18.5,19.5,51.5,50.5,563.0,-920.0
+401874406,2026,1,Alabama,Cincinnati,DraftKings,-13.5,Alabama -13.5,-11.5,54.5,54.5,-520.0,390.0
+401874406,2026,1,Alabama,Cincinnati,Bovada,-13.5,Alabama -13.5,-11.0,54.5,54.5,-480.0,365.0
 401867871,2026,8,South Dakota State,Murray State,DraftKings,-42.5,South Dakota State -42.5,-40.5,56.5,57.5,,
 401869133,2026,8,Northwestern State,Nicholls,DraftKings,12.5,Nicholls -12.5,9.5,54.5,53.5,362.0,-512.0
 401869138,2026,8,Incarnate Word,McNeese,DraftKings,-14.0,Incarnate Word -14,-14.0,55.5,55.5,-547.0,382.0
@@ -34269,6 +34343,8 @@ game_id,season,week,home_team,away_team,provider,spread,formatted_spread,spread_
 401856845,2026,9,TCU,Kansas,Bovada,-6.0,TCU -6.0,-5.0,45.5,47.0,-210.0,175.0
 401868135,2026,8,Central Arkansas,UT Rio Grande Valley,DraftKings,-2.5,Central Arkansas -2.5,-3.5,48.5,45.5,-146.0,117.0
 401870841,2026,8,Pennsylvania,Yale,DraftKings,6.5,Yale -6.5,4.5,49.5,49.5,226.0,-294.0
+401874423,2026,1,Virginia Tech,Army,DraftKings,-3.5,Virginia Tech -3.5,-3.5,50.5,50.5,-155.0,130.0
+401874423,2026,1,Virginia Tech,Army,Bovada,-3.5,Virginia Tech -3.5,-3.5,50.5,50.5,-155.0,132.0
 401862693,2026,1,UNLV,Memphis,Bovada,-5.0,UNLV -5.0,-3.0,55.5,60.5,-170.0,145.0
 401862693,2026,1,UNLV,Memphis,DraftKings,-4.5,UNLV -4.5,-3.0,55.5,,-198.0,164.0
 401858436,2026,1,USC,Fresno State,Bovada,-22.5,USC -22.5,-23.0,51.0,51.5,-3500.0,1100.0
