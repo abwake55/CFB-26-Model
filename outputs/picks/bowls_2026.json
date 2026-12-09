@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "generated_at": "2026-12-08T05:23:08+00:00",
+  "generated_at": "2026-12-09T02:04:48+00:00",
   "status": "paper",
   "rule": "bowl adj [live] lam5 |adj|>=2 (at close)",
   "n_games": 40,
@@ -33,11 +33,11 @@
       "bowl": "Famous Idaho Potato Bowl",
       "kickoff": "2026-12-21T19:30:00.000Z",
       "pick": "Western Michigan +10.0",
-      "bowl_adj_pts": -2.2,
-      "expected_cover_pts": 3.65,
+      "bowl_adj_pts": -4.3,
+      "expected_cover_pts": 4.25,
       "expected_range80": [
-        1.69,
-        5.6
+        1.83,
+        6.67
       ],
       "qb": {
         "home": [
@@ -55,12 +55,12 @@
       "game": "Delaware vs Miami (OH)",
       "bowl": "Sanders Grossman Law Puerto Rico Bowl",
       "kickoff": "2026-12-22T18:30:00.000Z",
-      "pick": "Delaware +2.5",
-      "bowl_adj_pts": -3.1,
-      "expected_cover_pts": 3.92,
+      "pick": "Delaware -3.0",
+      "bowl_adj_pts": -3.3,
+      "expected_cover_pts": 3.97,
       "expected_range80": [
-        2.11,
-        5.72
+        2.12,
+        5.81
       ],
       "qb": {
         "home": [
@@ -79,11 +79,11 @@
       "bowl": "Radiance Technologies Independence Bowl",
       "kickoff": "2026-12-23T01:30:00.000Z",
       "pick": "Washington -4.5",
-      "bowl_adj_pts": 3.2,
-      "expected_cover_pts": 3.93,
+      "bowl_adj_pts": 3.4,
+      "expected_cover_pts": 3.98,
       "expected_range80": [
         2.12,
-        5.75
+        5.85
       ],
       "qb": {
         "home": [
@@ -121,6 +121,29 @@
       "status": "paper"
     },
     {
+      "game": "UTSA vs Air Force",
+      "bowl": "Lockheed Martin Armed Forces Bowl",
+      "kickoff": "2026-12-23T22:30:00.000Z",
+      "pick": "Air Force -7.5",
+      "bowl_adj_pts": 2.6,
+      "expected_cover_pts": 3.76,
+      "expected_range80": [
+        1.94,
+        5.57
+      ],
+      "qb": {
+        "home": [
+          "Evan Medders",
+          "started last game"
+        ],
+        "away": [
+          "Owen McCown",
+          "started last game"
+        ]
+      },
+      "status": "paper"
+    },
+    {
       "game": "Stanford vs Oregon State",
       "bowl": "San Diego County Credit Union Poinsettia Bowl",
       "kickoff": "2026-12-24T00:30:00.000Z",
@@ -148,11 +171,11 @@
       "bowl": "Sheraton Hawai\u02bbi Bowl",
       "kickoff": "2026-12-25T00:00:00.000Z",
       "pick": "UNLV -1.5",
-      "bowl_adj_pts": 3.6,
-      "expected_cover_pts": 4.04,
+      "bowl_adj_pts": 2.8,
+      "expected_cover_pts": 3.82,
       "expected_range80": [
-        2.1,
-        5.97
+        2.03,
+        5.6
       ],
       "qb": {
         "home": [
@@ -171,11 +194,11 @@
       "bowl": "Cactus Bowl",
       "kickoff": "2026-12-27T00:30:00.000Z",
       "pick": "UCF -3.5",
-      "bowl_adj_pts": 2.2,
-      "expected_cover_pts": 3.64,
+      "bowl_adj_pts": 2.3,
+      "expected_cover_pts": 3.69,
       "expected_range80": [
-        1.67,
-        5.61
+        1.8,
+        5.58
       ],
       "qb": {
         "home": [
@@ -193,7 +216,7 @@
       "game": "Duke vs Arizona",
       "bowl": "The Onion Holiday Bowl",
       "kickoff": "2026-12-28T22:00:00.000Z",
-      "pick": "Arizona -5.5",
+      "pick": "Arizona -4.5",
       "bowl_adj_pts": 2.2,
       "expected_cover_pts": 3.66,
       "expected_range80": [
@@ -239,12 +262,12 @@
       "game": "Louisville vs Auburn",
       "bowl": "TaxSlayer Gator Bowl",
       "kickoff": "2026-12-30T16:30:00.000Z",
-      "pick": "Louisville +7.0",
-      "bowl_adj_pts": -3.0,
-      "expected_cover_pts": 3.87,
+      "pick": "Louisville +7.5",
+      "bowl_adj_pts": -4.2,
+      "expected_cover_pts": 4.2,
       "expected_range80": [
-        2.09,
-        5.65
+        1.92,
+        6.48
       ],
       "qb": {
         "home": [
@@ -262,12 +285,12 @@
       "game": "Florida vs Nebraska",
       "bowl": "ReliaQuest Bowl",
       "kickoff": "2026-12-31T17:00:00.000Z",
-      "pick": "Nebraska +2.5",
-      "bowl_adj_pts": 2.2,
-      "expected_cover_pts": 3.64,
+      "pick": "Nebraska +3.0",
+      "bowl_adj_pts": 2.3,
+      "expected_cover_pts": 3.69,
       "expected_range80": [
-        1.68,
-        5.6
+        1.81,
+        5.58
       ],
       "qb": {
         "home": [
@@ -286,11 +309,11 @@
       "bowl": "Old El Paso Sun Bowl",
       "kickoff": "2026-12-31T19:00:00.000Z",
       "pick": "SMU +4.5",
-      "bowl_adj_pts": -3.1,
-      "expected_cover_pts": 3.91,
+      "bowl_adj_pts": -2.8,
+      "expected_cover_pts": 3.81,
       "expected_range80": [
-        2.11,
-        5.71
+        2.03,
+        5.6
       ],
       "qb": {
         "home": [
