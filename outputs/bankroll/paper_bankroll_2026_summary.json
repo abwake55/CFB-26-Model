@@ -4,7 +4,7 @@
   "unit_usd": 20.0,
   "unit_rule": "flat $20 (2% of the $1,000 starting bankroll), held constant through 2026 bowls and the playoff",
   "current_balance": 1010.53,
-  "open_risk_usd": 0.0,
+  "open_risk_usd": 15.0,
   "profit_usd": 10.53,
   "staked_usd": 195.0,
   "record": {
@@ -19,13 +19,13 @@
   "clv_n": 37,
   "avg_clv_sharp_pts": 1.432,
   "clv_sharp_n": 22,
-  "n_bets": 44,
+  "n_bets": 47,
   "n_settled": 44,
-  "n_open": 0,
+  "n_open": 3,
   "by_signal": {
     "high_total_under": {
       "n_settled": 11,
-      "n_open": 0,
+      "n_open": 2,
       "wins": 3,
       "losses": 8,
       "pushes": 0,
@@ -37,7 +37,7 @@
     },
     "opener_gap": {
       "n_settled": 20,
-      "n_open": 0,
+      "n_open": 1,
       "wins": 12,
       "losses": 7,
       "pushes": 1,
@@ -78,5 +78,5 @@
     "slip_pattern": "outputs/picks/slip_2026_WNN.txt"
   },
   "pricing_note": "Prefer DraftKings Predictions public contract prices (fee-inclusive). When those are not reachable, use the sportsbook snapshot line at -110 and mark the row price_source=sportsbook_fallback.",
-  "last_updated": "2026-12-09T02:06:04+00:00"
+  "last_updated": "2026-12-10T06:27:19+00:00"
 }

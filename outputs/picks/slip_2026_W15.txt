@@ -1,0 +1,8 @@
+Week 15 CFB — ready-to-place slip
+Paper bankroll $1,000. 1u = $20 (flat).
+
+Youngstown State/South Dakota State under 63.5    $5 at -110 (sportsbook fallback)    worst acceptable: under 63.5 at -110
+Youngstown State +13.5 vs South Dakota State    $5 at -110 (sportsbook fallback)    worst acceptable: Youngstown State +13.5 at -110
+South Dakota/Tarleton State under 61.5    $5 at -110 (sportsbook fallback)    worst acceptable: under 61.5 at -110
+
+Prices: sportsbook snapshot at -110. DraftKings Predictions contract prices were not publicly reachable from this environment (see docs/paper_bankroll.md).

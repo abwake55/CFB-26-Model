@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "generated_at": "2026-12-09T02:04:48+00:00",
+  "generated_at": "2026-12-10T06:25:08+00:00",
   "status": "paper",
   "rule": "bowl adj [live] lam5 |adj|>=2 (at close)",
   "n_games": 40,
@@ -32,12 +32,12 @@
       "game": "Western Michigan vs Texas State",
       "bowl": "Famous Idaho Potato Bowl",
       "kickoff": "2026-12-21T19:30:00.000Z",
-      "pick": "Western Michigan +10.0",
-      "bowl_adj_pts": -4.3,
-      "expected_cover_pts": 4.25,
+      "pick": "Western Michigan +12.5",
+      "bowl_adj_pts": -5.6,
+      "expected_cover_pts": 4.6,
       "expected_range80": [
-        1.83,
-        6.67
+        1.06,
+        8.15
       ],
       "qb": {
         "home": [
@@ -102,11 +102,11 @@
       "bowl": "AWM New Orleans Bowl",
       "kickoff": "2026-12-23T19:00:00.000Z",
       "pick": "Louisiana +1.5",
-      "bowl_adj_pts": -3.6,
-      "expected_cover_pts": 4.05,
+      "bowl_adj_pts": -3.4,
+      "expected_cover_pts": 4.0,
       "expected_range80": [
-        2.09,
-        6.01
+        2.11,
+        5.88
       ],
       "qb": {
         "home": [
@@ -125,11 +125,11 @@
       "bowl": "Lockheed Martin Armed Forces Bowl",
       "kickoff": "2026-12-23T22:30:00.000Z",
       "pick": "Air Force -7.5",
-      "bowl_adj_pts": 2.6,
-      "expected_cover_pts": 3.76,
+      "bowl_adj_pts": 2.7,
+      "expected_cover_pts": 3.81,
       "expected_range80": [
-        1.94,
-        5.57
+        2.02,
+        5.59
       ],
       "qb": {
         "home": [
@@ -147,7 +147,7 @@
       "game": "Stanford vs Oregon State",
       "bowl": "San Diego County Credit Union Poinsettia Bowl",
       "kickoff": "2026-12-24T00:30:00.000Z",
-      "pick": "Stanford +1.5",
+      "pick": "Stanford +2.5",
       "bowl_adj_pts": -2.1,
       "expected_cover_pts": 3.62,
       "expected_range80": [
@@ -171,11 +171,11 @@
       "bowl": "Sheraton Hawai\u02bbi Bowl",
       "kickoff": "2026-12-25T00:00:00.000Z",
       "pick": "UNLV -1.5",
-      "bowl_adj_pts": 2.8,
-      "expected_cover_pts": 3.82,
+      "bowl_adj_pts": 4.1,
+      "expected_cover_pts": 4.19,
       "expected_range80": [
-        2.03,
-        5.6
+        1.94,
+        6.44
       ],
       "qb": {
         "home": [
@@ -194,11 +194,11 @@
       "bowl": "Cactus Bowl",
       "kickoff": "2026-12-27T00:30:00.000Z",
       "pick": "UCF -3.5",
-      "bowl_adj_pts": 2.3,
-      "expected_cover_pts": 3.69,
+      "bowl_adj_pts": 2.5,
+      "expected_cover_pts": 3.74,
       "expected_range80": [
-        1.8,
-        5.58
+        1.91,
+        5.57
       ],
       "qb": {
         "home": [
@@ -216,7 +216,7 @@
       "game": "Duke vs Arizona",
       "bowl": "The Onion Holiday Bowl",
       "kickoff": "2026-12-28T22:00:00.000Z",
-      "pick": "Arizona -4.5",
+      "pick": "Arizona -5.5",
       "bowl_adj_pts": 2.2,
       "expected_cover_pts": 3.66,
       "expected_range80": [
@@ -262,7 +262,7 @@
       "game": "Louisville vs Auburn",
       "bowl": "TaxSlayer Gator Bowl",
       "kickoff": "2026-12-30T16:30:00.000Z",
-      "pick": "Louisville +7.5",
+      "pick": "Louisville +7.0",
       "bowl_adj_pts": -4.2,
       "expected_cover_pts": 4.2,
       "expected_range80": [
@@ -286,11 +286,11 @@
       "bowl": "ReliaQuest Bowl",
       "kickoff": "2026-12-31T17:00:00.000Z",
       "pick": "Nebraska +3.0",
-      "bowl_adj_pts": 2.3,
-      "expected_cover_pts": 3.69,
+      "bowl_adj_pts": 2.5,
+      "expected_cover_pts": 3.74,
       "expected_range80": [
-        1.81,
-        5.58
+        1.92,
+        5.57
       ],
       "qb": {
         "home": [
@@ -309,11 +309,11 @@
       "bowl": "Old El Paso Sun Bowl",
       "kickoff": "2026-12-31T19:00:00.000Z",
       "pick": "SMU +4.5",
-      "bowl_adj_pts": -2.8,
-      "expected_cover_pts": 3.81,
+      "bowl_adj_pts": -2.6,
+      "expected_cover_pts": 3.76,
       "expected_range80": [
-        2.03,
-        5.6
+        1.95,
+        5.57
       ],
       "qb": {
         "home": [
