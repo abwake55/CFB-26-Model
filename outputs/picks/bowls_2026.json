@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "generated_at": "2026-12-11T08:11:46+00:00",
+  "generated_at": "2026-12-12T08:23:44+00:00",
   "status": "paper",
   "rule": "bowl adj [live] lam5 |adj|>=2 (at close)",
   "n_games": 40,
@@ -23,6 +23,29 @@
         ],
         "away": [
           "Josh Hoover",
+          "started last game"
+        ]
+      },
+      "status": "paper"
+    },
+    {
+      "game": "App State vs Middle Tennessee",
+      "bowl": "Myrtle Beach Bowl",
+      "kickoff": "2026-12-21T16:00:00.000Z",
+      "pick": "App State -4.5",
+      "bowl_adj_pts": -3.8,
+      "expected_cover_pts": 4.1,
+      "expected_range80": [
+        2.05,
+        6.14
+      ],
+      "qb": {
+        "home": [
+          "Peter Costelli",
+          "primary QB in transfer portal"
+        ],
+        "away": [
+          "Malachi Singleton",
           "started last game"
         ]
       },
@@ -56,11 +79,11 @@
       "bowl": "Sanders Grossman Law Puerto Rico Bowl",
       "kickoff": "2026-12-22T18:30:00.000Z",
       "pick": "Delaware -3.0",
-      "bowl_adj_pts": -3.3,
-      "expected_cover_pts": 3.97,
+      "bowl_adj_pts": -3.5,
+      "expected_cover_pts": 4.02,
       "expected_range80": [
-        2.12,
-        5.81
+        2.11,
+        5.92
       ],
       "qb": {
         "home": [
@@ -79,11 +102,11 @@
       "bowl": "Radiance Technologies Independence Bowl",
       "kickoff": "2026-12-23T01:30:00.000Z",
       "pick": "Washington -5.5",
-      "bowl_adj_pts": 3.4,
-      "expected_cover_pts": 3.98,
+      "bowl_adj_pts": 4.7,
+      "expected_cover_pts": 4.35,
       "expected_range80": [
-        2.12,
-        5.85
+        1.64,
+        7.07
       ],
       "qb": {
         "home": [
@@ -102,16 +125,16 @@
       "bowl": "AWM New Orleans Bowl",
       "kickoff": "2026-12-23T19:00:00.000Z",
       "pick": "Louisiana -2.5",
-      "bowl_adj_pts": -4.5,
-      "expected_cover_pts": 4.3,
+      "bowl_adj_pts": -3.6,
+      "expected_cover_pts": 4.05,
       "expected_range80": [
-        1.74,
-        6.86
+        2.09,
+        6.01
       ],
       "qb": {
         "home": [
-          "Caden Creel",
-          "started last game"
+          "Jack Moran",
+          "primary QB in transfer portal"
         ],
         "away": [
           "D'Wayne' Winfield",
@@ -125,11 +148,11 @@
       "bowl": "Lockheed Martin Armed Forces Bowl",
       "kickoff": "2026-12-23T22:30:00.000Z",
       "pick": "Air Force -7.5",
-      "bowl_adj_pts": 2.7,
-      "expected_cover_pts": 3.81,
+      "bowl_adj_pts": 2.9,
+      "expected_cover_pts": 3.86,
       "expected_range80": [
-        2.02,
-        5.59
+        2.08,
+        5.64
       ],
       "qb": {
         "home": [
@@ -171,11 +194,11 @@
       "bowl": "Isleta New Mexico Bowl",
       "kickoff": "2026-12-24T19:30:00.000Z",
       "pick": "Wyoming -2.5",
-      "bowl_adj_pts": -2.7,
-      "expected_cover_pts": 3.8,
+      "bowl_adj_pts": -2.5,
+      "expected_cover_pts": 3.75,
       "expected_range80": [
-        2.01,
-        5.59
+        1.93,
+        5.57
       ],
       "qb": {
         "home": [
@@ -193,12 +216,12 @@
       "game": "San Diego State vs UNLV",
       "bowl": "Sheraton Hawai\u02bbi Bowl",
       "kickoff": "2026-12-25T00:00:00.000Z",
-      "pick": "UNLV -1.5",
-      "bowl_adj_pts": 3.1,
-      "expected_cover_pts": 3.92,
+      "pick": "UNLV -2.5",
+      "bowl_adj_pts": 3.4,
+      "expected_cover_pts": 3.98,
       "expected_range80": [
-        2.11,
-        5.72
+        2.12,
+        5.85
       ],
       "qb": {
         "home": [
@@ -216,7 +239,7 @@
       "game": "Illinois vs North Carolina",
       "bowl": "Duke's Mayo Bowl",
       "kickoff": "2026-12-26T20:30:00.000Z",
-      "pick": "North Carolina -6.0",
+      "pick": "North Carolina -6.5",
       "bowl_adj_pts": 2.3,
       "expected_cover_pts": 3.69,
       "expected_range80": [
@@ -231,29 +254,6 @@
         "away": [
           "Dane Eisenmenger",
           "started last game"
-        ]
-      },
-      "status": "paper"
-    },
-    {
-      "game": "Minnesota vs UCF",
-      "bowl": "Cactus Bowl",
-      "kickoff": "2026-12-27T00:30:00.000Z",
-      "pick": "UCF -3.5",
-      "bowl_adj_pts": 2.5,
-      "expected_cover_pts": 3.74,
-      "expected_range80": [
-        1.91,
-        5.57
-      ],
-      "qb": {
-        "home": [
-          "Alonza Barnett",
-          "started last game"
-        ],
-        "away": [
-          "Brady Palmer",
-          "primary QB in transfer portal"
         ]
       },
       "status": "paper"
@@ -285,12 +285,12 @@
       "game": "Oklahoma State vs Clemson",
       "bowl": "Pop-Tarts Bowl",
       "kickoff": "2026-12-29T22:30:00.000Z",
-      "pick": "Oklahoma State -1.5",
-      "bowl_adj_pts": -2.2,
-      "expected_cover_pts": 3.66,
+      "pick": "Oklahoma State +1.5",
+      "bowl_adj_pts": -3.4,
+      "expected_cover_pts": 3.99,
       "expected_range80": [
-        1.73,
-        5.59
+        2.12,
+        5.85
       ],
       "qb": {
         "home": [
@@ -309,11 +309,11 @@
       "bowl": "TaxSlayer Gator Bowl",
       "kickoff": "2026-12-30T16:30:00.000Z",
       "pick": "Louisville +7.5",
-      "bowl_adj_pts": -4.2,
-      "expected_cover_pts": 4.2,
+      "bowl_adj_pts": -4.0,
+      "expected_cover_pts": 4.15,
       "expected_range80": [
-        1.92,
-        6.48
+        1.99,
+        6.31
       ],
       "qb": {
         "home": [
@@ -372,6 +372,29 @@
         ]
       },
       "status": "paper"
+    },
+    {
+      "game": "Baylor vs Missouri",
+      "bowl": "Kinder's Texas Bowl",
+      "kickoff": "2027-01-01T00:30:00.000Z",
+      "pick": "Missouri -3.0",
+      "bowl_adj_pts": 3.8,
+      "expected_cover_pts": 4.09,
+      "expected_range80": [
+        2.05,
+        6.13
+      ],
+      "qb": {
+        "home": [
+          "Austin Simmons",
+          "started last game"
+        ],
+        "away": [
+          "Nate Bennett",
+          "primary QB in transfer portal"
+        ]
+      },
+      "status": "paper"
     }
   ],
   "qb_watch": [
@@ -380,6 +403,13 @@
       "primary_qb": "Cutter Boley",
       "likely_starter": "Jake Fette",
       "source": "started last game",
+      "status": "likely"
+    },
+    {
+      "team": "Baylor",
+      "primary_qb": "D.J. Lagway",
+      "likely_starter": "Nate Bennett",
+      "source": "primary QB in transfer portal",
       "status": "likely"
     },
     {
@@ -411,6 +441,13 @@
       "status": "likely"
     },
     {
+      "team": "Jacksonville State",
+      "primary_qb": "Caden Creel",
+      "likely_starter": "Jack Moran",
+      "source": "primary QB in transfer portal",
+      "status": "likely"
+    },
+    {
       "team": "James Madison",
       "primary_qb": "Camden Coleman",
       "likely_starter": "JC Evans",
@@ -436,6 +473,13 @@
       "primary_qb": "Caleb Heavner",
       "likely_starter": "Drew Bellisari",
       "source": "started last game",
+      "status": "likely"
+    },
+    {
+      "team": "Middle Tennessee",
+      "primary_qb": "Roman Gagliano",
+      "likely_starter": "Peter Costelli",
+      "source": "primary QB in transfer portal",
       "status": "likely"
     },
     {
@@ -523,5 +567,5 @@
       "status": "likely"
     }
   ],
-  "cfbd_calls": 8
+  "cfbd_calls": 9
 }

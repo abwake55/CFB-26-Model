@@ -1,0 +1,11 @@
+{
+  "season": 2026,
+  "week": 15,
+  "generated_at": "2026-12-12T08:23:44+00:00",
+  "games_checked": 10,
+  "qb_effect_pts": -0.68,
+  "changed": [],
+  "qb_changes": [],
+  "note": "Likely starters come from last game's box score unless data/context/qb_overrides.csv has confirmed news.",
+  "cfbd_calls": 1
+}
