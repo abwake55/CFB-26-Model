@@ -1,59 +1,7 @@
 {
-  "generated_at": "2026-12-11T06:58:43.045142+00:00",
+  "generated_at": "2026-12-12T06:56:32.242531+00:00",
   "season": 2026,
   "week": 15,
   "mode": "research_not_validated_bets",
-  "candidates": [
-    {
-      "Game": "Navy at Army",
-      "Market": "h2h",
-      "Pick": "Army",
-      "Line": null,
-      "Odds": 132,
-      "Book": "lowvig",
-      "Tier": "RESEARCH_A",
-      "Status": "REVIEW",
-      "Estimated EV %": 14.18,
-      "Sampling lower EV %": 7.66,
-      "Win %": 49.2,
-      "Push %": 0.0,
-      "Calibration games": 1211,
-      "Quote updated": "2026-12-11T06:56:51Z",
-      "Needs attention": "availability review required, prospective validation required"
-    },
-    {
-      "Game": "Navy at Army",
-      "Market": "spreads",
-      "Pick": "Army",
-      "Line": 3.0,
-      "Odds": -104,
-      "Book": "lowvig",
-      "Tier": "RESEARCH_A",
-      "Status": "REVIEW",
-      "Estimated EV %": 5.26,
-      "Sampling lower EV %": 2.59,
-      "Win %": 52.4,
-      "Push %": 2.4,
-      "Calibration games": 5184,
-      "Quote updated": "2026-12-11T06:56:51Z",
-      "Needs attention": "availability review required, prospective validation required"
-    },
-    {
-      "Game": "Navy at Army",
-      "Market": "totals",
-      "Pick": "Under",
-      "Line": 36.5,
-      "Odds": 100,
-      "Book": "draftkings",
-      "Tier": "RESEARCH_A",
-      "Status": "REVIEW",
-      "Estimated EV %": 5.17,
-      "Sampling lower EV %": 2.45,
-      "Win %": 52.6,
-      "Push %": 0.0,
-      "Calibration games": 5184,
-      "Quote updated": "2026-12-11T06:57:13Z",
-      "Needs attention": "availability review required, weather review required, prospective validation required"
-    }
-  ]
+  "candidates": []
 }

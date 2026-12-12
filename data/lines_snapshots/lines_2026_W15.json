@@ -18,14 +18,11 @@
       },
       "current": {
         "spread": 3.0,
-        "over_under": 36.5,
-        "home_ml": 124.0,
-        "away_ml": -150.0,
-        "sharp_spread": 3.0,
-        "sharp_total": 36.5,
-        "sharp_book": "lowvig"
+        "over_under": 37.0,
+        "home_ml": -115.0,
+        "away_ml": -105.0
       },
-      "updated": "2026-12-11T06:57:44+00:00",
+      "updated": "2026-12-12T06:55:44+00:00",
       "history": [
         {
           "ts": "2026-12-06T21:37:31+00:00",
@@ -96,6 +93,97 @@
           "sharp_spread": 3.0,
           "sharp_total": 36.5,
           "sharp_book": "lowvig"
+        },
+        {
+          "ts": "2026-12-12T06:55:44+00:00",
+          "spread": 3.0,
+          "over_under": 37.0,
+          "home_ml": -115.0,
+          "away_ml": -105.0
+        }
+      ]
+    },
+    "401934112": {
+      "home": "South Dakota State",
+      "away": "Youngstown State",
+      "kickoff": "2026-12-12T17:00:00.000Z",
+      "first_seen": "2026-12-12T06:55:44+00:00",
+      "first": {
+        "spread": -13.5,
+        "over_under": 61.5,
+        "home_ml": -556.0,
+        "away_ml": 387.0
+      },
+      "current": {
+        "spread": -13.5,
+        "over_under": 61.5,
+        "home_ml": -556.0,
+        "away_ml": 387.0
+      },
+      "updated": "2026-12-12T06:55:44+00:00",
+      "history": [
+        {
+          "ts": "2026-12-12T06:55:44+00:00",
+          "spread": -13.5,
+          "over_under": 61.5,
+          "home_ml": -556.0,
+          "away_ml": 387.0
+        }
+      ]
+    },
+    "401934114": {
+      "home": "Stephen F. Austin",
+      "away": "Austin Peay",
+      "kickoff": "2026-12-12T20:00:00.000Z",
+      "first_seen": "2026-12-12T06:55:44+00:00",
+      "first": {
+        "spread": -10.5,
+        "over_under": 59.5,
+        "home_ml": -437.0,
+        "away_ml": 318.0
+      },
+      "current": {
+        "spread": -10.5,
+        "over_under": 59.5,
+        "home_ml": -437.0,
+        "away_ml": 318.0
+      },
+      "updated": "2026-12-12T06:55:44+00:00",
+      "history": [
+        {
+          "ts": "2026-12-12T06:55:44+00:00",
+          "spread": -10.5,
+          "over_under": 59.5,
+          "home_ml": -437.0,
+          "away_ml": 318.0
+        }
+      ]
+    },
+    "401934113": {
+      "home": "Tarleton State",
+      "away": "South Dakota",
+      "kickoff": "2026-12-13T00:45:00.000Z",
+      "first_seen": "2026-12-12T06:55:44+00:00",
+      "first": {
+        "spread": -7.0,
+        "over_under": 61.5,
+        "home_ml": -281.0,
+        "away_ml": 217.0
+      },
+      "current": {
+        "spread": -7.0,
+        "over_under": 61.5,
+        "home_ml": -281.0,
+        "away_ml": 217.0
+      },
+      "updated": "2026-12-12T06:55:44+00:00",
+      "history": [
+        {
+          "ts": "2026-12-12T06:55:44+00:00",
+          "spread": -7.0,
+          "over_under": 61.5,
+          "home_ml": -281.0,
+          "away_ml": 217.0
         }
       ]
     }
