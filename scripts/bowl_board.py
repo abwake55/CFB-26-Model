@@ -4,10 +4,13 @@ Bowl board (paper signal)
 =========================
 Projects every upcoming FBS bowl / CFP game, adds the bowl adjustment
 (models/bowl_adjust.json, from scripts/research/bowl_lab.py) and flags games
-where |adjustment| >= the frozen threshold. Status: PAPER. The adjustment is
-built from QB changes (likely/confirmed starter vs the season's most-started
-QB), regular-season attempt share of the expected QB, transfer-portal exits
-before kickoff, and interim / changed head coaches.
+where |adjustment| >= the frozen threshold. Also flags the paper line-move
+rule (models/bowl_line_move.json): follow Prediction Tracker's open-to-midweek
+spread move when it is at least 2 points, and record the bet at the midweek
+number. Both are PAPER, stake 0. The adjustment is built from QB changes
+(likely/confirmed starter vs the season's most-started QB), regular-season
+attempt share of the expected QB, transfer-portal exits before kickoff, and
+interim / changed head coaches.
 
     python3 scripts/bowl_board.py                 # auto: current season, upcoming bowls
     python3 scripts/bowl_board.py --season 2026 --no-odds
@@ -39,6 +42,7 @@ sys.path.insert(0, str(ROOT / "src"))
 sys.path.insert(0, str(ROOT / "scripts"))
 
 import bowl_context as B  # noqa: E402
+import bowl_line_move  # noqa: E402
 import qb_watch  # noqa: E402
 
 ADJ = ROOT / "models" / "bowl_adjust.json"
@@ -176,12 +180,57 @@ def coaches_live(season: int) -> pd.DataFrame | None:
     return pd.DataFrame(out)
 
 
+def _same_number(a, b) -> bool:
+    try:
+        if pd.isna(a) or pd.isna(b):
+            return False
+        return abs(float(a) - float(b)) < 1e-9
+    except (TypeError, ValueError):
+        return False
+
+
+def _refresh_line_move(row: dict, r: dict, now: str) -> None:
+    """Keep the paper line-move bet equal to the latest PT midweek number
+    until kickoff. The backtest bets that number, not the current spread.
+    A move that falls back under the threshold is cleared before kickoff.
+    """
+    flagged = bool(r.get("flag_line_move")) and pd.notna(r.get("line_move_line"))
+    side = r.get("line_move_side")
+    if not flagged or side not in ("home", "away"):
+        row["flag_line_move"] = False
+        row["line_move_side"] = None
+        row["line_move_line"] = None
+        row["line_move_ts"] = None
+        return
+    line = float(r["line_move_line"])
+    same = row.get("line_move_side") == side and _same_number(row.get("line_move_line"), line)
+    row["flag_line_move"] = True
+    row["line_move_side"] = side
+    row["line_move_line"] = line
+    if not same or pd.isna(row.get("line_move_ts")):
+        row["line_move_ts"] = now
+
+
+def _grade_line_move(row: dict, hp, ap) -> None:
+    side = row.get("line_move_side")
+    if side not in ("home", "away") or pd.isna(row.get("line_move_line")):
+        return
+    s = 1 if side == "home" else -1
+    c = s * (float(hp) - float(ap) + float(row["line_move_line"]))
+    row["line_move_cover"] = c
+    row["line_move_result"] = "W" if c > 0 else ("L" if c < 0 else "P")
+    if pd.notna(row.get("last_line")):
+        row["line_move_clv"] = s * (float(row["line_move_line"]) - float(row["last_line"]))
+
+
 LEDGER_KEEP = ["game_id", "season", "notes", "start_date", "home_team", "away_team",
                "first_seen", "bowl_adj", "flag_bowl", "bet_side", "bet_line", "bet_ts",
                "bowl_edge_exp", "bowl_edge_lo80", "bowl_edge_hi80",
                "home_qb", "away_qb", "home_qb_source", "away_qb_source",
                "last_line", "last_line_ts", "home_points", "away_points",
-               "cover_margin", "result", "clv"]
+               "cover_margin", "result", "clv",
+               "flag_line_move", "line_move_side", "line_move_line", "line_move_ts",
+               "line_move_cover", "line_move_result", "line_move_clv"]
 
 
 def update_ledger(board: pd.DataFrame, season: int, now: str) -> pd.DataFrame:
@@ -205,6 +254,7 @@ def update_ledger(board: pd.DataFrame, season: int, now: str) -> pd.DataFrame:
             if bool(r.get("flag_bowl")) and pd.isna(row.get("bet_line")) and pd.notna(r.get("spread")):
                 row["bet_side"] = "home" if r["bowl_adj"] > 0 else "away"
                 row["bet_line"], row["bet_ts"] = r["spread"], now
+            _refresh_line_move(row, r, now)
         hp, ap = r.get("home_points"), r.get("away_points")
         if pd.notna(hp) and pd.notna(ap):
             row["home_points"], row["away_points"] = hp, ap
@@ -215,6 +265,7 @@ def update_ledger(board: pd.DataFrame, season: int, now: str) -> pd.DataFrame:
                 row["result"] = "W" if c > 0 else ("L" if c < 0 else "P")
                 if pd.notna(row.get("last_line")):
                     row["clv"] = s * (float(row["bet_line"]) - float(row["last_line"]))
+            _grade_line_move(row, hp, ap)
         rows.append(row)
     new = pd.DataFrame(rows)
     if not old.empty:
@@ -224,6 +275,21 @@ def update_ledger(board: pd.DataFrame, season: int, now: str) -> pd.DataFrame:
     path.parent.mkdir(parents=True, exist_ok=True)
     new.to_csv(path, index=False)
     return new
+
+
+def _pt_midweek(games: pd.DataFrame) -> pd.DataFrame:
+    """PT open and midweek from the cached live file. line_snapshots.yml
+    refreshes that file. This does not fetch, and it does not call the Odds API.
+    """
+    import prediction_tracker as pt
+    cols = ["game_id", "pt_open", "pt_midweek"]
+    try:
+        live = pt.live_features(games[["game_id", "home_team", "away_team"]], fetch=False)
+    except Exception as exc:
+        print(f"[bowls] PT midweek unavailable ({type(exc).__name__}) — no line-move flags")
+        return pd.DataFrame(columns=cols)
+    keep = [c for c in cols if c in live.columns]
+    return live[keep] if "game_id" in keep else pd.DataFrame(columns=cols)
 
 
 def run(season: int | None = None, use_odds: bool = False, only_upcoming_days: float | None = None) -> dict | None:
@@ -257,6 +323,10 @@ def run(season: int | None = None, use_odds: bool = False, only_upcoming_days: f
         board[f"{side}_qb"] = board[f"{side}_team"].map(st["likely_starter"])
         board[f"{side}_qb_primary"] = board[f"{side}_team"].map(st["primary_qb"])
         board[f"{side}_qb_source"] = board[f"{side}_team"].map(st["source"])
+    pt = _pt_midweek(games)
+    if not pt.empty:
+        board = board.merge(pt, on="game_id", how="left")
+    board = bowl_line_move.attach(board)
     board["recorded_at"] = now
     hist = PRED_DIR / f"bowl_projections_{season}.csv"
     cols = [c for c in board.columns if c != "t"]
@@ -277,15 +347,33 @@ def run(season: int | None = None, use_odds: bool = False, only_upcoming_days: f
                       "qb": {"home": [r.get("home_qb"), r.get("home_qb_source")],
                              "away": [r.get("away_qb"), r.get("away_qb_source")]},
                       "status": "paper"})
+    move_flags = []
+    upcoming_move = board[board["flag_line_move"].fillna(False) & board["t"].notna() & (board["t"] > _now())]
+    for r in upcoming_move.to_dict("records"):
+        home = r.get("line_move_side") == "home"
+        team = r["home_team"] if home else r["away_team"]
+        line = r.get("line_move_line")
+        shown = (line if home else -line) if pd.notna(line) else None
+        move_flags.append({
+            "game": f"{r['away_team']} vs {r['home_team']}", "bowl": r.get("notes"),
+            "kickoff": r.get("start_date"),
+            "pick": f"{team} {shown:+.1f}" if shown is not None else team,
+            "bet_line_home_spread": None if pd.isna(line) else round(float(line), 2),
+            "side": r.get("line_move_side"),
+            "stake_units": 0,
+            "status": "paper",
+        })
     out = {"season": season, "generated_at": now, "status": "paper",
            "rule": json.loads(ADJ.read_text()).get("selected"),
-           "n_games": int(len(board)), "flags": flags,
+           "line_move_rule": bowl_line_move.load_rule().get("threshold"),
+           "n_games": int(len(board)), "flags": flags, "line_move_flags": move_flags,
            "qb_watch": status[status["qb_change_likely"] == 1][
                ["team", "primary_qb", "likely_starter", "source", "status"]].to_dict("records"),
            "cfbd_calls": qb_watch.CALLS["n"]}
     PICKS.mkdir(parents=True, exist_ok=True)
     (PICKS / f"bowls_{season}.json").write_text(json.dumps(out, indent=2, default=str))
-    print(f"[bowls] {len(board)} bowls, {len(flags)} paper flags, ledger {len(led)} rows, "
+    print(f"[bowls] {len(board)} bowls, {len(flags)} adjustment flags, "
+          f"{len(move_flags)} line-move flags (paper, 0u), ledger {len(led)} rows, "
           f"{qb_watch.CALLS['n']} CFBD calls")
     return out
 

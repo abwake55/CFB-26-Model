@@ -53,11 +53,13 @@ STAKE_UNITS = {
     "high_total_under": 0.25,
     "spread_model": 0.0,
     "bowl_adj": 0.0,
+    "bowl_line_move": 0.0,
 }
 
 # In bowls / CFP these signals stay on the board but stake 0.
 BOWL_PAPER_SIGNALS = {
     "pt_fpi", "opener_gap", "high_total_under", "bowl_adj", "spread_model",
+    "bowl_line_move",
 }
 
 CSV_COLS = [
@@ -508,7 +510,7 @@ def _is_bowl_row(r) -> bool:
 
 
 # Signals already covering a market on a game (don't stack two spread bets).
-SPREAD_SIGNALS = ("pt_fpi", "opener_gap", "spread_model", "bowl_adj")
+SPREAD_SIGNALS = ("pt_fpi", "opener_gap", "spread_model", "bowl_adj", "bowl_line_move")
 TOTAL_SIGNALS = ("core_under", "high_total_under")
 
 

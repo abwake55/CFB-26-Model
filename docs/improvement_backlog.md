@@ -41,6 +41,7 @@ Do not redo a row in the tested list unless the data definition changed.
 | Bowl rest: bet the more-rested side, gap ≥ 7 days | **Fail.** See the 2026-11-30 entry below. | `docs/rest_advantage_2026-11-30.md` |
 | High-total under (first total ≥ 60) inside bowls / CFP | **Fail.** Dev 24-33, −19.62%. Holdout 4-4, n=8. Stays 0u in bowls. See the 2026-12-07 entry. | `docs/bowl_high_total_under_2026-12-07.md` |
 | Every bowl under (no threshold) | Context only. Dev 89-98-1, −9.14%; holdout 49-43, +1.68%. Not a signal. | same |
+| Bowl spread line move: follow PT open→midweek, 4 cutoffs, \|move\| ≥ 2 | **Ship, paper, 0u.** Dev 40-29-1, +10.67%, CLV +0.14, n=70. Holdout 23-10-2, +33.06%, CLV +0.54, n=35. Not 0.25u. See the 2026-12-14 entry. | `docs/bowl_line_move_2026-12-14.md` |
 
 ## 2026-11-30 — bowl rest advantage (fail)
 
@@ -71,6 +72,30 @@ Live ledger read on the same day (no demotions — no small-stake signal has
 sharp (6); opener-gap n=24, 13-10-1, CLV +1.08 / +1.70; PT FPI n=14, 9-5,
 CLV −1.46 / −1.50 at the bet line (+0.50 / +0.62 at the opener). Re-check
 the high-total under and PT CLV when each reaches 30.
+
+## 2026-12-14 — bowl spread line movement (shipped, paper, 0u)
+
+Follow the Prediction Tracker open-to-midweek spread move in FBS bowls
+when the move is at least T points. Bet that side at the midweek number.
+Four cutoffs on 2019–2023 (1, 2, 3, 4). Direction was follow, not flipped.
+Chosen cutoff: **2**, the highest dev ROI among the three eligible
+cutoffs. ≥4 had n=20 and was ineligible. Dev at the midweek line: 40-29-1,
+57.97%, +10.67% ROI, CLV +0.136, n=70. Holdout 2024–25 scored once:
+23-10-2, 69.70%, +33.06% ROI, CLV +0.536, n=35. Same tickets at the close:
+dev 39-30-1 (+7.91%), holdout 21-13-1 (+17.91%). Median CLV is 0 in both
+windows. Shipped as paper, stake 0, in `models/bowl_line_move.json` and
+the bowl ledger. Not raised to 0.25u: four cutoffs, median CLV 0, and
+2022–23 dev seasons are not above 52.4%.
+
+No 2026 bowl has a final score (40 on the board, 0 graded), so there is
+no live check. The 1-point cutoff lost on dev (−2.93%) and was not the
+rule. Do not promote the fade: those same dev tickets are 29-40-1.
+
+Live ledger read the same day (no demotions — nothing has 30 graded bets):
+high-total under n=13, 4-9, CLV −0.23 consensus / +0.25 sharp (6);
+opener-gap n=25, 14-10-1, CLV +1.12 / +1.70; PT FPI n=14, 9-5, CLV −1.46
+/ −1.50 at the bet line (+0.50 / +0.62 at the opener). Re-check PT and
+the high-total under when each reaches 30.
 
 ## Open — not yet a pre-specified test
 

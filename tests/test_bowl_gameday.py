@@ -4,6 +4,7 @@ import sys
 import tempfile
 import unittest
 from pathlib import Path
+from unittest import mock
 
 import numpy as np
 import pandas as pd
@@ -12,8 +13,10 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "src"))
 
 import bowl_context  # noqa: E402
+import bowl_line_move  # noqa: E402
 import edge_ranges  # noqa: E402
 import history  # noqa: E402
+import paper_bankroll as pb  # noqa: E402
 import qb_watch  # noqa: E402
 
 
@@ -82,6 +85,52 @@ class TestBowlContext(unittest.TestCase):
         adj = json.loads((ROOT / "models/bowl_adjust.json").read_text())
         self.assertEqual(adj["status"], "paper")
         self.assertFalse(any("draft" in k for k in adj["beta"]))  # post-hoc proxy never live
+
+
+class TestBowlLineMove(unittest.TestCase):
+    def test_follow_side_and_paper_stake(self):
+        df = bowl_line_move.attach(pd.DataFrame({
+            "pt_open": [-3.0, -7.0, -3.0],
+            "pt_midweek": [-6.0, -4.0, -4.0],
+        }))
+        self.assertEqual(df.flag_line_move.tolist(), [True, True, False])
+        self.assertEqual(df.line_move_side.tolist()[:2], ["home", "away"])
+        self.assertTrue(pd.isna(df.line_move_side.iloc[2]))
+        self.assertEqual(df.line_move_line.iloc[0], -6.0)
+        units, _ = pb.stake_for("bowl_line_move", None, is_bowl=True)
+        self.assertEqual(units, 0.0)
+        units, _ = pb.stake_for("bowl_line_move", None, is_bowl=False)
+        self.assertEqual(units, 0.0)
+
+    def test_ledger_records_midweek_number_and_grades_it(self):
+        saved_path = sys.path[:]
+        sys.path.insert(0, str(ROOT / "scripts"))
+        import bowl_board
+        sys.path[:] = saved_path
+        board = pd.DataFrame([{
+            "game_id": 1, "season": 2099, "notes": "Test Bowl",
+            "start_date": "2099-12-20T00:00:00Z", "home_team": "Home", "away_team": "Away",
+            "t": pd.Timestamp("2099-12-20T00:00:00Z", tz="UTC"),
+            "spread": -7.0, "flag_bowl": False, "bowl_adj": 0.0,
+            "flag_line_move": True, "line_move_side": "home", "line_move_line": -6.0,
+            "home_points": np.nan, "away_points": np.nan,
+        }])
+        with tempfile.TemporaryDirectory() as d:
+            with mock.patch.object(bowl_board, "PRED_DIR", Path(d)):
+                led = bowl_board.update_ledger(board, 2099, "2099-12-01T00:00:00+00:00")
+                self.assertEqual(led.loc[0, "line_move_side"], "home")
+                self.assertEqual(float(led.loc[0, "line_move_line"]), -6.0)
+                self.assertTrue(pd.isna(led.loc[0, "line_move_result"]))
+                board.loc[0, "t"] = pd.Timestamp("2000-01-01T00:00:00Z", tz="UTC")
+                board.loc[0, "home_points"] = 10
+                board.loc[0, "away_points"] = 0
+                graded = bowl_board.update_ledger(board, 2099, "2099-12-21T00:00:00+00:00")
+        self.assertEqual(graded.loc[0, "line_move_result"], "W")
+        self.assertEqual(float(graded.loc[0, "line_move_cover"]), 4.0)
+        # Frozen bet was -6; last pre-kickoff line was -7. Home CLV = +1.
+        self.assertEqual(float(graded.loc[0, "line_move_clv"]), 1.0)
+        # Kickoff froze the number: a later board value does not replace it.
+        self.assertEqual(float(graded.loc[0, "line_move_line"]), -6.0)
 
 
 class TestHistory(unittest.TestCase):

@@ -8,6 +8,7 @@
 | High-total under | first total ≥ 60 (`src/high_total_under.py`) | 0.25u | small stake, live-tracked |
 | Main-model spreads, ML EV | — | none | paper only |
 | Bowl adjustment (bowls only) | `|bowl_adj| ≥ 2` (`models/bowl_adjust.json`) | none | paper, bowl ledger |
+| Bowl line move (bowls only) | follow the PT open→midweek move when `\|move\| ≥ 2` (`models/bowl_line_move.json`) | none | paper, bowl ledger |
 | PT / opener-gap **in bowls** | same rules | none | paper only in bowls |
 
 Bowls (added Nov 24, see `docs/bowl_module_2026-11-24.md`): the
@@ -17,6 +18,7 @@ as paper. The bowl adjustment (QB change, coaching change, portal) went
 29-18-1 on the holdout (+17.4%) and 12-9 in 2025 (+9.1%). That isn't
 significant once you allow for the 27 variants tried, so it's paper too.
 The high-total under was tested on bowls on Dec 7, 2026 and failed (dev 24-33, −19.62%; holdout 4-4, n=8; `docs/bowl_high_total_under_2026-12-07.md`). It stays 0u in bowls; do not bet bowl unders off it.
+The bowl line-move rule was added Dec 14, 2026 (`docs/bowl_line_move_2026-12-14.md`). Follow Prediction Tracker's open-to-midweek spread move when it is at least 2 points, and bet that side at the midweek number. Dev 2019–23: 40-29-1, +10.67%, CLV +0.14, n=70. Holdout 2024–25, scored once: 23-10-2, +33.06%, CLV +0.54, n=35. Four cutoffs were tried. It is paper, stake 0. Do not raise it to 0.25u off this test.
 
 Uncertainty: each signal now carries `expected cover (80% range)` from
 `models/edge_ranges.json`. Use it to keep stakes small, not to pick bets.
