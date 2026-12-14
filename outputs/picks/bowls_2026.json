@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "generated_at": "2026-12-13T06:35:36+00:00",
+  "generated_at": "2026-12-14T06:42:05+00:00",
   "status": "paper",
   "rule": "bowl adj [live] lam5 |adj|>=2 (at close)",
   "n_games": 40,
@@ -9,7 +9,7 @@
       "game": "App State vs Middle Tennessee",
       "bowl": "Myrtle Beach Bowl",
       "kickoff": "2026-12-21T16:00:00.000Z",
-      "pick": "App State -4.0",
+      "pick": "App State -4.5",
       "bowl_adj_pts": -3.8,
       "expected_cover_pts": 4.1,
       "expected_range80": [
@@ -33,11 +33,11 @@
       "bowl": "Famous Idaho Potato Bowl",
       "kickoff": "2026-12-21T19:30:00.000Z",
       "pick": "Western Michigan +12.5",
-      "bowl_adj_pts": -5.4,
-      "expected_cover_pts": 4.55,
+      "bowl_adj_pts": -4.7,
+      "expected_cover_pts": 4.35,
       "expected_range80": [
-        1.19,
-        7.92
+        1.64,
+        7.06
       ],
       "qb": {
         "home": [
@@ -56,11 +56,11 @@
       "bowl": "Sanders Grossman Law Puerto Rico Bowl",
       "kickoff": "2026-12-22T18:30:00.000Z",
       "pick": "Delaware -3.0",
-      "bowl_adj_pts": -3.5,
-      "expected_cover_pts": 4.02,
+      "bowl_adj_pts": -3.7,
+      "expected_cover_pts": 4.07,
       "expected_range80": [
-        2.11,
-        5.92
+        2.08,
+        6.06
       ],
       "qb": {
         "home": [
@@ -78,12 +78,12 @@
       "game": "Arizona State vs Washington",
       "bowl": "Radiance Technologies Independence Bowl",
       "kickoff": "2026-12-23T01:30:00.000Z",
-      "pick": "Washington -5.5",
-      "bowl_adj_pts": 4.7,
-      "expected_cover_pts": 4.35,
+      "pick": "Washington -6.0",
+      "bowl_adj_pts": 5.1,
+      "expected_cover_pts": 4.45,
       "expected_range80": [
-        1.64,
-        7.07
+        1.42,
+        7.49
       ],
       "qb": {
         "home": [
@@ -101,12 +101,12 @@
       "game": "Louisiana vs Jacksonville State",
       "bowl": "AWM New Orleans Bowl",
       "kickoff": "2026-12-23T19:00:00.000Z",
-      "pick": "Louisiana -2.5",
-      "bowl_adj_pts": -4.9,
-      "expected_cover_pts": 4.4,
+      "pick": "Louisiana -3.0",
+      "bowl_adj_pts": -5.1,
+      "expected_cover_pts": 4.45,
       "expected_range80": [
-        1.54,
-        7.27
+        1.42,
+        7.48
       ],
       "qb": {
         "home": [
@@ -124,7 +124,7 @@
       "game": "Stanford vs Oregon State",
       "bowl": "San Diego County Credit Union Poinsettia Bowl",
       "kickoff": "2026-12-24T00:30:00.000Z",
-      "pick": "Stanford +2.5",
+      "pick": "Stanford +2.0",
       "bowl_adj_pts": -2.1,
       "expected_cover_pts": 3.62,
       "expected_range80": [
@@ -148,11 +148,11 @@
       "bowl": "Isleta New Mexico Bowl",
       "kickoff": "2026-12-24T19:30:00.000Z",
       "pick": "Wyoming -2.5",
-      "bowl_adj_pts": -2.4,
-      "expected_cover_pts": 3.7,
+      "bowl_adj_pts": -3.5,
+      "expected_cover_pts": 4.03,
       "expected_range80": [
-        1.82,
-        5.58
+        2.1,
+        5.95
       ],
       "qb": {
         "home": [
@@ -171,11 +171,11 @@
       "bowl": "Duke's Mayo Bowl",
       "kickoff": "2026-12-26T20:30:00.000Z",
       "pick": "North Carolina -6.5",
-      "bowl_adj_pts": 2.5,
-      "expected_cover_pts": 3.74,
+      "bowl_adj_pts": 2.7,
+      "expected_cover_pts": 3.79,
       "expected_range80": [
-        1.91,
-        5.57
+        2.0,
+        5.59
       ],
       "qb": {
         "home": [
@@ -217,11 +217,11 @@
       "bowl": "Pop-Tarts Bowl",
       "kickoff": "2026-12-29T22:30:00.000Z",
       "pick": "Oklahoma State +2.5",
-      "bowl_adj_pts": -2.3,
-      "expected_cover_pts": 3.68,
+      "bowl_adj_pts": -2.5,
+      "expected_cover_pts": 3.73,
       "expected_range80": [
-        1.79,
-        5.58
+        1.9,
+        5.57
       ],
       "qb": {
         "home": [
@@ -240,11 +240,11 @@
       "bowl": "TaxSlayer Gator Bowl",
       "kickoff": "2026-12-30T16:30:00.000Z",
       "pick": "Louisville +7.5",
-      "bowl_adj_pts": -4.0,
-      "expected_cover_pts": 4.15,
+      "bowl_adj_pts": -4.2,
+      "expected_cover_pts": 4.2,
       "expected_range80": [
-        1.99,
-        6.31
+        1.92,
+        6.48
       ],
       "qb": {
         "home": [
@@ -263,11 +263,11 @@
       "bowl": "ReliaQuest Bowl",
       "kickoff": "2026-12-31T17:00:00.000Z",
       "pick": "Nebraska +3.0",
-      "bowl_adj_pts": 2.5,
-      "expected_cover_pts": 3.74,
+      "bowl_adj_pts": 2.9,
+      "expected_cover_pts": 3.84,
       "expected_range80": [
-        1.92,
-        5.57
+        2.06,
+        5.62
       ],
       "qb": {
         "home": [
@@ -308,17 +308,17 @@
       "game": "Memphis vs Louisiana Tech",
       "bowl": "SERVPRO First Responder Bowl",
       "kickoff": "2027-01-02T20:30:00.000Z",
-      "pick": "Louisiana Tech +4.0",
-      "bowl_adj_pts": 4.9,
-      "expected_cover_pts": 4.42,
+      "pick": "Louisiana Tech +3.5",
+      "bowl_adj_pts": 4.8,
+      "expected_cover_pts": 4.39,
       "expected_range80": [
-        1.49,
-        7.35
+        1.56,
+        7.22
       ],
       "qb": {
         "home": [
-          "Blake Baker",
-          "started last game"
+          "Trey Kukuk",
+          "primary QB in transfer portal"
         ],
         "away": [
           "Air Noland",
@@ -393,6 +393,13 @@
       "status": "likely"
     },
     {
+      "team": "Louisiana Tech",
+      "primary_qb": "Blake Baker",
+      "likely_starter": "Trey Kukuk",
+      "source": "primary QB in transfer portal",
+      "status": "likely"
+    },
+    {
       "team": "Memphis",
       "primary_qb": "Marcus Stokes",
       "likely_starter": "Air Noland",
@@ -424,7 +431,7 @@
       "team": "New Mexico",
       "primary_qb": "Toa Faavae",
       "likely_starter": "Luke Moga",
-      "source": "started last game",
+      "source": "primary QB in transfer portal",
       "status": "likely"
     },
     {
