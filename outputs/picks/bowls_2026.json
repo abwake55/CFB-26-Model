@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "generated_at": "2026-12-15T12:59:01+00:00",
+  "generated_at": "2026-12-16T07:45:58+00:00",
   "status": "paper",
   "rule": "bowl adj [live] lam5 |adj|>=2 (at close)",
   "line_move_rule": 2.0,
@@ -355,7 +355,7 @@
       "game": "Memphis vs Louisiana Tech",
       "bowl": "SERVPRO First Responder Bowl",
       "kickoff": "2027-01-02T20:30:00.000Z",
-      "pick": "Louisiana Tech +3.5",
+      "pick": "Louisiana Tech +7.0",
       "bowl_adj_pts": 2.3,
       "expected_cover_pts": 3.69,
       "expected_range80": [
