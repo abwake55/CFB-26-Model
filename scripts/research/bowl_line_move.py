@@ -23,6 +23,7 @@ updated line. CLV = side * (midweek - close). ROI at flat -110.
 """
 from __future__ import annotations
 
+import importlib.util
 import json
 from pathlib import Path
 
@@ -70,6 +71,22 @@ def build() -> pd.DataFrame:
     pt["game_id"] = pt["game_id"].astype(np.int64)
     df = bowls.merge(pt[["game_id", "pt_open", "pt_midweek", "pt_updated"]], on="game_id", how="left")
     df = df.merge(cfbd_close(), on="game_id", how="left")
+    lines = pd.read_csv(ROOT / "data" / "research" / "cfbd_lines_by_provider.csv", low_memory=False)
+    lines = lines[lines.season_type == "postseason"].copy()
+    lines["game_id"] = pd.to_numeric(lines["game_id"], errors="coerce").astype("Int64")
+    opens = lines.groupby("game_id")[["spread_open", "over_under"]].median().reset_index()
+    opens["game_id"] = opens["game_id"].astype(np.int64)
+    df = df.merge(opens, on="game_id", how="left")
+    # Same guard as the live flag: drop PT "spreads" that are really a total
+    # or a stray value (src/bowl_line_move.py). No 2019-2025 bowl is affected.
+    # Load by path: this script has the same module name.
+    spec = importlib.util.spec_from_file_location(
+        "live_bowl_line_move", ROOT / "src" / "bowl_line_move.py")
+    live_rule = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(live_rule)
+    cleaned = live_rule.clean_market_lines(df)
+    df["pt_open"] = cleaned["pt_open"]
+    df["pt_midweek"] = cleaned["pt_midweek"]
     df["close_line"] = df["cfbd_close"].where(df["cfbd_close"].notna(), df["pt_updated"])
     df["close_src"] = np.where(df["cfbd_close"].notna(), "cfbd",
                                np.where(df["pt_updated"].notna(), "pt_updated", None))
