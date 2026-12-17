@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "generated_at": "2026-12-16T23:13:22+00:00",
+  "generated_at": "2026-12-17T20:43:56+00:00",
   "status": "paper",
   "rule": "bowl adj [live] lam5 |adj|>=2 (at close)",
   "line_move_rule": 2.0,
@@ -10,7 +10,7 @@
       "game": "App State vs Middle Tennessee",
       "bowl": "Myrtle Beach Bowl",
       "kickoff": "2026-12-21T16:00:00.000Z",
-      "pick": "App State -6.0",
+      "pick": "App State -6.5",
       "bowl_adj_pts": -3.8,
       "expected_cover_pts": 4.1,
       "expected_range80": [
@@ -76,10 +76,33 @@
       "status": "paper"
     },
     {
+      "game": "Toledo vs Georgia Southern",
+      "bowl": "StaffDNA Cure Bowl",
+      "kickoff": "2026-12-22T22:00:00.000Z",
+      "pick": "Georgia Southern -11.0",
+      "bowl_adj_pts": 3.7,
+      "expected_cover_pts": 4.08,
+      "expected_range80": [
+        2.06,
+        6.1
+      ],
+      "qb": {
+        "home": [
+          "Max Johnson",
+          "started last game"
+        ],
+        "away": [
+          "Khamoni Robinson",
+          "primary QB in transfer portal"
+        ]
+      },
+      "status": "paper"
+    },
+    {
       "game": "Arizona State vs Washington",
       "bowl": "Radiance Technologies Independence Bowl",
       "kickoff": "2026-12-23T01:30:00.000Z",
-      "pick": "Washington -6.0",
+      "pick": "Washington -6.5",
       "bowl_adj_pts": 5.2,
       "expected_cover_pts": 4.5,
       "expected_range80": [
@@ -102,7 +125,7 @@
       "game": "Louisiana vs Jacksonville State",
       "bowl": "AWM New Orleans Bowl",
       "kickoff": "2026-12-23T19:00:00.000Z",
-      "pick": "Louisiana -3.0",
+      "pick": "Louisiana -2.5",
       "bowl_adj_pts": -3.6,
       "expected_cover_pts": 4.05,
       "expected_range80": [
@@ -122,38 +145,15 @@
       "status": "paper"
     },
     {
-      "game": "Stanford vs Oregon State",
-      "bowl": "San Diego County Credit Union Poinsettia Bowl",
-      "kickoff": "2026-12-24T00:30:00.000Z",
-      "pick": "Stanford +2.0",
-      "bowl_adj_pts": -2.1,
-      "expected_cover_pts": 3.62,
-      "expected_range80": [
-        1.63,
-        5.62
-      ],
-      "qb": {
-        "home": [
-          "Maalik Murphy",
-          "started last game"
-        ],
-        "away": [
-          "Davis Warren",
-          "started last game"
-        ]
-      },
-      "status": "paper"
-    },
-    {
       "game": "Wyoming vs Tulane",
       "bowl": "Isleta New Mexico Bowl",
       "kickoff": "2026-12-24T19:30:00.000Z",
       "pick": "Wyoming -2.5",
-      "bowl_adj_pts": -3.5,
-      "expected_cover_pts": 4.03,
+      "bowl_adj_pts": -4.6,
+      "expected_cover_pts": 4.33,
       "expected_range80": [
-        2.1,
-        5.95
+        1.69,
+        6.97
       ],
       "qb": {
         "home": [
@@ -172,11 +172,11 @@
       "bowl": "Duke's Mayo Bowl",
       "kickoff": "2026-12-26T20:30:00.000Z",
       "pick": "North Carolina -6.5",
-      "bowl_adj_pts": 3.4,
-      "expected_cover_pts": 3.99,
+      "bowl_adj_pts": 3.2,
+      "expected_cover_pts": 3.94,
       "expected_range80": [
         2.12,
-        5.87
+        5.77
       ],
       "qb": {
         "home": [
@@ -191,33 +191,10 @@
       "status": "paper"
     },
     {
-      "game": "Marshall vs Central Michigan",
-      "bowl": "68 Ventures Bowl",
-      "kickoff": "2026-12-26T22:30:00.000Z",
-      "pick": "Marshall -3.5",
-      "bowl_adj_pts": -2.2,
-      "expected_cover_pts": 3.65,
-      "expected_range80": [
-        1.69,
-        5.6
-      ],
-      "qb": {
-        "home": [
-          "Jadyn Glasser",
-          "started last game"
-        ],
-        "away": [
-          "Carlos Del Rio-Wilson",
-          "started last game"
-        ]
-      },
-      "status": "paper"
-    },
-    {
       "game": "Minnesota vs UCF",
       "bowl": "Cactus Bowl",
       "kickoff": "2026-12-27T00:30:00.000Z",
-      "pick": "UCF -3.5",
+      "pick": "UCF -3.0",
       "bowl_adj_pts": 3.9,
       "expected_cover_pts": 4.12,
       "expected_range80": [
@@ -240,7 +217,7 @@
       "game": "Army vs Virginia Tech",
       "bowl": "Freedom Mortgage Military Bowl",
       "kickoff": "2026-12-28T19:00:00.000Z",
-      "pick": "Virginia Tech -3.5",
+      "pick": "Virginia Tech -2.5",
       "bowl_adj_pts": 3.3,
       "expected_cover_pts": 3.96,
       "expected_range80": [
@@ -287,11 +264,11 @@
       "bowl": "TaxSlayer Gator Bowl",
       "kickoff": "2026-12-30T16:30:00.000Z",
       "pick": "Louisville +7.5",
-      "bowl_adj_pts": -3.1,
-      "expected_cover_pts": 3.9,
+      "bowl_adj_pts": -3.2,
+      "expected_cover_pts": 3.95,
       "expected_range80": [
-        2.1,
-        5.69
+        2.12,
+        5.77
       ],
       "qb": {
         "home": [
@@ -347,6 +324,29 @@
         "away": [
           "Nate Bennett",
           "primary QB in transfer portal"
+        ]
+      },
+      "status": "paper"
+    },
+    {
+      "game": "Ohio vs North Dakota State",
+      "bowl": "Snoop Dogg Arizona Bowl",
+      "kickoff": "2027-01-02T21:30:00.000Z",
+      "pick": "North Dakota State -10.5",
+      "bowl_adj_pts": 2.0,
+      "expected_cover_pts": 3.6,
+      "expected_range80": [
+        1.57,
+        5.64
+      ],
+      "qb": {
+        "home": [
+          "Nathan Hayes",
+          "started last game"
+        ],
+        "away": [
+          "Levi Davis",
+          "started last game"
         ]
       },
       "status": "paper"
@@ -598,14 +598,14 @@
       "team": "James Madison",
       "primary_qb": "Camden Coleman",
       "likely_starter": "JC Evans",
-      "source": "started last game",
+      "source": "primary QB in transfer portal",
       "status": "likely"
     },
     {
       "team": "Kennesaw State",
       "primary_qb": "Rickie Collins",
       "likely_starter": "Landon Varnes",
-      "source": "started last game",
+      "source": "primary QB in transfer portal",
       "status": "likely"
     },
     {
@@ -696,6 +696,13 @@
       "team": "Texas Tech",
       "primary_qb": "Will Hammond",
       "likely_starter": "Thomas Castellanos",
+      "source": "primary QB in transfer portal",
+      "status": "likely"
+    },
+    {
+      "team": "Toledo",
+      "primary_qb": "John Alan Richter",
+      "likely_starter": "Khamoni Robinson",
       "source": "primary QB in transfer portal",
       "status": "likely"
     },
