@@ -122,3 +122,27 @@ positive. That is a price problem, not a 30-bet demotion. High-total
 unders are 4-9 with consensus CLV −0.23 and sharp CLV still positive on
 6 games. Demote only after 30 live bets with CLV ≤ 0. Re-check both when
 they get there.
+
+## Correction, December 16, 2026: bad PT lines on the live board
+
+Prediction Tracker's live file carried values that are not spreads for two
+2026 bowls. For the San Juan Bowl (Fresno State vs South Alabama) `lineopen`
+was 54.5, the game total, so the board read pt_open 54.5 and a move of 59.0
+and flagged Fresno State -4.5. For the Pinstripe Bowl (Northwestern vs
+Virginia) `linemidweek` was -42, so the board read pt_midweek 42.0 and a move
+of -41.0 and listed "Virginia -42.0". `src/bowl_line_move.py` now rejects a
+PT market value that cannot be a spread: over 60 points, or at least 30
+points, within 5 of the game total (or with no total known) and at least 15
+points from every other line. A rejected opener falls back to the CFBD
+`spread_open`; a rejected midweek line is blanked, since it is the bet line.
+A move of 30 or more never flags. With the fix, San Juan is -6 to -4.5, a
+move of -1.5 toward South Alabama, and does not flag. Pinstripe has no
+midweek line and does not flag. Both were removed from the bowl ledger and
+`outputs/picks/bowls_2026.json`. Stake stays 0.
+
+The backtest reads the season files (`data/processed/pt_lines.csv`), not the
+live file. No 2019-2025 bowl has a PT opener or midweek line of 30 or more
+(the largest is 22.5), and the largest move is 13.5. The research script now
+applies the same guard, and rerunning it leaves every result unchanged:
+dev at 2 points 40-29-1, 57.97%, +10.67% ROI, CLV +0.136; holdout 23-10-2,
+69.70%, +33.06% ROI, CLV +0.536. The cutoff stays 2 and the rule stays paper.
