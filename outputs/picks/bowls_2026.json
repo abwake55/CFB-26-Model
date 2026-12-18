@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "generated_at": "2026-12-17T20:43:56+00:00",
+  "generated_at": "2026-12-18T20:46:03+00:00",
   "status": "paper",
   "rule": "bowl adj [live] lam5 |adj|>=2 (at close)",
   "line_move_rule": 2.0,
@@ -10,7 +10,7 @@
       "game": "App State vs Middle Tennessee",
       "bowl": "Myrtle Beach Bowl",
       "kickoff": "2026-12-21T16:00:00.000Z",
-      "pick": "App State -6.5",
+      "pick": "App State -7.0",
       "bowl_adj_pts": -3.8,
       "expected_cover_pts": 4.1,
       "expected_range80": [
@@ -33,7 +33,7 @@
       "game": "Western Michigan vs Texas State",
       "bowl": "Famous Idaho Potato Bowl",
       "kickoff": "2026-12-21T19:30:00.000Z",
-      "pick": "Western Michigan +13.5",
+      "pick": "Western Michigan +14.0",
       "bowl_adj_pts": -6.0,
       "expected_cover_pts": 4.7,
       "expected_range80": [
@@ -102,7 +102,7 @@
       "game": "Arizona State vs Washington",
       "bowl": "Radiance Technologies Independence Bowl",
       "kickoff": "2026-12-23T01:30:00.000Z",
-      "pick": "Washington -6.5",
+      "pick": "Washington -8.5",
       "bowl_adj_pts": 5.2,
       "expected_cover_pts": 4.5,
       "expected_range80": [
@@ -125,7 +125,7 @@
       "game": "Louisiana vs Jacksonville State",
       "bowl": "AWM New Orleans Bowl",
       "kickoff": "2026-12-23T19:00:00.000Z",
-      "pick": "Louisiana -2.5",
+      "pick": "Louisiana -3.0",
       "bowl_adj_pts": -3.6,
       "expected_cover_pts": 4.05,
       "expected_range80": [
@@ -241,11 +241,11 @@
       "bowl": "Pop-Tarts Bowl",
       "kickoff": "2026-12-29T22:30:00.000Z",
       "pick": "Oklahoma State +2.5",
-      "bowl_adj_pts": -2.5,
-      "expected_cover_pts": 3.73,
+      "bowl_adj_pts": -2.3,
+      "expected_cover_pts": 3.68,
       "expected_range80": [
-        1.9,
-        5.57
+        1.79,
+        5.58
       ],
       "qb": {
         "home": [
@@ -353,26 +353,6 @@
     }
   ],
   "line_move_flags": [
-    {
-      "game": "UConn vs Florida Atlantic",
-      "bowl": "CURE Auto Insurance Boca Raton Bowl",
-      "kickoff": "2026-12-18T16:00:00.000Z",
-      "pick": "Florida Atlantic +3.0",
-      "bet_line_home_spread": 3.0,
-      "side": "home",
-      "stake_units": 0,
-      "status": "paper"
-    },
-    {
-      "game": "Cincinnati vs Alabama",
-      "bowl": "Union Home Mortgage Gasparilla Bowl",
-      "kickoff": "2026-12-18T19:30:00.000Z",
-      "pick": "Cincinnati +13.5",
-      "bet_line_home_spread": -13.5,
-      "side": "away",
-      "stake_units": 0,
-      "status": "paper"
-    },
     {
       "game": "Indiana vs BYU",
       "bowl": "College Football Playoff First Round Game",
