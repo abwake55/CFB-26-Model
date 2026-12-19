@@ -1,10 +1,10 @@
 {
   "season": 2026,
-  "generated_at": "2026-12-18T20:46:03+00:00",
+  "generated_at": "2026-12-19T19:56:54+00:00",
   "status": "paper",
   "rule": "bowl adj [live] lam5 |adj|>=2 (at close)",
   "line_move_rule": 2.0,
-  "n_games": 40,
+  "n_games": 41,
   "flags": [
     {
       "game": "App State vs Middle Tennessee",
@@ -33,7 +33,7 @@
       "game": "Western Michigan vs Texas State",
       "bowl": "Famous Idaho Potato Bowl",
       "kickoff": "2026-12-21T19:30:00.000Z",
-      "pick": "Western Michigan +14.0",
+      "pick": "Western Michigan +13.5",
       "bowl_adj_pts": -6.0,
       "expected_cover_pts": 4.7,
       "expected_range80": [
@@ -102,7 +102,7 @@
       "game": "Arizona State vs Washington",
       "bowl": "Radiance Technologies Independence Bowl",
       "kickoff": "2026-12-23T01:30:00.000Z",
-      "pick": "Washington -8.5",
+      "pick": "Washington -9.0",
       "bowl_adj_pts": 5.2,
       "expected_cover_pts": 4.5,
       "expected_range80": [
@@ -149,11 +149,11 @@
       "bowl": "Isleta New Mexico Bowl",
       "kickoff": "2026-12-24T19:30:00.000Z",
       "pick": "Wyoming -2.5",
-      "bowl_adj_pts": -4.6,
-      "expected_cover_pts": 4.33,
+      "bowl_adj_pts": -4.8,
+      "expected_cover_pts": 4.38,
       "expected_range80": [
-        1.69,
-        6.97
+        1.58,
+        7.17
       ],
       "qb": {
         "home": [
@@ -172,11 +172,11 @@
       "bowl": "Duke's Mayo Bowl",
       "kickoff": "2026-12-26T20:30:00.000Z",
       "pick": "North Carolina -6.5",
-      "bowl_adj_pts": 3.2,
-      "expected_cover_pts": 3.94,
+      "bowl_adj_pts": 3.1,
+      "expected_cover_pts": 3.89,
       "expected_range80": [
-        2.12,
-        5.77
+        2.1,
+        5.69
       ],
       "qb": {
         "home": [
@@ -195,11 +195,11 @@
       "bowl": "Cactus Bowl",
       "kickoff": "2026-12-27T00:30:00.000Z",
       "pick": "UCF -3.0",
-      "bowl_adj_pts": 3.9,
-      "expected_cover_pts": 4.12,
+      "bowl_adj_pts": 3.7,
+      "expected_cover_pts": 4.07,
       "expected_range80": [
-        2.02,
-        6.23
+        2.07,
+        6.08
       ],
       "qb": {
         "home": [
@@ -217,7 +217,7 @@
       "game": "Army vs Virginia Tech",
       "bowl": "Freedom Mortgage Military Bowl",
       "kickoff": "2026-12-28T19:00:00.000Z",
-      "pick": "Virginia Tech -2.5",
+      "pick": "Virginia Tech -2.0",
       "bowl_adj_pts": 3.3,
       "expected_cover_pts": 3.96,
       "expected_range80": [
@@ -306,15 +306,38 @@
       "status": "paper"
     },
     {
+      "game": "SMU vs UCLA",
+      "bowl": "Old El Paso Sun Bowl",
+      "kickoff": "2026-12-31T19:00:00.000Z",
+      "pick": "SMU +4.5",
+      "bowl_adj_pts": -2.4,
+      "expected_cover_pts": 3.71,
+      "expected_range80": [
+        1.85,
+        5.57
+      ],
+      "qb": {
+        "home": [
+          "Ty Dieffenbach",
+          "started last game"
+        ],
+        "away": [
+          "Kevin Jennings",
+          "started last game"
+        ]
+      },
+      "status": "paper"
+    },
+    {
       "game": "Baylor vs Missouri",
       "bowl": "Kinder's Texas Bowl",
       "kickoff": "2027-01-01T00:30:00.000Z",
       "pick": "Missouri -3.0",
-      "bowl_adj_pts": 3.8,
-      "expected_cover_pts": 4.09,
+      "bowl_adj_pts": 3.6,
+      "expected_cover_pts": 4.04,
       "expected_range80": [
-        2.05,
-        6.13
+        2.09,
+        5.99
       ],
       "qb": {
         "home": [
@@ -329,14 +352,37 @@
       "status": "paper"
     },
     {
+      "game": "Oklahoma vs Wisconsin",
+      "bowl": "Ethos Citrus Bowl",
+      "kickoff": "2027-01-02T17:00:00.000Z",
+      "pick": "Oklahoma -3.0",
+      "bowl_adj_pts": -3.5,
+      "expected_cover_pts": 4.03,
+      "expected_range80": [
+        2.1,
+        5.95
+      ],
+      "qb": {
+        "home": [
+          "Colton Joseph",
+          "started last game"
+        ],
+        "away": [
+          "John Mateer",
+          "started last game"
+        ]
+      },
+      "status": "paper"
+    },
+    {
       "game": "Ohio vs North Dakota State",
       "bowl": "Snoop Dogg Arizona Bowl",
       "kickoff": "2027-01-02T21:30:00.000Z",
       "pick": "North Dakota State -10.5",
-      "bowl_adj_pts": 2.0,
-      "expected_cover_pts": 3.6,
+      "bowl_adj_pts": 2.9,
+      "expected_cover_pts": 3.85,
       "expected_range80": [
-        1.57,
+        2.07,
         5.64
       ],
       "qb": {
@@ -353,26 +399,6 @@
     }
   ],
   "line_move_flags": [
-    {
-      "game": "Indiana vs BYU",
-      "bowl": "College Football Playoff First Round Game",
-      "kickoff": "2026-12-19T01:00:00.000Z",
-      "pick": "BYU -2.0",
-      "bet_line_home_spread": -2.0,
-      "side": "home",
-      "stake_units": 0,
-      "status": "paper"
-    },
-    {
-      "game": "Iowa vs Tennessee",
-      "bowl": "College Football Playoff First Round Game",
-      "kickoff": "2026-12-19T17:00:00.000Z",
-      "pick": "Iowa +4.0",
-      "bet_line_home_spread": -4.0,
-      "side": "away",
-      "stake_units": 0,
-      "status": "paper"
-    },
     {
       "game": "App State vs Middle Tennessee",
       "bowl": "Myrtle Beach Bowl",
@@ -662,7 +688,7 @@
       "team": "Oregon State",
       "primary_qb": "Braden Atkinson",
       "likely_starter": "Maalik Murphy",
-      "source": "started last game",
+      "source": "primary QB in transfer portal",
       "status": "likely"
     },
     {
