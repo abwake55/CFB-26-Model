@@ -1,57 +1,11 @@
 {
   "season": 2026,
-  "generated_at": "2026-12-20T20:16:19+00:00",
+  "generated_at": "2026-12-21T23:13:46+00:00",
   "status": "paper",
   "rule": "bowl adj [live] lam5 |adj|>=2 (at close)",
   "line_move_rule": 2.0,
   "n_games": 44,
   "flags": [
-    {
-      "game": "App State vs Middle Tennessee",
-      "bowl": "Myrtle Beach Bowl",
-      "kickoff": "2026-12-21T16:00:00.000Z",
-      "pick": "App State -7.0",
-      "bowl_adj_pts": -3.8,
-      "expected_cover_pts": 4.1,
-      "expected_range80": [
-        2.05,
-        6.14
-      ],
-      "qb": {
-        "home": [
-          "Peter Costelli",
-          "primary QB in transfer portal"
-        ],
-        "away": [
-          "Malachi Singleton",
-          "started last game"
-        ]
-      },
-      "status": "paper"
-    },
-    {
-      "game": "Western Michigan vs Texas State",
-      "bowl": "Famous Idaho Potato Bowl",
-      "kickoff": "2026-12-21T19:30:00.000Z",
-      "pick": "Western Michigan +13.5",
-      "bowl_adj_pts": -6.0,
-      "expected_cover_pts": 4.7,
-      "expected_range80": [
-        0.8,
-        8.6
-      ],
-      "qb": {
-        "home": [
-          "Brad Jackson",
-          "started last game"
-        ],
-        "away": [
-          "Broc Lowry",
-          "started last game"
-        ]
-      },
-      "status": "paper"
-    },
     {
       "game": "Delaware vs Miami (OH)",
       "bowl": "Sanders Grossman Law Puerto Rico Bowl",
@@ -80,11 +34,11 @@
       "bowl": "StaffDNA Cure Bowl",
       "kickoff": "2026-12-22T22:00:00.000Z",
       "pick": "Georgia Southern -10.5",
-      "bowl_adj_pts": 3.7,
-      "expected_cover_pts": 4.08,
+      "bowl_adj_pts": 3.6,
+      "expected_cover_pts": 4.03,
       "expected_range80": [
-        2.06,
-        6.1
+        2.1,
+        5.96
       ],
       "qb": {
         "home": [
@@ -102,12 +56,12 @@
       "game": "Arizona State vs Washington",
       "bowl": "Radiance Technologies Independence Bowl",
       "kickoff": "2026-12-23T01:30:00.000Z",
-      "pick": "Washington -9.0",
-      "bowl_adj_pts": 6.2,
-      "expected_cover_pts": 4.78,
+      "pick": "Washington -9.5",
+      "bowl_adj_pts": 6.1,
+      "expected_cover_pts": 4.73,
       "expected_range80": [
-        0.6,
-        8.96
+        0.74,
+        8.72
       ],
       "qb": {
         "home": [
@@ -145,10 +99,33 @@
       "status": "paper"
     },
     {
+      "game": "Stanford vs Oregon State",
+      "bowl": "San Diego County Credit Union Poinsettia Bowl",
+      "kickoff": "2026-12-24T00:30:00.000Z",
+      "pick": "Stanford +1.5",
+      "bowl_adj_pts": -3.1,
+      "expected_cover_pts": 3.9,
+      "expected_range80": [
+        2.11,
+        5.69
+      ],
+      "qb": {
+        "home": [
+          "Maalik Murphy",
+          "primary QB in transfer portal"
+        ],
+        "away": [
+          "Davis Warren",
+          "started last game"
+        ]
+      },
+      "status": "paper"
+    },
+    {
       "game": "Wyoming vs Tulane",
       "bowl": "Isleta New Mexico Bowl",
       "kickoff": "2026-12-24T19:30:00.000Z",
-      "pick": "Wyoming -2.5",
+      "pick": "Wyoming -2.0",
       "bowl_adj_pts": -4.8,
       "expected_cover_pts": 4.38,
       "expected_range80": [
@@ -287,11 +264,11 @@
       "bowl": "Old El Paso Sun Bowl",
       "kickoff": "2026-12-31T19:00:00.000Z",
       "pick": "SMU +4.5",
-      "bowl_adj_pts": -2.4,
-      "expected_cover_pts": 3.71,
+      "bowl_adj_pts": -2.2,
+      "expected_cover_pts": 3.66,
       "expected_range80": [
-        1.85,
-        5.57
+        1.74,
+        5.59
       ],
       "qb": {
         "home": [
@@ -354,31 +331,11 @@
   ],
   "line_move_flags": [
     {
-      "game": "App State vs Middle Tennessee",
-      "bowl": "Myrtle Beach Bowl",
-      "kickoff": "2026-12-21T16:00:00.000Z",
-      "pick": "Middle Tennessee +3.0",
-      "bet_line_home_spread": 3.0,
-      "side": "home",
-      "stake_units": 0,
-      "status": "paper"
-    },
-    {
-      "game": "Western Michigan vs Texas State",
-      "bowl": "Famous Idaho Potato Bowl",
-      "kickoff": "2026-12-21T19:30:00.000Z",
-      "pick": "Texas State -12.5",
-      "bet_line_home_spread": -12.5,
-      "side": "home",
-      "stake_units": 0,
-      "status": "paper"
-    },
-    {
       "game": "Delaware vs Miami (OH)",
       "bowl": "Sanders Grossman Law Puerto Rico Bowl",
       "kickoff": "2026-12-22T18:30:00.000Z",
-      "pick": "Delaware -3.0",
-      "bet_line_home_spread": 3.0,
+      "pick": "Delaware -2.5",
+      "bet_line_home_spread": 2.5,
       "side": "away",
       "stake_units": 0,
       "status": "paper"
@@ -387,9 +344,29 @@
       "game": "Toledo vs Georgia Southern",
       "bowl": "StaffDNA Cure Bowl",
       "kickoff": "2026-12-22T22:00:00.000Z",
-      "pick": "Georgia Southern -7.5",
-      "bet_line_home_spread": -7.5,
+      "pick": "Georgia Southern -10.5",
+      "bet_line_home_spread": -10.5,
       "side": "home",
+      "stake_units": 0,
+      "status": "paper"
+    },
+    {
+      "game": "Arizona State vs Washington",
+      "bowl": "Radiance Technologies Independence Bowl",
+      "kickoff": "2026-12-23T01:30:00.000Z",
+      "pick": "Washington -9.5",
+      "bet_line_home_spread": -9.5,
+      "side": "home",
+      "stake_units": 0,
+      "status": "paper"
+    },
+    {
+      "game": "Louisiana vs Jacksonville State",
+      "bowl": "AWM New Orleans Bowl",
+      "kickoff": "2026-12-23T19:00:00.000Z",
+      "pick": "Louisiana -3.0",
+      "bet_line_home_spread": 3.0,
+      "side": "away",
       "stake_units": 0,
       "status": "paper"
     },
@@ -397,8 +374,8 @@
       "game": "UTSA vs Air Force",
       "bowl": "Lockheed Martin Armed Forces Bowl",
       "kickoff": "2026-12-23T22:30:00.000Z",
-      "pick": "Air Force -7.5",
-      "bet_line_home_spread": -7.5,
+      "pick": "Air Force -10.0",
+      "bet_line_home_spread": -10.0,
       "side": "home",
       "stake_units": 0,
       "status": "paper"
@@ -407,8 +384,8 @@
       "game": "Stanford vs Oregon State",
       "bowl": "San Diego County Credit Union Poinsettia Bowl",
       "kickoff": "2026-12-24T00:30:00.000Z",
-      "pick": "Oregon State -2.0",
-      "bet_line_home_spread": -2.0,
+      "pick": "Oregon State -1.5",
+      "bet_line_home_spread": -1.5,
       "side": "home",
       "stake_units": 0,
       "status": "paper"
@@ -424,11 +401,31 @@
       "status": "paper"
     },
     {
+      "game": "Virginia vs Northwestern",
+      "bowl": "Bad Boy Mowers Pinstripe Bowl",
+      "kickoff": "2026-12-26T17:00:00.000Z",
+      "pick": "Northwestern -2.5",
+      "bet_line_home_spread": -2.5,
+      "side": "home",
+      "stake_units": 0,
+      "status": "paper"
+    },
+    {
+      "game": "James Madison vs Pittsburgh",
+      "bowl": "Wasabi Fenway Bowl",
+      "kickoff": "2026-12-26T19:00:00.000Z",
+      "pick": "James Madison -5.0",
+      "bet_line_home_spread": 5.0,
+      "side": "away",
+      "stake_units": 0,
+      "status": "paper"
+    },
+    {
       "game": "Illinois vs North Carolina",
       "bowl": "Duke's Mayo Bowl",
       "kickoff": "2026-12-26T20:30:00.000Z",
-      "pick": "North Carolina -6.0",
-      "bet_line_home_spread": -6.0,
+      "pick": "North Carolina -6.5",
+      "bet_line_home_spread": -6.5,
       "side": "home",
       "stake_units": 0,
       "status": "paper"
@@ -437,8 +434,8 @@
       "game": "Minnesota vs UCF",
       "bowl": "Cactus Bowl",
       "kickoff": "2026-12-27T00:30:00.000Z",
-      "pick": "UCF -3.5",
-      "bet_line_home_spread": -3.5,
+      "pick": "UCF -3.0",
+      "bet_line_home_spread": -3.0,
       "side": "home",
       "stake_units": 0,
       "status": "paper"
@@ -447,19 +444,19 @@
       "game": "Army vs Virginia Tech",
       "bowl": "Freedom Mortgage Military Bowl",
       "kickoff": "2026-12-28T19:00:00.000Z",
-      "pick": "Army +3.5",
-      "bet_line_home_spread": -3.5,
+      "pick": "Army +2.0",
+      "bet_line_home_spread": -2.0,
       "side": "away",
       "stake_units": 0,
       "status": "paper"
     },
     {
-      "game": "East Carolina vs South Carolina",
-      "bowl": "JLab Birmingham Bowl",
-      "kickoff": "2026-12-29T19:00:00.000Z",
-      "pick": "East Carolina +11.5",
-      "bet_line_home_spread": -11.5,
-      "side": "away",
+      "game": "Oklahoma State vs Clemson",
+      "bowl": "Pop-Tarts Bowl",
+      "kickoff": "2026-12-29T22:30:00.000Z",
+      "pick": "Clemson -2.5",
+      "bet_line_home_spread": -2.5,
+      "side": "home",
       "stake_units": 0,
       "status": "paper"
     },
@@ -467,18 +464,8 @@
       "game": "Louisville vs Auburn",
       "bowl": "TaxSlayer Gator Bowl",
       "kickoff": "2026-12-30T16:30:00.000Z",
-      "pick": "Auburn -7.0",
-      "bet_line_home_spread": -7.0,
-      "side": "home",
-      "stake_units": 0,
-      "status": "paper"
-    },
-    {
-      "game": "USC vs Ole Miss",
-      "bowl": "Las Vegas Bowl",
-      "kickoff": "2026-12-31T20:45:00.000Z",
-      "pick": "Ole Miss -1.0",
-      "bet_line_home_spread": -1.0,
+      "pick": "Auburn -7.5",
+      "bet_line_home_spread": -7.5,
       "side": "home",
       "stake_units": 0,
       "status": "paper"
@@ -487,8 +474,18 @@
       "game": "Baylor vs Missouri",
       "bowl": "Kinder's Texas Bowl",
       "kickoff": "2027-01-01T00:30:00.000Z",
-      "pick": "Baylor +3.5",
-      "bet_line_home_spread": -3.5,
+      "pick": "Baylor +3.0",
+      "bet_line_home_spread": -3.0,
+      "side": "away",
+      "stake_units": 0,
+      "status": "paper"
+    },
+    {
+      "game": "Iowa vs Notre Dame",
+      "bowl": "College Football Playoff Quarterfinal at the Goodyear Cotton Bowl Classic",
+      "kickoff": "2027-01-01T17:00:00.000Z",
+      "pick": "Iowa +9.0",
+      "bet_line_home_spread": -9.0,
       "side": "away",
       "stake_units": 0,
       "status": "paper"
@@ -497,9 +494,19 @@
       "game": "Oklahoma vs Wisconsin",
       "bowl": "Ethos Citrus Bowl",
       "kickoff": "2027-01-02T17:00:00.000Z",
-      "pick": "Wisconsin +4.0",
-      "bet_line_home_spread": 4.0,
+      "pick": "Wisconsin +3.0",
+      "bet_line_home_spread": 3.0,
       "side": "home",
+      "stake_units": 0,
+      "status": "paper"
+    },
+    {
+      "game": "Memphis vs Louisiana Tech",
+      "bowl": "SERVPRO First Responder Bowl",
+      "kickoff": "2027-01-02T20:30:00.000Z",
+      "pick": "Memphis -7.5",
+      "bet_line_home_spread": 7.5,
+      "side": "away",
       "stake_units": 0,
       "status": "paper"
     }
