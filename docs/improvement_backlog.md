@@ -42,6 +42,7 @@ Do not redo a row in the tested list unless the data definition changed.
 | High-total under (first total ≥ 60) inside bowls / CFP | **Fail.** Dev 24-33, −19.62%. Holdout 4-4, n=8. Stays 0u in bowls. See the 2026-12-07 entry. | `docs/bowl_high_total_under_2026-12-07.md` |
 | Every bowl under (no threshold) | Context only. Dev 89-98-1, −9.14%; holdout 49-43, +1.68%. Not a signal. | same |
 | Bowl spread line move: follow PT open→midweek, 4 cutoffs, \|move\| ≥ 2 | **Ship, paper, 0u.** Dev 40-29-1, +10.67%, CLV +0.14, n=70. Holdout 23-10-2, +33.06%, CLV +0.54, n=35. Not 0.25u. See the 2026-12-14 entry. | `docs/bowl_line_move_2026-12-14.md` |
+| Bowl travel: bet the closer campus, 4 cutoffs, gap ≥ 500 miles | **Fail.** Dev 47-37-1, +6.82%, CLV +0.55, n=85. Holdout 10-24-1, −43.85%, CLV −0.61, n=35. Not shipped. See the 2026-12-21 entry. | `docs/bowl_travel_2026-12-21.md` |
 
 ## 2026-11-30 — bowl rest advantage (fail)
 
@@ -96,6 +97,31 @@ high-total under n=13, 4-9, CLV −0.23 consensus / +0.25 sharp (6);
 opener-gap n=25, 14-10-1, CLV +1.12 / +1.70; PT FPI n=14, 9-5, CLV −1.46
 / −1.50 at the bet line (+0.50 / +0.62 at the opener). Re-check PT and
 the high-total under when each reaches 30.
+
+## 2026-12-21 — bowl travel / proximity (fail)
+
+Bet the team whose campus is closer to a neutral-site FBS bowl venue when
+the distance gap is at least T miles. Four cutoffs on 2019–2023 (300, 500,
+750, 1000). Direction was the closer team, not flipped. On-campus CFP
+first-round games and other `neutral_site` false bowls were excluded.
+Chosen cutoff: **500**, the highest dev ROI among the three eligible
+cutoffs. ≥1000 had n=28 and was ineligible. Dev opener 47-37-1, 55.95%,
++6.82% ROI, CLV +0.553, n=85. Holdout 2024–25 scored once: opener
+10-24-1, 29.41%, −43.85% ROI, CLV −0.607, n=35. Same tickets at the
+close: holdout 10-23-2 (−42.15%). Not shipped.
+
+Do not promote the mirror (bet the farther team) off this run. The
+holdout mirror is 24-10-1 only because the pre-specified side failed.
+
+2026 unseen: 4 completed neutral-site bowls, 2 flagged at 500 miles,
+0-2. Small n. The paper line-move rule on the same bowl ledger is 3-1,
+mean CLV −1.25.
+
+Live ledger read the same day (no demotions — nothing has 30 graded bets):
+high-total under n=13, 4-9, CLV −0.23 consensus / +0.25 sharp (6);
+opener-gap n=25, 14-10-1, CLV +1.12 / +1.70; PT FPI n=14, 9-5, CLV −1.46
+/ −1.50 at the bet line (+0.50 / +0.62 at the opener). Re-check
+opener-gap, PT, and the high-total under when each reaches 30.
 
 ## Open — not yet a pre-specified test
 
