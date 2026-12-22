@@ -1,39 +1,16 @@
 {
   "season": 2026,
-  "generated_at": "2026-12-21T23:13:46+00:00",
+  "generated_at": "2026-12-22T21:39:15+00:00",
   "status": "paper",
   "rule": "bowl adj [live] lam5 |adj|>=2 (at close)",
   "line_move_rule": 2.0,
   "n_games": 44,
   "flags": [
     {
-      "game": "Delaware vs Miami (OH)",
-      "bowl": "Sanders Grossman Law Puerto Rico Bowl",
-      "kickoff": "2026-12-22T18:30:00.000Z",
-      "pick": "Delaware -2.5",
-      "bowl_adj_pts": -3.9,
-      "expected_cover_pts": 4.12,
-      "expected_range80": [
-        2.03,
-        6.21
-      ],
-      "qb": {
-        "home": [
-          "Drew Bellisari",
-          "started last game"
-        ],
-        "away": [
-          "Nick Minicucci",
-          "started last game"
-        ]
-      },
-      "status": "paper"
-    },
-    {
       "game": "Toledo vs Georgia Southern",
       "bowl": "StaffDNA Cure Bowl",
       "kickoff": "2026-12-22T22:00:00.000Z",
-      "pick": "Georgia Southern -10.5",
+      "pick": "Georgia Southern -13.5",
       "bowl_adj_pts": 3.6,
       "expected_cover_pts": 4.03,
       "expected_range80": [
@@ -57,11 +34,11 @@
       "bowl": "Radiance Technologies Independence Bowl",
       "kickoff": "2026-12-23T01:30:00.000Z",
       "pick": "Washington -9.5",
-      "bowl_adj_pts": 6.1,
-      "expected_cover_pts": 4.73,
+      "bowl_adj_pts": 6.6,
+      "expected_cover_pts": 4.8,
       "expected_range80": [
-        0.74,
-        8.72
+        0.56,
+        9.03
       ],
       "qb": {
         "home": [
@@ -102,7 +79,7 @@
       "game": "Stanford vs Oregon State",
       "bowl": "San Diego County Credit Union Poinsettia Bowl",
       "kickoff": "2026-12-24T00:30:00.000Z",
-      "pick": "Stanford +1.5",
+      "pick": "Stanford +1.0",
       "bowl_adj_pts": -3.1,
       "expected_cover_pts": 3.9,
       "expected_range80": [
@@ -122,10 +99,33 @@
       "status": "paper"
     },
     {
+      "game": "Liberty vs New Mexico",
+      "bowl": "Frisco Bowl",
+      "kickoff": "2026-12-24T02:00:00.000Z",
+      "pick": "Liberty -3.5",
+      "bowl_adj_pts": -3.7,
+      "expected_cover_pts": 4.06,
+      "expected_range80": [
+        2.08,
+        6.05
+      ],
+      "qb": {
+        "home": [
+          "Luke Moga",
+          "primary QB in transfer portal"
+        ],
+        "away": [
+          "Deshawn Purdie",
+          "started last game"
+        ]
+      },
+      "status": "paper"
+    },
+    {
       "game": "Wyoming vs Tulane",
       "bowl": "Isleta New Mexico Bowl",
       "kickoff": "2026-12-24T19:30:00.000Z",
-      "pick": "Wyoming -2.0",
+      "pick": "Wyoming -1.5",
       "bowl_adj_pts": -4.8,
       "expected_cover_pts": 4.38,
       "expected_range80": [
@@ -149,11 +149,11 @@
       "bowl": "Duke's Mayo Bowl",
       "kickoff": "2026-12-26T20:30:00.000Z",
       "pick": "North Carolina -6.5",
-      "bowl_adj_pts": 3.2,
-      "expected_cover_pts": 3.94,
+      "bowl_adj_pts": 2.3,
+      "expected_cover_pts": 3.69,
       "expected_range80": [
-        2.12,
-        5.77
+        1.81,
+        5.58
       ],
       "qb": {
         "home": [
@@ -168,15 +168,38 @@
       "status": "paper"
     },
     {
+      "game": "Marshall vs Central Michigan",
+      "bowl": "68 Ventures Bowl",
+      "kickoff": "2026-12-26T22:30:00.000Z",
+      "pick": "Marshall -3.5",
+      "bowl_adj_pts": -2.4,
+      "expected_cover_pts": 3.7,
+      "expected_range80": [
+        1.82,
+        5.58
+      ],
+      "qb": {
+        "home": [
+          "Jadyn Glasser",
+          "started last game"
+        ],
+        "away": [
+          "Carlos Del Rio-Wilson",
+          "started last game"
+        ]
+      },
+      "status": "paper"
+    },
+    {
       "game": "Minnesota vs UCF",
       "bowl": "Cactus Bowl",
       "kickoff": "2026-12-27T00:30:00.000Z",
       "pick": "UCF -3.0",
-      "bowl_adj_pts": 3.7,
-      "expected_cover_pts": 4.07,
+      "bowl_adj_pts": 3.9,
+      "expected_cover_pts": 4.12,
       "expected_range80": [
-        2.07,
-        6.08
+        2.02,
+        6.23
       ],
       "qb": {
         "home": [
@@ -195,11 +218,11 @@
       "bowl": "Freedom Mortgage Military Bowl",
       "kickoff": "2026-12-28T19:00:00.000Z",
       "pick": "Virginia Tech -2.0",
-      "bowl_adj_pts": 3.3,
-      "expected_cover_pts": 3.96,
+      "bowl_adj_pts": 3.1,
+      "expected_cover_pts": 3.91,
       "expected_range80": [
-        2.12,
-        5.8
+        2.11,
+        5.71
       ],
       "qb": {
         "home": [
@@ -208,6 +231,29 @@
         ],
         "away": [
           "Cale Hellums",
+          "started last game"
+        ]
+      },
+      "status": "paper"
+    },
+    {
+      "game": "Oklahoma State vs Clemson",
+      "bowl": "Pop-Tarts Bowl",
+      "kickoff": "2026-12-29T22:30:00.000Z",
+      "pick": "Oklahoma State +2.5",
+      "bowl_adj_pts": -3.9,
+      "expected_cover_pts": 4.14,
+      "expected_range80": [
+        2.0,
+        6.27
+      ],
+      "qb": {
+        "home": [
+          "Trent Pearman",
+          "started last game"
+        ],
+        "away": [
+          "Drew Mestemaker",
           "started last game"
         ]
       },
@@ -241,11 +287,11 @@
       "bowl": "ReliaQuest Bowl",
       "kickoff": "2026-12-31T17:00:00.000Z",
       "pick": "Nebraska +3.0",
-      "bowl_adj_pts": 3.1,
-      "expected_cover_pts": 3.89,
+      "bowl_adj_pts": 2.9,
+      "expected_cover_pts": 3.84,
       "expected_range80": [
-        2.1,
-        5.69
+        2.06,
+        5.62
       ],
       "qb": {
         "home": [
@@ -264,11 +310,11 @@
       "bowl": "Old El Paso Sun Bowl",
       "kickoff": "2026-12-31T19:00:00.000Z",
       "pick": "SMU +4.5",
-      "bowl_adj_pts": -2.2,
-      "expected_cover_pts": 3.66,
+      "bowl_adj_pts": -2.4,
+      "expected_cover_pts": 3.71,
       "expected_range80": [
-        1.74,
-        5.59
+        1.85,
+        5.57
       ],
       "qb": {
         "home": [
@@ -287,11 +333,11 @@
       "bowl": "Kinder's Texas Bowl",
       "kickoff": "2027-01-01T00:30:00.000Z",
       "pick": "Missouri -3.0",
-      "bowl_adj_pts": 3.6,
-      "expected_cover_pts": 4.04,
+      "bowl_adj_pts": 5.4,
+      "expected_cover_pts": 4.53,
       "expected_range80": [
-        2.09,
-        5.99
+        1.23,
+        7.84
       ],
       "qb": {
         "home": [
@@ -327,19 +373,32 @@
         ]
       },
       "status": "paper"
+    },
+    {
+      "game": "Memphis vs Louisiana Tech",
+      "bowl": "SERVPRO First Responder Bowl",
+      "kickoff": "2027-01-02T20:30:00.000Z",
+      "pick": "Memphis -7.5",
+      "bowl_adj_pts": -3.0,
+      "expected_cover_pts": 3.87,
+      "expected_range80": [
+        2.09,
+        5.65
+      ],
+      "qb": {
+        "home": [
+          "Jackson Bradley",
+          "primary QB in transfer portal"
+        ],
+        "away": [
+          "Air Noland",
+          "primary QB in transfer portal"
+        ]
+      },
+      "status": "paper"
     }
   ],
   "line_move_flags": [
-    {
-      "game": "Delaware vs Miami (OH)",
-      "bowl": "Sanders Grossman Law Puerto Rico Bowl",
-      "kickoff": "2026-12-22T18:30:00.000Z",
-      "pick": "Delaware -2.5",
-      "bet_line_home_spread": 2.5,
-      "side": "away",
-      "stake_units": 0,
-      "status": "paper"
-    },
     {
       "game": "Toledo vs Georgia Southern",
       "bowl": "StaffDNA Cure Bowl",
