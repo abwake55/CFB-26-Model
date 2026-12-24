@@ -1,149 +1,11 @@
 {
   "season": 2026,
-  "generated_at": "2026-12-22T21:39:15+00:00",
+  "generated_at": "2026-12-24T21:26:10+00:00",
   "status": "paper",
   "rule": "bowl adj [live] lam5 |adj|>=2 (at close)",
   "line_move_rule": 2.0,
   "n_games": 44,
   "flags": [
-    {
-      "game": "Toledo vs Georgia Southern",
-      "bowl": "StaffDNA Cure Bowl",
-      "kickoff": "2026-12-22T22:00:00.000Z",
-      "pick": "Georgia Southern -13.5",
-      "bowl_adj_pts": 3.6,
-      "expected_cover_pts": 4.03,
-      "expected_range80": [
-        2.1,
-        5.96
-      ],
-      "qb": {
-        "home": [
-          "Max Johnson",
-          "started last game"
-        ],
-        "away": [
-          "Khamoni Robinson",
-          "primary QB in transfer portal"
-        ]
-      },
-      "status": "paper"
-    },
-    {
-      "game": "Arizona State vs Washington",
-      "bowl": "Radiance Technologies Independence Bowl",
-      "kickoff": "2026-12-23T01:30:00.000Z",
-      "pick": "Washington -9.5",
-      "bowl_adj_pts": 6.6,
-      "expected_cover_pts": 4.8,
-      "expected_range80": [
-        0.56,
-        9.03
-      ],
-      "qb": {
-        "home": [
-          "Demond Williams Jr.",
-          "started last game"
-        ],
-        "away": [
-          "Jake Fette",
-          "primary QB in transfer portal"
-        ]
-      },
-      "status": "paper"
-    },
-    {
-      "game": "Louisiana vs Jacksonville State",
-      "bowl": "AWM New Orleans Bowl",
-      "kickoff": "2026-12-23T19:00:00.000Z",
-      "pick": "Louisiana -3.0",
-      "bowl_adj_pts": -3.6,
-      "expected_cover_pts": 4.05,
-      "expected_range80": [
-        2.09,
-        6.01
-      ],
-      "qb": {
-        "home": [
-          "Jack Moran",
-          "primary QB in transfer portal"
-        ],
-        "away": [
-          "D'Wayne' Winfield",
-          "started last game"
-        ]
-      },
-      "status": "paper"
-    },
-    {
-      "game": "Stanford vs Oregon State",
-      "bowl": "San Diego County Credit Union Poinsettia Bowl",
-      "kickoff": "2026-12-24T00:30:00.000Z",
-      "pick": "Stanford +1.0",
-      "bowl_adj_pts": -3.1,
-      "expected_cover_pts": 3.9,
-      "expected_range80": [
-        2.11,
-        5.69
-      ],
-      "qb": {
-        "home": [
-          "Maalik Murphy",
-          "primary QB in transfer portal"
-        ],
-        "away": [
-          "Davis Warren",
-          "started last game"
-        ]
-      },
-      "status": "paper"
-    },
-    {
-      "game": "Liberty vs New Mexico",
-      "bowl": "Frisco Bowl",
-      "kickoff": "2026-12-24T02:00:00.000Z",
-      "pick": "Liberty -3.5",
-      "bowl_adj_pts": -3.7,
-      "expected_cover_pts": 4.06,
-      "expected_range80": [
-        2.08,
-        6.05
-      ],
-      "qb": {
-        "home": [
-          "Luke Moga",
-          "primary QB in transfer portal"
-        ],
-        "away": [
-          "Deshawn Purdie",
-          "started last game"
-        ]
-      },
-      "status": "paper"
-    },
-    {
-      "game": "Wyoming vs Tulane",
-      "bowl": "Isleta New Mexico Bowl",
-      "kickoff": "2026-12-24T19:30:00.000Z",
-      "pick": "Wyoming -1.5",
-      "bowl_adj_pts": -4.8,
-      "expected_cover_pts": 4.38,
-      "expected_range80": [
-        1.58,
-        7.17
-      ],
-      "qb": {
-        "home": [
-          "Trace Johnson",
-          "started last game"
-        ],
-        "away": [
-          "Landon Sims",
-          "started last game"
-        ]
-      },
-      "status": "paper"
-    },
     {
       "game": "Illinois vs North Carolina",
       "bowl": "Duke's Mayo Bowl",
@@ -172,16 +34,16 @@
       "bowl": "68 Ventures Bowl",
       "kickoff": "2026-12-26T22:30:00.000Z",
       "pick": "Marshall -3.5",
-      "bowl_adj_pts": -2.4,
-      "expected_cover_pts": 3.7,
+      "bowl_adj_pts": -3.5,
+      "expected_cover_pts": 4.02,
       "expected_range80": [
-        1.82,
-        5.58
+        2.1,
+        5.94
       ],
       "qb": {
         "home": [
-          "Jadyn Glasser",
-          "started last game"
+          "Angel H Flores",
+          "primary QB in transfer portal"
         ],
         "away": [
           "Carlos Del Rio-Wilson",
@@ -241,11 +103,11 @@
       "bowl": "Pop-Tarts Bowl",
       "kickoff": "2026-12-29T22:30:00.000Z",
       "pick": "Oklahoma State +2.5",
-      "bowl_adj_pts": -3.9,
-      "expected_cover_pts": 4.14,
+      "bowl_adj_pts": -2.8,
+      "expected_cover_pts": 3.81,
       "expected_range80": [
-        2.0,
-        6.27
+        2.02,
+        5.6
       ],
       "qb": {
         "home": [
@@ -283,38 +145,15 @@
       "status": "paper"
     },
     {
-      "game": "Florida vs Nebraska",
-      "bowl": "ReliaQuest Bowl",
-      "kickoff": "2026-12-31T17:00:00.000Z",
-      "pick": "Nebraska +3.0",
-      "bowl_adj_pts": 2.9,
-      "expected_cover_pts": 3.84,
-      "expected_range80": [
-        2.06,
-        5.62
-      ],
-      "qb": {
-        "home": [
-          "Anthony Colandrea",
-          "started last game"
-        ],
-        "away": [
-          "Aaron Philo",
-          "started last game"
-        ]
-      },
-      "status": "paper"
-    },
-    {
       "game": "SMU vs UCLA",
       "bowl": "Old El Paso Sun Bowl",
       "kickoff": "2026-12-31T19:00:00.000Z",
       "pick": "SMU +4.5",
-      "bowl_adj_pts": -2.4,
-      "expected_cover_pts": 3.71,
+      "bowl_adj_pts": -2.1,
+      "expected_cover_pts": 3.61,
       "expected_range80": [
-        1.85,
-        5.57
+        1.6,
+        5.63
       ],
       "qb": {
         "home": [
@@ -378,7 +217,7 @@
       "game": "Memphis vs Louisiana Tech",
       "bowl": "SERVPRO First Responder Bowl",
       "kickoff": "2027-01-02T20:30:00.000Z",
-      "pick": "Memphis -7.5",
+      "pick": "Memphis -8.5",
       "bowl_adj_pts": -3.0,
       "expected_cover_pts": 3.87,
       "expected_range80": [
@@ -399,66 +238,6 @@
     }
   ],
   "line_move_flags": [
-    {
-      "game": "Toledo vs Georgia Southern",
-      "bowl": "StaffDNA Cure Bowl",
-      "kickoff": "2026-12-22T22:00:00.000Z",
-      "pick": "Georgia Southern -10.5",
-      "bet_line_home_spread": -10.5,
-      "side": "home",
-      "stake_units": 0,
-      "status": "paper"
-    },
-    {
-      "game": "Arizona State vs Washington",
-      "bowl": "Radiance Technologies Independence Bowl",
-      "kickoff": "2026-12-23T01:30:00.000Z",
-      "pick": "Washington -9.5",
-      "bet_line_home_spread": -9.5,
-      "side": "home",
-      "stake_units": 0,
-      "status": "paper"
-    },
-    {
-      "game": "Louisiana vs Jacksonville State",
-      "bowl": "AWM New Orleans Bowl",
-      "kickoff": "2026-12-23T19:00:00.000Z",
-      "pick": "Louisiana -3.0",
-      "bet_line_home_spread": 3.0,
-      "side": "away",
-      "stake_units": 0,
-      "status": "paper"
-    },
-    {
-      "game": "UTSA vs Air Force",
-      "bowl": "Lockheed Martin Armed Forces Bowl",
-      "kickoff": "2026-12-23T22:30:00.000Z",
-      "pick": "Air Force -10.0",
-      "bet_line_home_spread": -10.0,
-      "side": "home",
-      "stake_units": 0,
-      "status": "paper"
-    },
-    {
-      "game": "Stanford vs Oregon State",
-      "bowl": "San Diego County Credit Union Poinsettia Bowl",
-      "kickoff": "2026-12-24T00:30:00.000Z",
-      "pick": "Oregon State -1.5",
-      "bet_line_home_spread": -1.5,
-      "side": "home",
-      "stake_units": 0,
-      "status": "paper"
-    },
-    {
-      "game": "Liberty vs New Mexico",
-      "bowl": "Frisco Bowl",
-      "kickoff": "2026-12-24T02:00:00.000Z",
-      "pick": "Liberty -3.0",
-      "bet_line_home_spread": 3.0,
-      "side": "away",
-      "stake_units": 0,
-      "status": "paper"
-    },
     {
       "game": "Virginia vs Northwestern",
       "bowl": "Bad Boy Mowers Pinstripe Bowl",
@@ -582,6 +361,13 @@
       "team": "Baylor",
       "primary_qb": "D.J. Lagway",
       "likely_starter": "Nate Bennett",
+      "source": "primary QB in transfer portal",
+      "status": "likely"
+    },
+    {
+      "team": "Central Michigan",
+      "primary_qb": "Jadyn Glasser",
+      "likely_starter": "Angel H Flores",
       "source": "primary QB in transfer portal",
       "status": "likely"
     },
@@ -736,6 +522,13 @@
       "team": "Tulsa",
       "primary_qb": "Baylor Hayes",
       "likely_starter": "Dexter Williams II",
+      "source": "primary QB in transfer portal",
+      "status": "likely"
+    },
+    {
+      "team": "Western Michigan",
+      "primary_qb": "Broc Lowry",
+      "likely_starter": "Trey Petty",
       "source": "primary QB in transfer portal",
       "status": "likely"
     },
