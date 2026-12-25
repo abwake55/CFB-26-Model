@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "generated_at": "2026-12-24T21:26:10+00:00",
+  "generated_at": "2026-12-25T21:30:19+00:00",
   "status": "paper",
   "rule": "bowl adj [live] lam5 |adj|>=2 (at close)",
   "line_move_rule": 2.0,
@@ -10,7 +10,7 @@
       "game": "Illinois vs North Carolina",
       "bowl": "Duke's Mayo Bowl",
       "kickoff": "2026-12-26T20:30:00.000Z",
-      "pick": "North Carolina -6.5",
+      "pick": "North Carolina -7.0",
       "bowl_adj_pts": 2.3,
       "expected_cover_pts": 3.69,
       "expected_range80": [
@@ -56,7 +56,7 @@
       "game": "Minnesota vs UCF",
       "bowl": "Cactus Bowl",
       "kickoff": "2026-12-27T00:30:00.000Z",
-      "pick": "UCF -3.0",
+      "pick": "UCF -3.5",
       "bowl_adj_pts": 3.9,
       "expected_cover_pts": 4.12,
       "expected_range80": [
@@ -103,11 +103,11 @@
       "bowl": "Pop-Tarts Bowl",
       "kickoff": "2026-12-29T22:30:00.000Z",
       "pick": "Oklahoma State +2.5",
-      "bowl_adj_pts": -2.8,
-      "expected_cover_pts": 3.81,
+      "bowl_adj_pts": -2.6,
+      "expected_cover_pts": 3.76,
       "expected_range80": [
-        2.02,
-        5.6
+        1.95,
+        5.57
       ],
       "qb": {
         "home": [
@@ -145,29 +145,6 @@
       "status": "paper"
     },
     {
-      "game": "SMU vs UCLA",
-      "bowl": "Old El Paso Sun Bowl",
-      "kickoff": "2026-12-31T19:00:00.000Z",
-      "pick": "SMU +4.5",
-      "bowl_adj_pts": -2.1,
-      "expected_cover_pts": 3.61,
-      "expected_range80": [
-        1.6,
-        5.63
-      ],
-      "qb": {
-        "home": [
-          "Ty Dieffenbach",
-          "started last game"
-        ],
-        "away": [
-          "Kevin Jennings",
-          "started last game"
-        ]
-      },
-      "status": "paper"
-    },
-    {
       "game": "Baylor vs Missouri",
       "bowl": "Kinder's Texas Bowl",
       "kickoff": "2027-01-01T00:30:00.000Z",
@@ -195,11 +172,11 @@
       "bowl": "Ethos Citrus Bowl",
       "kickoff": "2027-01-02T17:00:00.000Z",
       "pick": "Oklahoma -3.0",
-      "bowl_adj_pts": -3.5,
-      "expected_cover_pts": 4.03,
+      "bowl_adj_pts": -2.5,
+      "expected_cover_pts": 3.72,
       "expected_range80": [
-        2.1,
-        5.95
+        1.88,
+        5.57
       ],
       "qb": {
         "home": [
