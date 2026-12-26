@@ -46,3 +46,6 @@ ts_utc,source,endpoint,regions,markets,credits_last,used,remaining
 2026-12-25T21:30:19+00:00,Game-day update (QB check + bowls),sports(free),,,0,99,401
 2026-12-25T21:30:20+00:00,Game-day update (QB check + bowls),odds,us,"h2h,spreads,totals",3,102,398
 2026-12-25T21:31:21+00:00,Game-day update (QB check + bowls),sports(free),,,0,102,398
+2026-12-26T20:19:15+00:00,Game-day update (QB check + bowls),sports(free),,,0,105,395
+2026-12-26T20:19:15+00:00,Game-day update (QB check + bowls),odds,us,"h2h,spreads,totals",3,108,392
+2026-12-26T20:20:21+00:00,Game-day update (QB check + bowls),sports(free),,,0,108,392

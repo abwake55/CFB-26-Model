@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "generated_at": "2026-12-25T21:30:19+00:00",
+  "generated_at": "2026-12-26T20:19:15+00:00",
   "status": "paper",
   "rule": "bowl adj [live] lam5 |adj|>=2 (at close)",
   "line_move_rule": 2.0,
@@ -10,7 +10,7 @@
       "game": "Illinois vs North Carolina",
       "bowl": "Duke's Mayo Bowl",
       "kickoff": "2026-12-26T20:30:00.000Z",
-      "pick": "North Carolina -7.0",
+      "pick": "North Carolina -9.0",
       "bowl_adj_pts": 2.3,
       "expected_cover_pts": 3.69,
       "expected_range80": [
@@ -33,7 +33,7 @@
       "game": "Marshall vs Central Michigan",
       "bowl": "68 Ventures Bowl",
       "kickoff": "2026-12-26T22:30:00.000Z",
-      "pick": "Marshall -3.5",
+      "pick": "Marshall -6.5",
       "bowl_adj_pts": -3.5,
       "expected_cover_pts": 4.02,
       "expected_range80": [
@@ -56,7 +56,7 @@
       "game": "Minnesota vs UCF",
       "bowl": "Cactus Bowl",
       "kickoff": "2026-12-27T00:30:00.000Z",
-      "pick": "UCF -3.5",
+      "pick": "UCF -3.0",
       "bowl_adj_pts": 3.9,
       "expected_cover_pts": 4.12,
       "expected_range80": [
@@ -215,26 +215,6 @@
     }
   ],
   "line_move_flags": [
-    {
-      "game": "Virginia vs Northwestern",
-      "bowl": "Bad Boy Mowers Pinstripe Bowl",
-      "kickoff": "2026-12-26T17:00:00.000Z",
-      "pick": "Northwestern -2.5",
-      "bet_line_home_spread": -2.5,
-      "side": "home",
-      "stake_units": 0,
-      "status": "paper"
-    },
-    {
-      "game": "James Madison vs Pittsburgh",
-      "bowl": "Wasabi Fenway Bowl",
-      "kickoff": "2026-12-26T19:00:00.000Z",
-      "pick": "James Madison -5.0",
-      "bet_line_home_spread": 5.0,
-      "side": "away",
-      "stake_units": 0,
-      "status": "paper"
-    },
     {
       "game": "Illinois vs North Carolina",
       "bowl": "Duke's Mayo Bowl",
