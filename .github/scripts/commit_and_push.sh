@@ -10,6 +10,10 @@ msg="$1"; shift
 git config user.name "github-actions[bot]"
 git config user.email "github-actions[bot]@users.noreply.github.com"
 git add -A -- "$@"
+# Some jobs also refresh tracked files outside the listed paths
+# (Prediction Tracker cache under data/external). Leaving those unstaged
+# makes the later pull --rebase fail with "You have unstaged changes".
+git add -u
 if git diff --staged --quiet; then
   echo "No changes to commit"
   exit 0
