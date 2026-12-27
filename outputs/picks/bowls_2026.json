@@ -1,90 +1,21 @@
 {
   "season": 2026,
-  "generated_at": "2026-12-26T20:19:15+00:00",
+  "generated_at": "2026-12-27T18:32:06+00:00",
   "status": "paper",
   "rule": "bowl adj [live] lam5 |adj|>=2 (at close)",
   "line_move_rule": 2.0,
   "n_games": 44,
   "flags": [
     {
-      "game": "Illinois vs North Carolina",
-      "bowl": "Duke's Mayo Bowl",
-      "kickoff": "2026-12-26T20:30:00.000Z",
-      "pick": "North Carolina -9.0",
-      "bowl_adj_pts": 2.3,
-      "expected_cover_pts": 3.69,
-      "expected_range80": [
-        1.81,
-        5.58
-      ],
-      "qb": {
-        "home": [
-          "Travis Burgess",
-          "started last game"
-        ],
-        "away": [
-          "Dane Eisenmenger",
-          "started last game"
-        ]
-      },
-      "status": "paper"
-    },
-    {
-      "game": "Marshall vs Central Michigan",
-      "bowl": "68 Ventures Bowl",
-      "kickoff": "2026-12-26T22:30:00.000Z",
-      "pick": "Marshall -6.5",
-      "bowl_adj_pts": -3.5,
-      "expected_cover_pts": 4.02,
-      "expected_range80": [
-        2.1,
-        5.94
-      ],
-      "qb": {
-        "home": [
-          "Angel H Flores",
-          "primary QB in transfer portal"
-        ],
-        "away": [
-          "Carlos Del Rio-Wilson",
-          "started last game"
-        ]
-      },
-      "status": "paper"
-    },
-    {
-      "game": "Minnesota vs UCF",
-      "bowl": "Cactus Bowl",
-      "kickoff": "2026-12-27T00:30:00.000Z",
-      "pick": "UCF -3.0",
-      "bowl_adj_pts": 3.9,
-      "expected_cover_pts": 4.12,
-      "expected_range80": [
-        2.02,
-        6.23
-      ],
-      "qb": {
-        "home": [
-          "Alonza Barnett",
-          "started last game"
-        ],
-        "away": [
-          "Brady Palmer",
-          "primary QB in transfer portal"
-        ]
-      },
-      "status": "paper"
-    },
-    {
       "game": "Army vs Virginia Tech",
       "bowl": "Freedom Mortgage Military Bowl",
       "kickoff": "2026-12-28T19:00:00.000Z",
-      "pick": "Virginia Tech -2.0",
-      "bowl_adj_pts": 3.1,
-      "expected_cover_pts": 3.91,
+      "pick": "Virginia Tech +2.5",
+      "bowl_adj_pts": 2.0,
+      "expected_cover_pts": 3.61,
       "expected_range80": [
-        2.11,
-        5.71
+        1.58,
+        5.63
       ],
       "qb": {
         "home": [
@@ -195,11 +126,11 @@
       "bowl": "SERVPRO First Responder Bowl",
       "kickoff": "2027-01-02T20:30:00.000Z",
       "pick": "Memphis -8.5",
-      "bowl_adj_pts": -3.0,
-      "expected_cover_pts": 3.87,
+      "bowl_adj_pts": -3.3,
+      "expected_cover_pts": 3.97,
       "expected_range80": [
-        2.09,
-        5.65
+        2.12,
+        5.82
       ],
       "qb": {
         "home": [
@@ -215,26 +146,6 @@
     }
   ],
   "line_move_flags": [
-    {
-      "game": "Illinois vs North Carolina",
-      "bowl": "Duke's Mayo Bowl",
-      "kickoff": "2026-12-26T20:30:00.000Z",
-      "pick": "North Carolina -6.5",
-      "bet_line_home_spread": -6.5,
-      "side": "home",
-      "stake_units": 0,
-      "status": "paper"
-    },
-    {
-      "game": "Minnesota vs UCF",
-      "bowl": "Cactus Bowl",
-      "kickoff": "2026-12-27T00:30:00.000Z",
-      "pick": "UCF -3.0",
-      "bet_line_home_spread": -3.0,
-      "side": "home",
-      "stake_units": 0,
-      "status": "paper"
-    },
     {
       "game": "Army vs Virginia Tech",
       "bowl": "Freedom Mortgage Military Bowl",
@@ -497,5 +408,5 @@
       "status": "likely"
     }
   ],
-  "cfbd_calls": 7
+  "cfbd_calls": 6
 }
