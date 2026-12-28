@@ -43,6 +43,7 @@ Do not redo a row in the tested list unless the data definition changed.
 | Every bowl under (no threshold) | Context only. Dev 89-98-1, −9.14%; holdout 49-43, +1.68%. Not a signal. | same |
 | Bowl spread line move: follow PT open→midweek, 4 cutoffs, \|move\| ≥ 2 | **Ship, paper, 0u.** Dev 40-29-1, +10.67%, CLV +0.14, n=70. Holdout 23-10-2, +33.06%, CLV +0.54, n=35. Not 0.25u. See the 2026-12-14 entry. | `docs/bowl_line_move_2026-12-14.md` |
 | Bowl travel: bet the closer campus, 4 cutoffs, gap ≥ 500 miles | **Fail.** Dev 47-37-1, +6.82%, CLV +0.55, n=85. Holdout 10-24-1, −43.85%, CLV −0.61, n=35. Not shipped. See the 2026-12-21 entry. | `docs/bowl_travel_2026-12-21.md` |
+| Bowl total line move: follow the open-to-close total move at the close, 4 cutoffs, \|move\| ≥ 3 | **Fail.** Dev 2021–23 (no 2019–20 bowl openers) 29-28, −2.87%, n=57; every cutoff lost on dev. Holdout 14-11, +6.91%, n=25. Live 2026 2-5-1. Not shipped. See the 2026-12-28 entry. |  `docs/bowl_total_move_2026-12-28.md` |
 
 ## 2026-11-30 — bowl rest advantage (fail)
 
@@ -123,6 +124,29 @@ opener-gap n=25, 14-10-1, CLV +1.12 / +1.70; PT FPI n=14, 9-5, CLV −1.46
 / −1.50 at the bet line (+0.50 / +0.62 at the opener). Re-check
 opener-gap, PT, and the high-total under when each reaches 30.
 
+## 2026-12-28 — bowl total line movement (fail)
+
+Follow the open-to-close total move in FBS bowls at the closing total: a
+drop means under, a rise means over. Four cutoffs on dev (1, 2, 3, 4).
+Direction was follow, not flipped. Dev is 2021–2023 only, because CFBD has
+no bowl opening totals for 2019–20. All four cutoffs lost on dev. Chosen
+cutoff: **3**, the highest (least negative) dev ROI. Dev 29-28-0, 50.88%,
+−2.87% ROI, n=57. CLV is 0 by construction because the bet is at the close.
+Holdout 2024–25 scored once: 14-11-0, 56.00%, +6.91% ROI, n=25. Live 2026:
+2-5-1, n=8. Not shipped. The holdout is mildly positive but cannot rescue a
+dev loss, and 14-11 is noise.
+
+Do not promote the fade (bet against the total move) off this run. The dev
+fade is the mirror of a losing dev rule, and it was not scored on the
+holdout as its own rule.
+
+Live ledger read the same day (no demotions — nothing has 30 graded bets):
+high-total under n=13, 4-9, CLV −0.23 consensus / +0.25 sharp (6);
+opener-gap n=25, 14-10-1, CLV +1.12 / +1.70; PT FPI n=14, 9-5, CLV −1.46
+/ −1.50 at the bet line (+0.50 / +0.62 at the opener). Unchanged since
+Dec 21. Bowl paper: adjustment 7-5 (CLV +1.79, n=12), line move 10-7
+(CLV −0.12, n=17).
+
 ## Open — not yet a pre-specified test
 
 - Regular-season rest or bye weeks, as their own rule. Thresholds on
@@ -142,3 +166,4 @@ opener-gap, PT, and the high-total under when each reaches 30.
   $249 (15 million). A historical snapshot costs 10 credits per region per
   market, and Pinnacle is in the EU region, not `us`. This rest test did
   not need it. The free credit budget was not spent.
+- Departing head coach who still coaches the bowl (lame duck), as opposed to an interim. CFBD coach rows do not say who coached the bowl when the successor was hired before kickoff, and next-season coach rows include later interims, so the label is not reliable yet.
