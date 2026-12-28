@@ -1,0 +1,5 @@
+n,w,l,p,win_pct,roi_pct,n_drops_under,n_rises_over,clv_pts,clv_note,cutoff,eligible
+95,46,48,1,48.94,-6.58,49,46,0.0,bet at the close; CLV 0 by construction,1.0,True
+75,37,37,1,50.0,-4.55,39,36,0.0,bet at the close; CLV 0 by construction,2.0,True
+57,29,28,0,50.88,-2.87,32,25,0.0,bet at the close; CLV 0 by construction,3.0,True
+37,16,21,0,43.24,-17.44,21,16,0.0,bet at the close; CLV 0 by construction,4.0,True

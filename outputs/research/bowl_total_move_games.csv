@@ -1,0 +1,91 @@
+period,season,game_id,home_team,away_team,open_total,close_total,move,bet,points,result
+dev,2021,401331164,Toledo,Middle Tennessee,53.0,50.0,-3.0,under,55.0,L
+dev,2021,401331167,Fresno State,UTEP,51.0,54.5,3.5,over,55.0,W
+dev,2021,401331170,Oregon State,Utah State,64.5,68.5,4.0,over,37.0,L
+dev,2021,401331171,Marshall,Louisiana,51.5,55.5,4.0,over,57.0,W
+dev,2021,401331172,Tulsa,Old Dominion,51.0,55.0,4.0,over,47.0,L
+dev,2021,401331215,Army,Missouri,60.5,54.0,-6.5,under,46.0,W
+dev,2021,401391158,Miami (OH),North Texas,52.5,56.5,4.0,over,41.0,L
+dev,2021,401331218,Ball State,Georgia State,49.5,53.0,3.5,over,71.0,W
+dev,2021,401331219,Nevada,Western Michigan,66.0,57.0,-9.0,under,76.0,L
+dev,2021,401331230,Purdue,Tennessee,58.5,66.5,8.0,over,93.0,W
+dev,2021,401331231,Michigan State,Pittsburgh,63.0,55.0,-8.0,under,52.0,W
+dev,2021,401331233,Rutgers,Wake Forest,58.5,62.5,4.0,over,48.0,L
+dev,2021,401331236,Arkansas,Penn State,46.0,51.0,5.0,over,34.0,L
+dev,2021,401331240,Ole Miss,Baylor,52.0,60.0,8.0,over,28.0,L
+dev,2022,401441995,Louisville,Cincinnati,43.5,38.5,-5.0,under,31.0,W
+dev,2022,401441999,Oregon State,Florida,55.5,51.5,-4.0,under,33.0,W
+dev,2022,401441997,BYU,SMU,74.0,65.0,-9.0,under,47.0,W
+dev,2022,401442001,Boise State,North Texas,55.5,63.0,7.5,over,67.0,W
+dev,2022,401442006,Toledo,Liberty,54.0,51.0,-3.0,under,40.0,W
+dev,2022,401442039,South Alabama,Western Kentucky,60.5,57.5,-3.0,under,67.0,L
+dev,2022,401442040,Air Force,Baylor,47.0,42.5,-4.5,under,45.0,L
+dev,2022,401442042,Houston,Louisiana,60.5,56.5,-4.0,under,39.0,W
+dev,2022,401442007,Missouri,Wake Forest,62.0,58.5,-3.5,under,44.0,W
+dev,2022,401441998,Buffalo,Georgia Southern,63.5,66.5,3.0,over,44.0,L
+dev,2022,401442000,Utah State,Memphis,61.5,57.0,-4.5,under,48.0,W
+dev,2022,401442002,East Carolina,Coastal Carolina,63.0,67.0,4.0,over,82.0,W
+dev,2022,401442005,Oklahoma State,Wisconsin,48.5,45.0,-3.5,under,41.0,W
+dev,2022,401442031,Ole Miss,Texas Tech,65.5,72.5,7.0,over,67.0,L
+dev,2022,401442033,Florida State,Oklahoma,62.0,66.5,4.5,over,67.0,W
+dev,2022,401443542,UCLA,Pittsburgh,60.5,54.5,-6.0,under,72.0,L
+dev,2022,401442019,Clemson,Tennessee,64.0,61.0,-3.0,under,45.0,W
+dev,2022,401442018,Kansas State,Alabama,55.0,58.0,3.0,over,65.0,W
+dev,2022,401442016,Michigan,TCU,60.0,56.0,-4.0,under,96.0,L
+dev,2022,401442013,USC,Tulane,63.5,66.5,3.0,over,91.0,W
+dev,2022,401442012,Purdue,LSU,58.5,54.5,-4.0,under,70.0,L
+dev,2022,401442014,Utah,Penn State,49.0,55.0,6.0,over,56.0,W
+dev,2023,401551733,Ohio,Georgia Southern,52.5,48.5,-4.0,under,62.0,L
+dev,2023,401551731,App State,Miami (OH),48.5,40.75,-7.75,under,22.0,W
+dev,2023,401551752,Boise State,UCLA,50.5,45.25,-5.25,under,57.0,L
+dev,2023,401551753,Texas Tech,California,58.5,55.5,-3.0,under,48.0,W
+dev,2023,401551469,Old Dominion,Western Kentucky,56.0,48.75,-7.25,under,73.0,L
+dev,2023,401551735,Marshall,UTSA,55.0,46.75,-8.25,under,52.0,L
+dev,2023,401551737,Syracuse,South Florida,59.0,55.75,-3.25,under,45.0,W
+dev,2023,401551754,UCF,Georgia Tech,63.0,66.0,3.0,over,47.0,L
+dev,2023,401551743,Utah State,Georgia State,63.0,57.75,-5.25,under,67.0,L
+dev,2023,401551742,Air Force,James Madison,41.0,44.0,3.0,over,52.0,W
+dev,2023,401551755,Eastern Michigan,South Alabama,48.0,42.75,-5.25,under,69.0,L
+dev,2023,401551746,San José State,Coastal Carolina,54.5,48.5,-6.0,under,38.0,W
+dev,2023,401551756,Minnesota,Bowling Green,37.5,44.75,7.25,over,54.0,W
+dev,2023,401551758,Tulane,Virginia Tech,47.0,44.0,-3.0,under,61.0,L
+dev,2023,401551761,West Virginia,North Carolina,56.5,61.75,5.25,over,40.0,L
+dev,2023,401551765,Oklahoma,Arizona,63.25,59.5,-3.75,under,62.0,L
+dev,2023,401551766,Kentucky,Clemson,47.75,44.5,-3.25,under,73.0,L
+dev,2023,401551798,Notre Dame,Oregon State,45.5,40.5,-5.0,under,48.0,L
+dev,2023,401551769,Penn State,Ole Miss,49.0,52.5,3.5,over,63.0,W
+dev,2023,401551778,LSU,Wisconsin,55.5,58.5,3.0,over,66.0,W
+dev,2023,401551782,Oregon,Liberty,65.0,71.5,6.5,over,51.0,L
+holdout,2024,401677077,Western Michigan,South Alabama,58.25,54.5,-3.75,under,53.0,W
+holdout,2024,401677080,West Virginia,Memphis,56.5,60.5,4.0,over,79.0,W
+holdout,2024,401677081,UNLV,California,51.5,45.0,-6.5,under,37.0,W
+holdout,2024,401677083,Jacksonville State,Ohio,53.5,57.5,4.0,over,57.0,L
+holdout,2024,401677087,San José State,South Florida,62.5,66.5,4.0,over,80.0,W
+holdout,2024,401677180,Toledo,Pittsburgh,51.5,48.5,-3.0,under,94.0,L
+holdout,2024,401677089,Bowling Green,Arkansas State,50.0,54.5,4.5,over,69.0,W
+holdout,2024,401677091,Vanderbilt,Georgia Tech,52.5,49.0,-3.5,under,62.0,L
+holdout,2024,401677092,Arkansas,Texas Tech,60.0,52.5,-7.5,under,65.0,L
+holdout,2024,401677093,USC,Texas A&M,50.5,56.5,6.0,over,66.0,W
+holdout,2024,401677097,Miami,Iowa State,55.25,61.5,6.25,over,83.0,W
+holdout,2024,401677105,Ole Miss,Duke,53.5,50.5,-3.0,under,72.0,L
+holdout,2025,401778302,Washington,Boise State,51.5,55.5,4.0,over,48.0,L
+holdout,2025,401778310,Southern Miss,Western Kentucky,55.5,59.25,3.75,over,43.0,L
+holdout,2025,401778312,Hawai'i,California,55.5,52.5,-3.0,under,66.0,L
+holdout,2025,401778314,Minnesota,New Mexico,47.5,44.5,-3.0,under,37.0,W
+holdout,2025,401778315,UTSA,Florida International,59.0,63.0,4.0,over,77.0,W
+holdout,2025,401778316,East Carolina,Pittsburgh,59.5,55.25,-4.25,under,40.0,W
+holdout,2025,401778318,Army,UConn,50.5,41.5,-9.0,under,57.0,L
+holdout,2025,401778322,Missouri,Virginia,48.5,43.5,-5.0,under,20.0,W
+holdout,2025,401778327,TCU,USC,59.5,56.5,-3.0,under,57.0,L
+holdout,2025,401778330,Texas,Michigan,46.0,50.25,4.25,over,68.0,W
+holdout,2025,401778332,Texas State,Rice,59.5,55.5,-4.0,under,51.0,W
+holdout,2025,401778334,Mississippi State,Wake Forest,56.5,52.5,-4.0,under,72.0,L
+holdout,2025,401769074,Indiana,Oregon,46.5,50.25,3.75,over,78.0,W
+live2026,2026,401874405,Florida Atlantic,UConn,65.5,69.0,3.5,over,59.0,L
+live2026,2026,401874407,Middle Tennessee,App State,53.25,49.5,-3.75,under,55.0,L
+live2026,2026,401874408,Texas State,Western Michigan,55.5,59.5,4.0,over,82.0,W
+live2026,2026,401874414,New Mexico,Liberty,41.75,45.5,3.75,over,54.0,W
+live2026,2026,401874417,Northwestern,Virginia,42.5,46.5,4.0,over,34.0,L
+live2026,2026,401874418,Pittsburgh,James Madison,53.75,48.0,-5.75,under,48.0,P
+live2026,2026,401874419,North Carolina,Illinois,48.5,45.25,-3.25,under,49.0,L
+live2026,2026,401874420,Central Michigan,Marshall,49.75,43.0,-6.75,under,65.0,L
