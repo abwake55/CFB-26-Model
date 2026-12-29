@@ -1,39 +1,16 @@
 {
   "season": 2026,
-  "generated_at": "2026-12-27T20:56:16+00:00",
+  "generated_at": "2026-12-29T00:47:01+00:00",
   "status": "paper",
   "rule": "bowl adj [live] lam5 |adj|>=2 (at close)",
   "line_move_rule": 2.0,
   "n_games": 44,
   "flags": [
     {
-      "game": "Army vs Virginia Tech",
-      "bowl": "Freedom Mortgage Military Bowl",
-      "kickoff": "2026-12-28T19:00:00.000Z",
-      "pick": "Virginia Tech +2.5",
-      "bowl_adj_pts": 2.0,
-      "expected_cover_pts": 3.61,
-      "expected_range80": [
-        1.58,
-        5.63
-      ],
-      "qb": {
-        "home": [
-          "Ethan Grunkemeyer",
-          "started last game"
-        ],
-        "away": [
-          "Cale Hellums",
-          "started last game"
-        ]
-      },
-      "status": "paper"
-    },
-    {
       "game": "Oklahoma State vs Clemson",
       "bowl": "Pop-Tarts Bowl",
       "kickoff": "2026-12-29T22:30:00.000Z",
-      "pick": "Oklahoma State +2.5",
+      "pick": "Oklahoma State +3.0",
       "bowl_adj_pts": -2.6,
       "expected_cover_pts": 3.76,
       "expected_range80": [
@@ -56,7 +33,7 @@
       "game": "Louisville vs Auburn",
       "bowl": "TaxSlayer Gator Bowl",
       "kickoff": "2026-12-30T16:30:00.000Z",
-      "pick": "Louisville +7.5",
+      "pick": "Louisville +11.0",
       "bowl_adj_pts": -3.2,
       "expected_cover_pts": 3.95,
       "expected_range80": [
@@ -76,15 +53,38 @@
       "status": "paper"
     },
     {
+      "game": "Florida vs Nebraska",
+      "bowl": "ReliaQuest Bowl",
+      "kickoff": "2026-12-31T17:00:00.000Z",
+      "pick": "Nebraska +2.5",
+      "bowl_adj_pts": 2.6,
+      "expected_cover_pts": 3.77,
+      "expected_range80": [
+        1.96,
+        5.58
+      ],
+      "qb": {
+        "home": [
+          "Anthony Colandrea",
+          "started last game"
+        ],
+        "away": [
+          "Aaron Philo",
+          "started last game"
+        ]
+      },
+      "status": "paper"
+    },
+    {
       "game": "Baylor vs Missouri",
       "bowl": "Kinder's Texas Bowl",
       "kickoff": "2027-01-01T00:30:00.000Z",
       "pick": "Missouri -3.0",
-      "bowl_adj_pts": 5.4,
-      "expected_cover_pts": 4.53,
+      "bowl_adj_pts": 5.7,
+      "expected_cover_pts": 4.64,
       "expected_range80": [
-        1.23,
-        7.84
+        0.98,
+        8.29
       ],
       "qb": {
         "home": [
@@ -103,11 +103,11 @@
       "bowl": "Ethos Citrus Bowl",
       "kickoff": "2027-01-02T17:00:00.000Z",
       "pick": "Oklahoma -3.0",
-      "bowl_adj_pts": -2.5,
-      "expected_cover_pts": 3.72,
+      "bowl_adj_pts": -2.1,
+      "expected_cover_pts": 3.62,
       "expected_range80": [
-        1.88,
-        5.57
+        1.63,
+        5.62
       ],
       "qb": {
         "home": [
@@ -125,16 +125,16 @@
       "game": "Memphis vs Louisiana Tech",
       "bowl": "SERVPRO First Responder Bowl",
       "kickoff": "2027-01-02T20:30:00.000Z",
-      "pick": "Memphis -9.0",
-      "bowl_adj_pts": -3.3,
-      "expected_cover_pts": 3.97,
+      "pick": "Memphis -10.5",
+      "bowl_adj_pts": -4.7,
+      "expected_cover_pts": 4.35,
       "expected_range80": [
-        2.12,
-        5.82
+        1.64,
+        7.07
       ],
       "qb": {
         "home": [
-          "Jackson Bradley",
+          "Marcus Calwise Jr.",
           "primary QB in transfer portal"
         ],
         "away": [
@@ -143,19 +143,32 @@
         ]
       },
       "status": "paper"
+    },
+    {
+      "game": "Ohio vs North Dakota State",
+      "bowl": "Snoop Dogg Arizona Bowl",
+      "kickoff": "2027-01-02T21:30:00.000Z",
+      "pick": "North Dakota State -10.0",
+      "bowl_adj_pts": 2.6,
+      "expected_cover_pts": 3.75,
+      "expected_range80": [
+        1.94,
+        5.57
+      ],
+      "qb": {
+        "home": [
+          "Nathan Hayes",
+          "started last game"
+        ],
+        "away": [
+          "Levi Davis",
+          "started last game"
+        ]
+      },
+      "status": "paper"
     }
   ],
   "line_move_flags": [
-    {
-      "game": "Army vs Virginia Tech",
-      "bowl": "Freedom Mortgage Military Bowl",
-      "kickoff": "2026-12-28T19:00:00.000Z",
-      "pick": "Army +2.0",
-      "bet_line_home_spread": -2.0,
-      "side": "away",
-      "stake_units": 0,
-      "status": "paper"
-    },
     {
       "game": "Oklahoma State vs Clemson",
       "bowl": "Pop-Tarts Bowl",
@@ -291,7 +304,7 @@
     {
       "team": "Louisiana Tech",
       "primary_qb": "Blake Baker",
-      "likely_starter": "Jackson Bradley",
+      "likely_starter": "Marcus Calwise Jr.",
       "source": "primary QB in transfer portal",
       "status": "likely"
     },
@@ -326,7 +339,7 @@
     {
       "team": "New Mexico",
       "primary_qb": "Toa Faavae",
-      "likely_starter": "Luke Moga",
+      "likely_starter": "Bailen George",
       "source": "primary QB in transfer portal",
       "status": "likely"
     },
