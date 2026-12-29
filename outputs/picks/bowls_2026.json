@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "generated_at": "2026-12-29T00:47:01+00:00",
+  "generated_at": "2026-12-29T22:21:31+00:00",
   "status": "paper",
   "rule": "bowl adj [live] lam5 |adj|>=2 (at close)",
   "line_move_rule": 2.0,
@@ -10,7 +10,7 @@
       "game": "Oklahoma State vs Clemson",
       "bowl": "Pop-Tarts Bowl",
       "kickoff": "2026-12-29T22:30:00.000Z",
-      "pick": "Oklahoma State +3.0",
+      "pick": "Oklahoma State +5.5",
       "bowl_adj_pts": -2.6,
       "expected_cover_pts": 3.76,
       "expected_range80": [
@@ -33,7 +33,7 @@
       "game": "Louisville vs Auburn",
       "bowl": "TaxSlayer Gator Bowl",
       "kickoff": "2026-12-30T16:30:00.000Z",
-      "pick": "Louisville +11.0",
+      "pick": "Louisville +14.0",
       "bowl_adj_pts": -3.2,
       "expected_cover_pts": 3.95,
       "expected_range80": [
@@ -102,12 +102,12 @@
       "game": "Oklahoma vs Wisconsin",
       "bowl": "Ethos Citrus Bowl",
       "kickoff": "2027-01-02T17:00:00.000Z",
-      "pick": "Oklahoma -3.0",
-      "bowl_adj_pts": -2.1,
-      "expected_cover_pts": 3.62,
+      "pick": "Oklahoma -2.5",
+      "bowl_adj_pts": -2.3,
+      "expected_cover_pts": 3.67,
       "expected_range80": [
-        1.63,
-        5.62
+        1.77,
+        5.58
       ],
       "qb": {
         "home": [
@@ -116,52 +116,6 @@
         ],
         "away": [
           "John Mateer",
-          "started last game"
-        ]
-      },
-      "status": "paper"
-    },
-    {
-      "game": "Memphis vs Louisiana Tech",
-      "bowl": "SERVPRO First Responder Bowl",
-      "kickoff": "2027-01-02T20:30:00.000Z",
-      "pick": "Memphis -10.5",
-      "bowl_adj_pts": -4.7,
-      "expected_cover_pts": 4.35,
-      "expected_range80": [
-        1.64,
-        7.07
-      ],
-      "qb": {
-        "home": [
-          "Marcus Calwise Jr.",
-          "primary QB in transfer portal"
-        ],
-        "away": [
-          "Air Noland",
-          "primary QB in transfer portal"
-        ]
-      },
-      "status": "paper"
-    },
-    {
-      "game": "Ohio vs North Dakota State",
-      "bowl": "Snoop Dogg Arizona Bowl",
-      "kickoff": "2027-01-02T21:30:00.000Z",
-      "pick": "North Dakota State -10.0",
-      "bowl_adj_pts": 2.6,
-      "expected_cover_pts": 3.75,
-      "expected_range80": [
-        1.94,
-        5.57
-      ],
-      "qb": {
-        "home": [
-          "Nathan Hayes",
-          "started last game"
-        ],
-        "away": [
-          "Levi Davis",
           "started last game"
         ]
       },
