@@ -9,8 +9,8 @@
   },
   "w_ridge": 0.8,
   "val_season": 2026,
-  "val_rmse_pre_refit": 15.5772,
-  "n_train": 6940,
+  "val_rmse_pre_refit": 15.5722,
+  "n_train": 6942,
   "features": [
     "sp_diff",
     "home_sp_offense",
@@ -73,5 +73,5 @@
     "is_away_off",
     "is_away_def"
   ],
-  "data_asof": "2026-12-27 00:30:00+00:00"
+  "data_asof": "2026-12-28 22:00:00+00:00"
 }
