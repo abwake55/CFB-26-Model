@@ -1,67 +1,21 @@
 {
   "season": 2026,
-  "generated_at": "2026-12-29T22:21:31+00:00",
+  "generated_at": "2026-12-30T23:51:07+00:00",
   "status": "paper",
   "rule": "bowl adj [live] lam5 |adj|>=2 (at close)",
   "line_move_rule": 2.0,
   "n_games": 44,
   "flags": [
     {
-      "game": "Oklahoma State vs Clemson",
-      "bowl": "Pop-Tarts Bowl",
-      "kickoff": "2026-12-29T22:30:00.000Z",
-      "pick": "Oklahoma State +5.5",
-      "bowl_adj_pts": -2.6,
-      "expected_cover_pts": 3.76,
-      "expected_range80": [
-        1.95,
-        5.57
-      ],
-      "qb": {
-        "home": [
-          "Trent Pearman",
-          "started last game"
-        ],
-        "away": [
-          "Drew Mestemaker",
-          "started last game"
-        ]
-      },
-      "status": "paper"
-    },
-    {
-      "game": "Louisville vs Auburn",
-      "bowl": "TaxSlayer Gator Bowl",
-      "kickoff": "2026-12-30T16:30:00.000Z",
-      "pick": "Louisville +14.0",
-      "bowl_adj_pts": -3.2,
-      "expected_cover_pts": 3.95,
-      "expected_range80": [
-        2.12,
-        5.77
-      ],
-      "qb": {
-        "home": [
-          "Byrum Brown",
-          "started last game"
-        ],
-        "away": [
-          "Lincoln Kienholz",
-          "started last game"
-        ]
-      },
-      "status": "paper"
-    },
-    {
       "game": "Florida vs Nebraska",
       "bowl": "ReliaQuest Bowl",
       "kickoff": "2026-12-31T17:00:00.000Z",
       "pick": "Nebraska +2.5",
-      "bowl_adj_pts": 2.6,
-      "expected_cover_pts": 3.77,
+      "bowl_adj_pts": 3.0,
+      "expected_cover_pts": 3.87,
       "expected_range80": [
-        1.96,
-        5.58
+        2.09,
+        5.65
       ],
       "qb": {
         "home": [
@@ -79,12 +33,12 @@
       "game": "Baylor vs Missouri",
       "bowl": "Kinder's Texas Bowl",
       "kickoff": "2027-01-01T00:30:00.000Z",
-      "pick": "Missouri -3.0",
-      "bowl_adj_pts": 5.7,
-      "expected_cover_pts": 4.64,
+      "pick": "Missouri -2.5",
+      "bowl_adj_pts": 6.9,
+      "expected_cover_pts": 4.8,
       "expected_range80": [
-        0.98,
-        8.29
+        0.56,
+        9.03
       ],
       "qb": {
         "home": [
@@ -120,29 +74,32 @@
         ]
       },
       "status": "paper"
+    },
+    {
+      "game": "Ohio vs North Dakota State",
+      "bowl": "Snoop Dogg Arizona Bowl",
+      "kickoff": "2027-01-02T21:30:00.000Z",
+      "pick": "North Dakota State -10.0",
+      "bowl_adj_pts": 2.4,
+      "expected_cover_pts": 3.7,
+      "expected_range80": [
+        1.83,
+        5.57
+      ],
+      "qb": {
+        "home": [
+          "Nathan Hayes",
+          "started last game"
+        ],
+        "away": [
+          "Levi Davis",
+          "started last game"
+        ]
+      },
+      "status": "paper"
     }
   ],
   "line_move_flags": [
-    {
-      "game": "Oklahoma State vs Clemson",
-      "bowl": "Pop-Tarts Bowl",
-      "kickoff": "2026-12-29T22:30:00.000Z",
-      "pick": "Clemson -2.5",
-      "bet_line_home_spread": -2.5,
-      "side": "home",
-      "stake_units": 0,
-      "status": "paper"
-    },
-    {
-      "game": "Louisville vs Auburn",
-      "bowl": "TaxSlayer Gator Bowl",
-      "kickoff": "2026-12-30T16:30:00.000Z",
-      "pick": "Auburn -7.5",
-      "bet_line_home_spread": -7.5,
-      "side": "home",
-      "stake_units": 0,
-      "status": "paper"
-    },
     {
       "game": "Baylor vs Missouri",
       "bowl": "Kinder's Texas Bowl",
@@ -252,6 +209,13 @@
       "team": "Kennesaw State",
       "primary_qb": "Rickie Collins",
       "likely_starter": "Landon Varnes",
+      "source": "primary QB in transfer portal",
+      "status": "likely"
+    },
+    {
+      "team": "Kentucky",
+      "primary_qb": "Kenny Minchey",
+      "likely_starter": "Callum Wither",
       "source": "primary QB in transfer portal",
       "status": "likely"
     },
