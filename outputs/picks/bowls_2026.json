@@ -1,39 +1,16 @@
 {
   "season": 2026,
-  "generated_at": "2026-12-30T23:51:07+00:00",
+  "generated_at": "2026-12-31T22:06:03+00:00",
   "status": "paper",
   "rule": "bowl adj [live] lam5 |adj|>=2 (at close)",
   "line_move_rule": 2.0,
   "n_games": 44,
   "flags": [
     {
-      "game": "Florida vs Nebraska",
-      "bowl": "ReliaQuest Bowl",
-      "kickoff": "2026-12-31T17:00:00.000Z",
-      "pick": "Nebraska +2.5",
-      "bowl_adj_pts": 3.0,
-      "expected_cover_pts": 3.87,
-      "expected_range80": [
-        2.09,
-        5.65
-      ],
-      "qb": {
-        "home": [
-          "Anthony Colandrea",
-          "started last game"
-        ],
-        "away": [
-          "Aaron Philo",
-          "started last game"
-        ]
-      },
-      "status": "paper"
-    },
-    {
       "game": "Baylor vs Missouri",
       "bowl": "Kinder's Texas Bowl",
       "kickoff": "2027-01-01T00:30:00.000Z",
-      "pick": "Missouri -2.5",
+      "pick": "Missouri -3.5",
       "bowl_adj_pts": 6.9,
       "expected_cover_pts": 4.8,
       "expected_range80": [
@@ -153,6 +130,13 @@
       "team": "Baylor",
       "primary_qb": "D.J. Lagway",
       "likely_starter": "Nate Bennett",
+      "source": "primary QB in transfer portal",
+      "status": "likely"
+    },
+    {
+      "team": "Buffalo",
+      "primary_qb": "Jason Wright",
+      "likely_starter": "Elijah Holmes",
       "source": "primary QB in transfer portal",
       "status": "likely"
     },
@@ -287,6 +271,13 @@
       "primary_qb": "Nick Poulos",
       "likely_starter": "Levi Davis",
       "source": "started last game",
+      "status": "likely"
+    },
+    {
+      "team": "Oregon",
+      "primary_qb": "Dylan Raiola",
+      "likely_starter": "Dante Moore",
+      "source": "primary QB in transfer portal",
       "status": "likely"
     },
     {
