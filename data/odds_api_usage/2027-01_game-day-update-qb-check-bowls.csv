@@ -1,0 +1,4 @@
+ts_utc,source,endpoint,regions,markets,credits_last,used,remaining
+2027-01-01T22:23:14+00:00,Game-day update (QB check + bowls),sports(free),,,0,0,500
+2027-01-01T22:23:14+00:00,Game-day update (QB check + bowls),odds,us,"h2h,spreads,totals",3,3,497
+2027-01-01T22:24:09+00:00,Game-day update (QB check + bowls),sports(free),,,0,3,497

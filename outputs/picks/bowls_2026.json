@@ -1,39 +1,16 @@
 {
   "season": 2026,
-  "generated_at": "2026-12-31T22:06:03+00:00",
+  "generated_at": "2027-01-01T22:23:13+00:00",
   "status": "paper",
   "rule": "bowl adj [live] lam5 |adj|>=2 (at close)",
   "line_move_rule": 2.0,
   "n_games": 44,
   "flags": [
     {
-      "game": "Baylor vs Missouri",
-      "bowl": "Kinder's Texas Bowl",
-      "kickoff": "2027-01-01T00:30:00.000Z",
-      "pick": "Missouri -3.5",
-      "bowl_adj_pts": 6.9,
-      "expected_cover_pts": 4.8,
-      "expected_range80": [
-        0.56,
-        9.03
-      ],
-      "qb": {
-        "home": [
-          "Austin Simmons",
-          "started last game"
-        ],
-        "away": [
-          "Nate Bennett",
-          "primary QB in transfer portal"
-        ]
-      },
-      "status": "paper"
-    },
-    {
       "game": "Oklahoma vs Wisconsin",
       "bowl": "Ethos Citrus Bowl",
       "kickoff": "2027-01-02T17:00:00.000Z",
-      "pick": "Oklahoma -2.5",
+      "pick": "Oklahoma -2.0",
       "bowl_adj_pts": -2.3,
       "expected_cover_pts": 3.67,
       "expected_range80": [
@@ -77,26 +54,6 @@
     }
   ],
   "line_move_flags": [
-    {
-      "game": "Baylor vs Missouri",
-      "bowl": "Kinder's Texas Bowl",
-      "kickoff": "2027-01-01T00:30:00.000Z",
-      "pick": "Baylor +3.0",
-      "bet_line_home_spread": -3.0,
-      "side": "away",
-      "stake_units": 0,
-      "status": "paper"
-    },
-    {
-      "game": "Iowa vs Notre Dame",
-      "bowl": "College Football Playoff Quarterfinal at the Goodyear Cotton Bowl Classic",
-      "kickoff": "2027-01-01T17:00:00.000Z",
-      "pick": "Iowa +9.0",
-      "bet_line_home_spread": -9.0,
-      "side": "away",
-      "stake_units": 0,
-      "status": "paper"
-    },
     {
       "game": "Oklahoma vs Wisconsin",
       "bowl": "Ethos Citrus Bowl",
